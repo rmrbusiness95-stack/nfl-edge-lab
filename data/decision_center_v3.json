@@ -1,181 +1,31 @@
 {
-  "generated_at_utc": "2026-12-05T03:22:18.472581+00:00",
-  "source_probabilities_utc": "2026-12-05T03:22:18.142494+00:00",
-  "source_odds_utc": "2026-12-05T03:22:17.766224+00:00",
-  "source_model_utc": "2026-12-05T03:22:17.309308+00:00",
-  "archived_odds_files_inspected": 28,
-  "games_count": 27,
-  "distinct_game_market_selections": 162,
+  "generated_at_utc": "2026-12-06T19:07:18.143843+00:00",
+  "source_probabilities_utc": "2026-12-06T19:07:17.600214+00:00",
+  "source_odds_utc": "2026-12-06T19:07:17.037060+00:00",
+  "source_model_utc": "2026-12-06T19:07:16.493743+00:00",
+  "archived_odds_files_inspected": 29,
+  "games_count": 13,
+  "distinct_game_market_selections": 78,
   "games": [
-    {
-      "game_id": "2026_13_CIN_CLE",
-      "week": 13,
-      "kickoff_utc": "2026-12-06T18:00:00+00:00",
-      "away_team": "Cincinnati Bengals",
-      "home_team": "Cleveland Browns",
-      "independent_home_margin": -3.78,
-      "independent_total": 48.33,
-      "model_home_win_probability_experimental": 0.37365,
-      "status": "SEGUIMIENTO_SIN_APROBACION",
-      "blocking_issues": [
-        "availability_quality_not_verified",
-        "injury_data_not_verified",
-        "probabilities_not_prospectively_validated",
-        "qb_not_verified"
-      ],
-      "best_quotes_by_selection": [
-        {
-          "market": "moneyline",
-          "selection": "Cincinnati Bengals",
-          "book": "BetMGM",
-          "line": null,
-          "american_odds": -350,
-          "probability_experimental": 0.59752,
-          "ev_experimental_per_dollar": null,
-          "push_probability_experimental": null,
-          "books_compared": 9,
-          "movement": {
-            "status": "matched_book_observations",
-            "first": {
-              "at_utc": "2026-12-01T06:24:57.162460+00:00",
-              "point": null,
-              "american_odds": -350
-            },
-            "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": null,
-              "american_odds": -350
-            },
-            "observations": 2
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "moneyline",
-          "selection": "Cleveland Browns",
-          "book": "BetMGM",
-          "line": null,
-          "american_odds": 290,
-          "probability_experimental": 0.37365,
-          "ev_experimental_per_dollar": null,
-          "push_probability_experimental": null,
-          "books_compared": 9,
-          "movement": {
-            "status": "matched_book_observations",
-            "first": {
-              "at_utc": "2026-12-01T06:24:57.162460+00:00",
-              "point": null,
-              "american_odds": 280
-            },
-            "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": null,
-              "american_odds": 290
-            },
-            "observations": 2
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "spread",
-          "selection": "Cincinnati Bengals",
-          "book": "LowVig.ag",
-          "line": -8.0,
-          "american_odds": 113,
-          "probability_experimental": 0.36117,
-          "ev_experimental_per_dollar": -0.2022,
-          "push_probability_experimental": 0.02855,
-          "books_compared": 9,
-          "movement": {
-            "status": "insufficient_matched_history"
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "spread",
-          "selection": "Cleveland Browns",
-          "book": "BetMGM",
-          "line": 7.0,
-          "american_odds": -105,
-          "probability_experimental": 0.58112,
-          "ev_experimental_per_dollar": 0.1637,
-          "push_probability_experimental": 0.02916,
-          "books_compared": 9,
-          "movement": {
-            "status": "matched_book_observations",
-            "first": {
-              "at_utc": "2026-12-01T06:24:57.162460+00:00",
-              "point": 7.0,
-              "american_odds": -105
-            },
-            "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 7.0,
-              "american_odds": -105
-            },
-            "observations": 2
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Over",
-          "book": "Bovada",
-          "line": 41.0,
-          "american_odds": -105,
-          "probability_experimental": 0.6906,
-          "ev_experimental_per_dollar": 0.3735,
-          "push_probability_experimental": 0.0252,
-          "books_compared": 9,
-          "movement": {
-            "status": "matched_book_observations",
-            "first": {
-              "at_utc": "2026-12-01T06:24:57.162460+00:00",
-              "point": 43.5,
-              "american_odds": -103
-            },
-            "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 41.0,
-              "american_odds": -105
-            },
-            "observations": 2
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Under",
-          "book": "LowVig.ag",
-          "line": 41.0,
-          "american_odds": -107,
-          "probability_experimental": 0.2842,
-          "ev_experimental_per_dollar": -0.425,
-          "push_probability_experimental": 0.0252,
-          "books_compared": 9,
-          "movement": {
-            "status": "insufficient_matched_history"
-          },
-          "recommendation": "NO_APROBADA"
-        }
-      ],
-      "approved_picks": []
-    },
     {
       "game_id": "2026_13_DET_ATL",
       "week": 13,
-      "kickoff_utc": "2026-12-06T18:00:00+00:00",
+      "kickoff_utc": "2026-12-06T18:02:28+00:00",
       "away_team": "Detroit Lions",
       "home_team": "Atlanta Falcons",
       "independent_home_margin": -6.24,
       "independent_total": 48.68,
       "model_home_win_probability_experimental": 0.30594,
-      "status": "SEGUIMIENTO_SIN_APROBACION",
+      "status": "HISTORICO",
       "blocking_issues": [
         "availability_quality_not_verified",
+        "game_already_started",
         "injury_data_not_verified",
+        "not_bettable_game_started",
         "probabilities_not_prospectively_validated",
-        "qb_not_verified"
+        "qb_not_verified",
+        "source_not_before_kickoff",
+        "sources_not_before_kickoff"
       ],
       "best_quotes_by_selection": [
         {
@@ -183,11 +33,11 @@
           "selection": "Atlanta Falcons",
           "book": "BetMGM",
           "line": null,
-          "american_odds": 260,
+          "american_odds": 550,
           "probability_experimental": 0.30594,
           "ev_experimental_per_dollar": null,
           "push_probability_experimental": null,
-          "books_compared": 9,
+          "books_compared": 6,
           "movement": {
             "status": "matched_book_observations",
             "first": {
@@ -209,11 +59,11 @@
           "selection": "Detroit Lions",
           "book": "BetMGM",
           "line": null,
-          "american_odds": -325,
+          "american_odds": -800,
           "probability_experimental": 0.66717,
           "ev_experimental_per_dollar": null,
           "push_probability_experimental": null,
-          "books_compared": 9,
+          "books_compared": 6,
           "movement": {
             "status": "matched_book_observations",
             "first": {
@@ -233,56 +83,78 @@
         {
           "market": "spread",
           "selection": "Atlanta Falcons",
-          "book": "LowVig.ag",
-          "line": 6.5,
-          "american_odds": 103,
-          "probability_experimental": 0.50781,
-          "ev_experimental_per_dollar": 0.0309,
-          "push_probability_experimental": 0.0,
-          "books_compared": 9,
-          "movement": {
-            "status": "insufficient_matched_history"
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "spread",
-          "selection": "Detroit Lions",
           "book": "DraftKings",
-          "line": -6.5,
-          "american_odds": -112,
-          "probability_experimental": 0.49219,
-          "ev_experimental_per_dollar": -0.0684,
+          "line": 11.5,
+          "american_odds": -113,
+          "probability_experimental": 0.65394,
+          "ev_experimental_per_dollar": 0.2326,
           "push_probability_experimental": 0.0,
-          "books_compared": 9,
+          "books_compared": 6,
           "movement": {
             "status": "matched_book_observations",
             "first": {
               "at_utc": "2026-11-28T03:44:35.765816+00:00",
-              "point": -3.5,
-              "american_odds": -104
+              "point": 3.5,
+              "american_odds": -115
             },
             "last": {
               "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": -6.5,
-              "american_odds": -112
+              "point": 6.5,
+              "american_odds": -107
             },
             "observations": 3
           },
           "recommendation": "NO_APROBADA"
         },
         {
+          "market": "spread",
+          "selection": "Detroit Lions",
+          "book": "MyBookie.ag",
+          "line": -8.5,
+          "american_odds": -111,
+          "probability_experimental": 0.43245,
+          "ev_experimental_per_dollar": -0.178,
+          "push_probability_experimental": 0.0,
+          "books_compared": 6,
+          "movement": {
+            "status": "matched_book_observations",
+            "first": {
+              "at_utc": "2026-12-01T06:24:57.162460+00:00",
+              "point": -5.5,
+              "american_odds": -110
+            },
+            "last": {
+              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "point": -6.5,
+              "american_odds": -115
+            },
+            "observations": 2
+          },
+          "recommendation": "NO_APROBADA"
+        },
+        {
           "market": "total",
           "selection": "Over",
-          "book": "LowVig.ag",
-          "line": 53.5,
-          "american_odds": -107,
-          "probability_experimental": 0.36274,
-          "ev_experimental_per_dollar": -0.2983,
+          "book": "Bovada",
+          "line": 41.5,
+          "american_odds": -115,
+          "probability_experimental": 0.69953,
+          "ev_experimental_per_dollar": 0.3078,
           "push_probability_experimental": 0.0,
-          "books_compared": 9,
+          "books_compared": 6,
           "movement": {
-            "status": "insufficient_matched_history"
+            "status": "matched_book_observations",
+            "first": {
+              "at_utc": "2026-12-01T06:24:57.162460+00:00",
+              "point": 52.0,
+              "american_odds": -110
+            },
+            "last": {
+              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "point": 53.5,
+              "american_odds": -112
+            },
+            "observations": 2
           },
           "recommendation": "NO_APROBADA"
         },
@@ -290,12 +162,12 @@
           "market": "total",
           "selection": "Under",
           "book": "DraftKings",
-          "line": 53.5,
-          "american_odds": -106,
-          "probability_experimental": 0.63726,
-          "ev_experimental_per_dollar": 0.2384,
+          "line": 43.5,
+          "american_odds": -124,
+          "probability_experimental": 0.35295,
+          "ev_experimental_per_dollar": -0.3624,
           "push_probability_experimental": 0.0,
-          "books_compared": 9,
+          "books_compared": 6,
           "movement": {
             "status": "matched_book_observations",
             "first": {
@@ -316,647 +188,24 @@
       "approved_picks": []
     },
     {
-      "game_id": "2026_13_GB_NO",
-      "week": 13,
-      "kickoff_utc": "2026-12-06T18:00:00+00:00",
-      "away_team": "Green Bay Packers",
-      "home_team": "New Orleans Saints",
-      "independent_home_margin": -3.2,
-      "independent_total": 43.58,
-      "model_home_win_probability_experimental": 0.3903,
-      "status": "SEGUIMIENTO_SIN_APROBACION",
-      "blocking_issues": [
-        "availability_quality_not_verified",
-        "injury_data_not_verified",
-        "probabilities_not_prospectively_validated",
-        "qb_not_verified"
-      ],
-      "best_quotes_by_selection": [
-        {
-          "market": "moneyline",
-          "selection": "Green Bay Packers",
-          "book": "BetMGM",
-          "line": null,
-          "american_odds": -275,
-          "probability_experimental": 0.58053,
-          "ev_experimental_per_dollar": null,
-          "push_probability_experimental": null,
-          "books_compared": 9,
-          "movement": {
-            "status": "matched_book_observations",
-            "first": {
-              "at_utc": "2026-12-01T06:24:57.162460+00:00",
-              "point": null,
-              "american_odds": -325
-            },
-            "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": null,
-              "american_odds": -275
-            },
-            "observations": 2
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "moneyline",
-          "selection": "New Orleans Saints",
-          "book": "BetMGM",
-          "line": null,
-          "american_odds": 225,
-          "probability_experimental": 0.3903,
-          "ev_experimental_per_dollar": null,
-          "push_probability_experimental": null,
-          "books_compared": 9,
-          "movement": {
-            "status": "matched_book_observations",
-            "first": {
-              "at_utc": "2026-12-01T06:24:57.162460+00:00",
-              "point": null,
-              "american_odds": 270
-            },
-            "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": null,
-              "american_odds": 225
-            },
-            "observations": 2
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "spread",
-          "selection": "Green Bay Packers",
-          "book": "LowVig.ag",
-          "line": -6.0,
-          "american_odds": -101,
-          "probability_experimental": 0.4019,
-          "ev_experimental_per_dollar": -0.1708,
-          "push_probability_experimental": 0.02937,
-          "books_compared": 9,
-          "movement": {
-            "status": "insufficient_matched_history"
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "spread",
-          "selection": "New Orleans Saints",
-          "book": "DraftKings",
-          "line": 5.5,
-          "american_odds": 102,
-          "probability_experimental": 0.56873,
-          "ev_experimental_per_dollar": 0.1488,
-          "push_probability_experimental": 0.0,
-          "books_compared": 9,
-          "movement": {
-            "status": "matched_book_observations",
-            "first": {
-              "at_utc": "2026-11-28T03:44:35.765816+00:00",
-              "point": 4.5,
-              "american_odds": -102
-            },
-            "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 5.5,
-              "american_odds": 102
-            },
-            "observations": 3
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Over",
-          "book": "LowVig.ag",
-          "line": 43.0,
-          "american_odds": -113,
-          "probability_experimental": 0.50232,
-          "ev_experimental_per_dollar": -0.0241,
-          "push_probability_experimental": 0.02903,
-          "books_compared": 9,
-          "movement": {
-            "status": "insufficient_matched_history"
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Under",
-          "book": "FanDuel",
-          "line": 43.5,
-          "american_odds": -106,
-          "probability_experimental": 0.49768,
-          "ev_experimental_per_dollar": -0.0328,
-          "push_probability_experimental": 0.0,
-          "books_compared": 9,
-          "movement": {
-            "status": "matched_book_observations",
-            "first": {
-              "at_utc": "2026-11-28T03:44:35.765816+00:00",
-              "point": 45.5,
-              "american_odds": -115
-            },
-            "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 43.5,
-              "american_odds": -106
-            },
-            "observations": 3
-          },
-          "recommendation": "NO_APROBADA"
-        }
-      ],
-      "approved_picks": []
-    },
-    {
-      "game_id": "2026_13_JAX_CHI",
-      "week": 13,
-      "kickoff_utc": "2026-12-06T18:00:00+00:00",
-      "away_team": "Jacksonville Jaguars",
-      "home_team": "Chicago Bears",
-      "independent_home_margin": -0.96,
-      "independent_total": 46.98,
-      "model_home_win_probability_experimental": 0.45624,
-      "status": "SEGUIMIENTO_SIN_APROBACION",
-      "blocking_issues": [
-        "availability_quality_not_verified",
-        "injury_data_not_verified",
-        "probabilities_not_prospectively_validated",
-        "qb_not_verified"
-      ],
-      "best_quotes_by_selection": [
-        {
-          "market": "moneyline",
-          "selection": "Chicago Bears",
-          "book": "BetMGM",
-          "line": null,
-          "american_odds": -165,
-          "probability_experimental": 0.45624,
-          "ev_experimental_per_dollar": null,
-          "push_probability_experimental": null,
-          "books_compared": 9,
-          "movement": {
-            "status": "matched_book_observations",
-            "first": {
-              "at_utc": "2026-12-01T06:24:57.162460+00:00",
-              "point": null,
-              "american_odds": -190
-            },
-            "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": null,
-              "american_odds": -165
-            },
-            "observations": 2
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "moneyline",
-          "selection": "Jacksonville Jaguars",
-          "book": "BetMGM",
-          "line": null,
-          "american_odds": 140,
-          "probability_experimental": 0.51381,
-          "ev_experimental_per_dollar": null,
-          "push_probability_experimental": null,
-          "books_compared": 9,
-          "movement": {
-            "status": "matched_book_observations",
-            "first": {
-              "at_utc": "2026-12-01T06:24:57.162460+00:00",
-              "point": null,
-              "american_odds": 160
-            },
-            "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": null,
-              "american_odds": 140
-            },
-            "observations": 2
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "spread",
-          "selection": "Chicago Bears",
-          "book": "BetOnline.ag",
-          "line": -3.0,
-          "american_odds": -105,
-          "probability_experimental": 0.36853,
-          "ev_experimental_per_dollar": -0.2518,
-          "push_probability_experimental": 0.02872,
-          "books_compared": 9,
-          "movement": {
-            "status": "matched_book_observations",
-            "first": {
-              "at_utc": "2026-11-28T03:44:35.765816+00:00",
-              "point": -3.0,
-              "american_odds": -110
-            },
-            "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": -3.0,
-              "american_odds": -105
-            },
-            "observations": 3
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "spread",
-          "selection": "Jacksonville Jaguars",
-          "book": "LowVig.ag",
-          "line": 2.5,
-          "american_odds": 120,
-          "probability_experimental": 0.60275,
-          "ev_experimental_per_dollar": 0.326,
-          "push_probability_experimental": 0.0,
-          "books_compared": 9,
-          "movement": {
-            "status": "insufficient_matched_history"
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Over",
-          "book": "BetUS",
-          "line": 44.0,
-          "american_odds": -105,
-          "probability_experimental": 0.57168,
-          "ev_experimental_per_dollar": 0.1445,
-          "push_probability_experimental": 0.02838,
-          "books_compared": 9,
-          "movement": {
-            "status": "matched_book_observations",
-            "first": {
-              "at_utc": "2026-12-01T06:24:57.162460+00:00",
-              "point": 47.0,
-              "american_odds": -115
-            },
-            "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 44.0,
-              "american_odds": -105
-            },
-            "observations": 2
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Under",
-          "book": "LowVig.ag",
-          "line": 44.0,
-          "american_odds": -109,
-          "probability_experimental": 0.39994,
-          "ev_experimental_per_dollar": -0.2048,
-          "push_probability_experimental": 0.02838,
-          "books_compared": 9,
-          "movement": {
-            "status": "insufficient_matched_history"
-          },
-          "recommendation": "NO_APROBADA"
-        }
-      ],
-      "approved_picks": []
-    },
-    {
-      "game_id": "2026_13_LAC_TB",
-      "week": 13,
-      "kickoff_utc": "2026-12-06T18:00:00+00:00",
-      "away_team": "Los Angeles Chargers",
-      "home_team": "Tampa Bay Buccaneers",
-      "independent_home_margin": 8.11,
-      "independent_total": 41.57,
-      "model_home_win_probability_experimental": 0.71664,
-      "status": "SEGUIMIENTO_SIN_APROBACION",
-      "blocking_issues": [
-        "availability_quality_not_verified",
-        "injury_data_not_verified",
-        "probabilities_not_prospectively_validated",
-        "qb_not_verified"
-      ],
-      "best_quotes_by_selection": [
-        {
-          "market": "moneyline",
-          "selection": "Los Angeles Chargers",
-          "book": "BetMGM",
-          "line": null,
-          "american_odds": 240,
-          "probability_experimental": 0.25844,
-          "ev_experimental_per_dollar": null,
-          "push_probability_experimental": null,
-          "books_compared": 9,
-          "movement": {
-            "status": "matched_book_observations",
-            "first": {
-              "at_utc": "2026-12-01T06:24:57.162460+00:00",
-              "point": null,
-              "american_odds": 280
-            },
-            "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": null,
-              "american_odds": 240
-            },
-            "observations": 2
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "moneyline",
-          "selection": "Tampa Bay Buccaneers",
-          "book": "BetMGM",
-          "line": null,
-          "american_odds": -295,
-          "probability_experimental": 0.71664,
-          "ev_experimental_per_dollar": null,
-          "push_probability_experimental": null,
-          "books_compared": 9,
-          "movement": {
-            "status": "matched_book_observations",
-            "first": {
-              "at_utc": "2026-12-01T06:24:57.162460+00:00",
-              "point": null,
-              "american_odds": -350
-            },
-            "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": null,
-              "american_odds": -295
-            },
-            "observations": 2
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "spread",
-          "selection": "Los Angeles Chargers",
-          "book": "DraftKings",
-          "line": 6.0,
-          "american_odds": -107,
-          "probability_experimental": 0.42212,
-          "ev_experimental_per_dollar": -0.1537,
-          "push_probability_experimental": 0.02965,
-          "books_compared": 9,
-          "movement": {
-            "status": "matched_book_observations",
-            "first": {
-              "at_utc": "2026-11-28T03:44:35.765816+00:00",
-              "point": 5.5,
-              "american_odds": -110
-            },
-            "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 6.0,
-              "american_odds": -107
-            },
-            "observations": 3
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "spread",
-          "selection": "Tampa Bay Buccaneers",
-          "book": "BetUS",
-          "line": -6.0,
-          "american_odds": 100,
-          "probability_experimental": 0.54823,
-          "ev_experimental_per_dollar": 0.1261,
-          "push_probability_experimental": 0.02965,
-          "books_compared": 9,
-          "movement": {
-            "status": "matched_book_observations",
-            "first": {
-              "at_utc": "2026-11-28T03:44:35.765816+00:00",
-              "point": -5.5,
-              "american_odds": -110
-            },
-            "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": -6.0,
-              "american_odds": 100
-            },
-            "observations": 2
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Over",
-          "book": "BetRivers",
-          "line": 40.5,
-          "american_odds": -114,
-          "probability_experimental": 0.53107,
-          "ev_experimental_per_dollar": -0.0031,
-          "push_probability_experimental": 0.0,
-          "books_compared": 9,
-          "movement": {
-            "status": "matched_book_observations",
-            "first": {
-              "at_utc": "2026-11-28T03:44:35.765816+00:00",
-              "point": 40.5,
-              "american_odds": -110
-            },
-            "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 40.5,
-              "american_odds": -114
-            },
-            "observations": 3
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Under",
-          "book": "Bovada",
-          "line": 41.5,
-          "american_odds": -108,
-          "probability_experimental": 0.49797,
-          "ev_experimental_per_dollar": -0.0409,
-          "push_probability_experimental": 0.0,
-          "books_compared": 9,
-          "movement": {
-            "status": "matched_book_observations",
-            "first": {
-              "at_utc": "2026-12-01T06:24:57.162460+00:00",
-              "point": 40.5,
-              "american_odds": -110
-            },
-            "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 41.5,
-              "american_odds": -108
-            },
-            "observations": 2
-          },
-          "recommendation": "NO_APROBADA"
-        }
-      ],
-      "approved_picks": []
-    },
-    {
-      "game_id": "2026_13_SF_NYG",
-      "week": 13,
-      "kickoff_utc": "2026-12-06T18:00:00+00:00",
-      "away_team": "San Francisco 49ers",
-      "home_team": "New York Giants",
-      "independent_home_margin": -3.28,
-      "independent_total": 47.71,
-      "model_home_win_probability_experimental": 0.38799,
-      "status": "SEGUIMIENTO_SIN_APROBACION",
-      "blocking_issues": [
-        "availability_quality_not_verified",
-        "injury_data_not_verified",
-        "probabilities_not_prospectively_validated",
-        "qb_not_verified"
-      ],
-      "best_quotes_by_selection": [
-        {
-          "market": "moneyline",
-          "selection": "New York Giants",
-          "book": "BetMGM",
-          "line": null,
-          "american_odds": 240,
-          "probability_experimental": 0.38799,
-          "ev_experimental_per_dollar": null,
-          "push_probability_experimental": null,
-          "books_compared": 7,
-          "movement": {
-            "status": "matched_book_observations",
-            "first": {
-              "at_utc": "2026-12-01T06:24:57.162460+00:00",
-              "point": null,
-              "american_odds": 225
-            },
-            "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": null,
-              "american_odds": 240
-            },
-            "observations": 2
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "moneyline",
-          "selection": "San Francisco 49ers",
-          "book": "BetMGM",
-          "line": null,
-          "american_odds": -300,
-          "probability_experimental": 0.58289,
-          "ev_experimental_per_dollar": null,
-          "push_probability_experimental": null,
-          "books_compared": 7,
-          "movement": {
-            "status": "matched_book_observations",
-            "first": {
-              "at_utc": "2026-12-01T06:24:57.162460+00:00",
-              "point": null,
-              "american_odds": -275
-            },
-            "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": null,
-              "american_odds": -300
-            },
-            "observations": 2
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "spread",
-          "selection": "New York Giants",
-          "book": "LowVig.ag",
-          "line": 6.0,
-          "american_odds": 100,
-          "probability_experimental": 0.56636,
-          "ev_experimental_per_dollar": 0.1621,
-          "push_probability_experimental": 0.0294,
-          "books_compared": 7,
-          "movement": {
-            "status": "insufficient_matched_history"
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "spread",
-          "selection": "San Francisco 49ers",
-          "book": "LowVig.ag",
-          "line": -6.0,
-          "american_odds": -110,
-          "probability_experimental": 0.40423,
-          "ev_experimental_per_dollar": -0.1989,
-          "push_probability_experimental": 0.0294,
-          "books_compared": 7,
-          "movement": {
-            "status": "insufficient_matched_history"
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Over",
-          "book": "LowVig.ag",
-          "line": 45.0,
-          "american_odds": -107,
-          "probability_experimental": 0.56395,
-          "ev_experimental_per_dollar": 0.1195,
-          "push_probability_experimental": 0.0285,
-          "books_compared": 7,
-          "movement": {
-            "status": "insufficient_matched_history"
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Under",
-          "book": "BetRivers",
-          "line": 46.0,
-          "american_odds": -113,
-          "probability_experimental": 0.43605,
-          "ev_experimental_per_dollar": -0.1492,
-          "push_probability_experimental": 0.02883,
-          "books_compared": 7,
-          "movement": {
-            "status": "matched_book_observations",
-            "first": {
-              "at_utc": "2026-12-01T06:24:57.162460+00:00",
-              "point": 46.0,
-              "american_odds": -109
-            },
-            "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 46.0,
-              "american_odds": -113
-            },
-            "observations": 2
-          },
-          "recommendation": "NO_APROBADA"
-        }
-      ],
-      "approved_picks": []
-    },
-    {
       "game_id": "2026_13_WAS_TEN",
       "week": 13,
-      "kickoff_utc": "2026-12-06T18:00:00+00:00",
+      "kickoff_utc": "2026-12-06T18:02:32+00:00",
       "away_team": "Washington Commanders",
       "home_team": "Tennessee Titans",
       "independent_home_margin": -2.69,
       "independent_total": 45.89,
       "model_home_win_probability_experimental": 0.40511,
-      "status": "SEGUIMIENTO_SIN_APROBACION",
+      "status": "HISTORICO",
       "blocking_issues": [
         "availability_quality_not_verified",
+        "game_already_started",
         "injury_data_not_verified",
+        "not_bettable_game_started",
         "probabilities_not_prospectively_validated",
-        "qb_not_verified"
+        "qb_not_verified",
+        "source_not_before_kickoff",
+        "sources_not_before_kickoff"
       ],
       "best_quotes_by_selection": [
         {
@@ -964,11 +213,11 @@
           "selection": "Tennessee Titans",
           "book": "BetMGM",
           "line": null,
-          "american_odds": 170,
+          "american_odds": -550,
           "probability_experimental": 0.40511,
           "ev_experimental_per_dollar": null,
           "push_probability_experimental": null,
-          "books_compared": 9,
+          "books_compared": 6,
           "movement": {
             "status": "matched_book_observations",
             "first": {
@@ -990,11 +239,11 @@
           "selection": "Washington Commanders",
           "book": "BetMGM",
           "line": null,
-          "american_odds": -210,
+          "american_odds": 375,
           "probability_experimental": 0.56547,
           "ev_experimental_per_dollar": null,
           "push_probability_experimental": null,
-          "books_compared": 9,
+          "books_compared": 6,
           "movement": {
             "status": "matched_book_observations",
             "first": {
@@ -1014,60 +263,974 @@
         {
           "market": "spread",
           "selection": "Tennessee Titans",
-          "book": "LowVig.ag",
-          "line": 3.5,
-          "american_odds": -105,
-          "probability_experimental": 0.52431,
-          "ev_experimental_per_dollar": 0.0237,
+          "book": "MyBookie.ag",
+          "line": -6.5,
+          "american_odds": -125,
+          "probability_experimental": 0.24452,
+          "ev_experimental_per_dollar": -0.5599,
           "push_probability_experimental": 0.0,
-          "books_compared": 9,
+          "books_compared": 6,
           "movement": {
-            "status": "insufficient_matched_history"
+            "status": "matched_book_observations",
+            "first": {
+              "at_utc": "2026-12-01T06:24:57.162460+00:00",
+              "point": 5.5,
+              "american_odds": -110
+            },
+            "last": {
+              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "point": 3.5,
+              "american_odds": -110
+            },
+            "observations": 2
           },
           "recommendation": "NO_APROBADA"
         },
         {
           "market": "spread",
           "selection": "Washington Commanders",
-          "book": "LowVig.ag",
-          "line": -3.5,
-          "american_odds": -105,
-          "probability_experimental": 0.47569,
-          "ev_experimental_per_dollar": -0.0713,
+          "book": "MyBookie.ag",
+          "line": 6.5,
+          "american_odds": 100,
+          "probability_experimental": 0.75548,
+          "ev_experimental_per_dollar": 0.511,
           "push_probability_experimental": 0.0,
-          "books_compared": 9,
+          "books_compared": 6,
           "movement": {
-            "status": "insufficient_matched_history"
+            "status": "matched_book_observations",
+            "first": {
+              "at_utc": "2026-12-01T06:24:57.162460+00:00",
+              "point": -5.5,
+              "american_odds": -110
+            },
+            "last": {
+              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "point": -3.5,
+              "american_odds": -110
+            },
+            "observations": 2
           },
           "recommendation": "NO_APROBADA"
         },
         {
           "market": "total",
           "selection": "Over",
-          "book": "LowVig.ag",
-          "line": 43.0,
-          "american_odds": -107,
-          "probability_experimental": 0.56911,
-          "ev_experimental_per_dollar": 0.1294,
-          "push_probability_experimental": 0.02842,
-          "books_compared": 9,
+          "book": "MyBookie.ag",
+          "line": 37.5,
+          "american_odds": -105,
+          "probability_experimental": 0.72947,
+          "ev_experimental_per_dollar": 0.4242,
+          "push_probability_experimental": 0.0,
+          "books_compared": 6,
           "movement": {
-            "status": "insufficient_matched_history"
+            "status": "matched_book_observations",
+            "first": {
+              "at_utc": "2026-12-01T06:24:57.162460+00:00",
+              "point": 48.5,
+              "american_odds": -110
+            },
+            "last": {
+              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "point": 43.0,
+              "american_odds": -110
+            },
+            "observations": 2
           },
           "recommendation": "NO_APROBADA"
         },
         {
           "market": "total",
           "selection": "Under",
-          "book": "LowVig.ag",
-          "line": 43.0,
-          "american_odds": -107,
-          "probability_experimental": 0.40247,
-          "ev_experimental_per_dollar": -0.193,
-          "push_probability_experimental": 0.02842,
-          "books_compared": 9,
+          "book": "DraftKings",
+          "line": 38.5,
+          "american_odds": -112,
+          "probability_experimental": 0.29517,
+          "ev_experimental_per_dollar": -0.4413,
+          "push_probability_experimental": 0.0,
+          "books_compared": 6,
           "movement": {
-            "status": "insufficient_matched_history"
+            "status": "matched_book_observations",
+            "first": {
+              "at_utc": "2026-11-28T03:44:35.765816+00:00",
+              "point": 47.5,
+              "american_odds": -110
+            },
+            "last": {
+              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "point": 43.5,
+              "american_odds": -117
+            },
+            "observations": 3
+          },
+          "recommendation": "NO_APROBADA"
+        }
+      ],
+      "approved_picks": []
+    },
+    {
+      "game_id": "2026_13_CIN_CLE",
+      "week": 13,
+      "kickoff_utc": "2026-12-06T18:02:35+00:00",
+      "away_team": "Cincinnati Bengals",
+      "home_team": "Cleveland Browns",
+      "independent_home_margin": -3.78,
+      "independent_total": 48.33,
+      "model_home_win_probability_experimental": 0.37365,
+      "status": "HISTORICO",
+      "blocking_issues": [
+        "availability_quality_not_verified",
+        "game_already_started",
+        "injury_data_not_verified",
+        "not_bettable_game_started",
+        "probabilities_not_prospectively_validated",
+        "qb_not_verified",
+        "source_not_before_kickoff",
+        "sources_not_before_kickoff"
+      ],
+      "best_quotes_by_selection": [
+        {
+          "market": "moneyline",
+          "selection": "Cincinnati Bengals",
+          "book": "BetMGM",
+          "line": null,
+          "american_odds": -110,
+          "probability_experimental": 0.59752,
+          "ev_experimental_per_dollar": null,
+          "push_probability_experimental": null,
+          "books_compared": 6,
+          "movement": {
+            "status": "matched_book_observations",
+            "first": {
+              "at_utc": "2026-12-01T06:24:57.162460+00:00",
+              "point": null,
+              "american_odds": -350
+            },
+            "last": {
+              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "point": null,
+              "american_odds": -350
+            },
+            "observations": 2
+          },
+          "recommendation": "NO_APROBADA"
+        },
+        {
+          "market": "moneyline",
+          "selection": "Cleveland Browns",
+          "book": "BetMGM",
+          "line": null,
+          "american_odds": -115,
+          "probability_experimental": 0.37365,
+          "ev_experimental_per_dollar": null,
+          "push_probability_experimental": null,
+          "books_compared": 6,
+          "movement": {
+            "status": "matched_book_observations",
+            "first": {
+              "at_utc": "2026-12-01T06:24:57.162460+00:00",
+              "point": null,
+              "american_odds": 280
+            },
+            "last": {
+              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "point": null,
+              "american_odds": 290
+            },
+            "observations": 2
+          },
+          "recommendation": "NO_APROBADA"
+        },
+        {
+          "market": "spread",
+          "selection": "Cincinnati Bengals",
+          "book": "BetRivers",
+          "line": 1.0,
+          "american_odds": -114,
+          "probability_experimental": 0.62635,
+          "ev_experimental_per_dollar": 0.2039,
+          "push_probability_experimental": 0.02814,
+          "books_compared": 6,
+          "movement": {
+            "status": "matched_book_observations",
+            "first": {
+              "at_utc": "2026-11-28T03:44:35.765816+00:00",
+              "point": -5.5,
+              "american_odds": -108
+            },
+            "last": {
+              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "point": -7.0,
+              "american_odds": -112
+            },
+            "observations": 3
+          },
+          "recommendation": "NO_APROBADA"
+        },
+        {
+          "market": "spread",
+          "selection": "Cleveland Browns",
+          "book": "MyBookie.ag",
+          "line": 1.5,
+          "american_odds": -111,
+          "probability_experimental": 0.43186,
+          "ev_experimental_per_dollar": -0.1791,
+          "push_probability_experimental": 0.0,
+          "books_compared": 6,
+          "movement": {
+            "status": "single_archived_observation",
+            "first": {
+              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "point": 7.0,
+              "american_odds": -110
+            }
+          },
+          "recommendation": "NO_APROBADA"
+        },
+        {
+          "market": "total",
+          "selection": "Over",
+          "book": "FanDuel",
+          "line": 45.5,
+          "american_odds": -125,
+          "probability_experimental": 0.58167,
+          "ev_experimental_per_dollar": 0.047,
+          "push_probability_experimental": 0.0,
+          "books_compared": 5,
+          "movement": {
+            "status": "matched_book_observations",
+            "first": {
+              "at_utc": "2026-11-28T03:44:35.765816+00:00",
+              "point": 46.5,
+              "american_odds": -110
+            },
+            "last": {
+              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "point": 40.5,
+              "american_odds": -115
+            },
+            "observations": 3
+          },
+          "recommendation": "NO_APROBADA"
+        },
+        {
+          "market": "total",
+          "selection": "Under",
+          "book": "BetMGM",
+          "line": 47.5,
+          "american_odds": -105,
+          "probability_experimental": 0.47589,
+          "ev_experimental_per_dollar": -0.0709,
+          "push_probability_experimental": 0.0,
+          "books_compared": 5,
+          "movement": {
+            "status": "matched_book_observations",
+            "first": {
+              "at_utc": "2026-12-01T06:24:57.162460+00:00",
+              "point": 43.0,
+              "american_odds": -108
+            },
+            "last": {
+              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "point": 41.0,
+              "american_odds": -110
+            },
+            "observations": 2
+          },
+          "recommendation": "NO_APROBADA"
+        }
+      ],
+      "approved_picks": []
+    },
+    {
+      "game_id": "2026_13_JAX_CHI",
+      "week": 13,
+      "kickoff_utc": "2026-12-06T18:02:38+00:00",
+      "away_team": "Jacksonville Jaguars",
+      "home_team": "Chicago Bears",
+      "independent_home_margin": -0.96,
+      "independent_total": 46.98,
+      "model_home_win_probability_experimental": 0.45624,
+      "status": "HISTORICO",
+      "blocking_issues": [
+        "availability_quality_not_verified",
+        "game_already_started",
+        "injury_data_not_verified",
+        "not_bettable_game_started",
+        "probabilities_not_prospectively_validated",
+        "qb_not_verified",
+        "source_not_before_kickoff",
+        "sources_not_before_kickoff"
+      ],
+      "best_quotes_by_selection": [
+        {
+          "market": "moneyline",
+          "selection": "Chicago Bears",
+          "book": "BetMGM",
+          "line": null,
+          "american_odds": 150,
+          "probability_experimental": 0.45624,
+          "ev_experimental_per_dollar": null,
+          "push_probability_experimental": null,
+          "books_compared": 6,
+          "movement": {
+            "status": "matched_book_observations",
+            "first": {
+              "at_utc": "2026-12-01T06:24:57.162460+00:00",
+              "point": null,
+              "american_odds": -190
+            },
+            "last": {
+              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "point": null,
+              "american_odds": -165
+            },
+            "observations": 2
+          },
+          "recommendation": "NO_APROBADA"
+        },
+        {
+          "market": "moneyline",
+          "selection": "Jacksonville Jaguars",
+          "book": "BetMGM",
+          "line": null,
+          "american_odds": -190,
+          "probability_experimental": 0.51381,
+          "ev_experimental_per_dollar": null,
+          "push_probability_experimental": null,
+          "books_compared": 6,
+          "movement": {
+            "status": "matched_book_observations",
+            "first": {
+              "at_utc": "2026-12-01T06:24:57.162460+00:00",
+              "point": null,
+              "american_odds": 160
+            },
+            "last": {
+              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "point": null,
+              "american_odds": 140
+            },
+            "observations": 2
+          },
+          "recommendation": "NO_APROBADA"
+        },
+        {
+          "market": "spread",
+          "selection": "Chicago Bears",
+          "book": "MyBookie.ag",
+          "line": 4.5,
+          "american_odds": -105,
+          "probability_experimental": 0.60507,
+          "ev_experimental_per_dollar": 0.1813,
+          "push_probability_experimental": 0.0,
+          "books_compared": 6,
+          "movement": {
+            "status": "single_archived_observation",
+            "first": {
+              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "point": -3.0,
+              "american_odds": -110
+            }
+          },
+          "recommendation": "NO_APROBADA"
+        },
+        {
+          "market": "spread",
+          "selection": "Jacksonville Jaguars",
+          "book": "BetMGM",
+          "line": -3.5,
+          "american_odds": -108,
+          "probability_experimental": 0.42418,
+          "ev_experimental_per_dollar": -0.1831,
+          "push_probability_experimental": 0.0,
+          "books_compared": 6,
+          "movement": {
+            "status": "matched_book_observations",
+            "first": {
+              "at_utc": "2026-12-01T06:24:57.162460+00:00",
+              "point": 3.5,
+              "american_odds": -110
+            },
+            "last": {
+              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "point": 3.0,
+              "american_odds": -110
+            },
+            "observations": 2
+          },
+          "recommendation": "NO_APROBADA"
+        },
+        {
+          "market": "total",
+          "selection": "Over",
+          "book": "Bovada",
+          "line": 36.0,
+          "american_odds": -110,
+          "probability_experimental": 0.7774,
+          "ev_experimental_per_dollar": 0.5052,
+          "push_probability_experimental": 0.0211,
+          "books_compared": 6,
+          "movement": {
+            "status": "matched_book_observations",
+            "first": {
+              "at_utc": "2026-12-01T06:24:57.162460+00:00",
+              "point": 47.0,
+              "american_odds": -110
+            },
+            "last": {
+              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "point": 43.5,
+              "american_odds": -115
+            },
+            "observations": 2
+          },
+          "recommendation": "NO_APROBADA"
+        },
+        {
+          "market": "total",
+          "selection": "Under",
+          "book": "MyBookie.ag",
+          "line": 38.5,
+          "american_odds": -118,
+          "probability_experimental": 0.26837,
+          "ev_experimental_per_dollar": -0.5042,
+          "push_probability_experimental": 0.0,
+          "books_compared": 6,
+          "movement": {
+            "status": "matched_book_observations",
+            "first": {
+              "at_utc": "2026-12-01T06:24:57.162460+00:00",
+              "point": 47.5,
+              "american_odds": -110
+            },
+            "last": {
+              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "point": 44.0,
+              "american_odds": -110
+            },
+            "observations": 2
+          },
+          "recommendation": "NO_APROBADA"
+        }
+      ],
+      "approved_picks": []
+    },
+    {
+      "game_id": "2026_13_SF_NYG",
+      "week": 13,
+      "kickoff_utc": "2026-12-06T18:02:47+00:00",
+      "away_team": "San Francisco 49ers",
+      "home_team": "New York Giants",
+      "independent_home_margin": -3.28,
+      "independent_total": 47.71,
+      "model_home_win_probability_experimental": 0.38799,
+      "status": "HISTORICO",
+      "blocking_issues": [
+        "availability_quality_not_verified",
+        "game_already_started",
+        "injury_data_not_verified",
+        "not_bettable_game_started",
+        "probabilities_not_prospectively_validated",
+        "qb_not_verified",
+        "source_not_before_kickoff",
+        "sources_not_before_kickoff"
+      ],
+      "best_quotes_by_selection": [
+        {
+          "market": "moneyline",
+          "selection": "New York Giants",
+          "book": "BetMGM",
+          "line": null,
+          "american_odds": 250,
+          "probability_experimental": 0.38799,
+          "ev_experimental_per_dollar": null,
+          "push_probability_experimental": null,
+          "books_compared": 6,
+          "movement": {
+            "status": "matched_book_observations",
+            "first": {
+              "at_utc": "2026-12-01T06:24:57.162460+00:00",
+              "point": null,
+              "american_odds": 225
+            },
+            "last": {
+              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "point": null,
+              "american_odds": 240
+            },
+            "observations": 2
+          },
+          "recommendation": "NO_APROBADA"
+        },
+        {
+          "market": "moneyline",
+          "selection": "San Francisco 49ers",
+          "book": "BetMGM",
+          "line": null,
+          "american_odds": -350,
+          "probability_experimental": 0.58289,
+          "ev_experimental_per_dollar": null,
+          "push_probability_experimental": null,
+          "books_compared": 6,
+          "movement": {
+            "status": "matched_book_observations",
+            "first": {
+              "at_utc": "2026-12-01T06:24:57.162460+00:00",
+              "point": null,
+              "american_odds": -275
+            },
+            "last": {
+              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "point": null,
+              "american_odds": -300
+            },
+            "observations": 2
+          },
+          "recommendation": "NO_APROBADA"
+        },
+        {
+          "market": "spread",
+          "selection": "New York Giants",
+          "book": "Bovada",
+          "line": 6.5,
+          "american_odds": -105,
+          "probability_experimental": 0.59577,
+          "ev_experimental_per_dollar": 0.1632,
+          "push_probability_experimental": 0.0,
+          "books_compared": 6,
+          "movement": {
+            "status": "single_archived_observation",
+            "first": {
+              "at_utc": "2026-12-01T06:24:57.162460+00:00",
+              "point": 6.0,
+              "american_odds": -112
+            }
+          },
+          "recommendation": "NO_APROBADA"
+        },
+        {
+          "market": "spread",
+          "selection": "San Francisco 49ers",
+          "book": "DraftKings",
+          "line": -5.5,
+          "american_odds": -118,
+          "probability_experimental": 0.43364,
+          "ev_experimental_per_dollar": -0.1989,
+          "push_probability_experimental": 0.0,
+          "books_compared": 6,
+          "movement": {
+            "status": "matched_book_observations",
+            "first": {
+              "at_utc": "2026-12-01T06:24:57.162460+00:00",
+              "point": -6.0,
+              "american_odds": -107
+            },
+            "last": {
+              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "point": -6.5,
+              "american_odds": -111
+            },
+            "observations": 2
+          },
+          "recommendation": "NO_APROBADA"
+        },
+        {
+          "market": "total",
+          "selection": "Over",
+          "book": "Bovada",
+          "line": 55.5,
+          "american_odds": -115,
+          "probability_experimental": 0.28519,
+          "ev_experimental_per_dollar": -0.4668,
+          "push_probability_experimental": 0.0,
+          "books_compared": 6,
+          "movement": {
+            "status": "single_archived_observation",
+            "first": {
+              "at_utc": "2026-12-01T06:24:57.162460+00:00",
+              "point": 46.0,
+              "american_odds": -110
+            }
+          },
+          "recommendation": "NO_APROBADA"
+        },
+        {
+          "market": "total",
+          "selection": "Under",
+          "book": "FanDuel",
+          "line": 56.5,
+          "american_odds": -102,
+          "probability_experimental": 0.73902,
+          "ev_experimental_per_dollar": 0.4635,
+          "push_probability_experimental": 0.0,
+          "books_compared": 6,
+          "movement": {
+            "status": "matched_book_observations",
+            "first": {
+              "at_utc": "2026-12-01T06:24:57.162460+00:00",
+              "point": 46.5,
+              "american_odds": -110
+            },
+            "last": {
+              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "point": 45.5,
+              "american_odds": -110
+            },
+            "observations": 2
+          },
+          "recommendation": "NO_APROBADA"
+        }
+      ],
+      "approved_picks": []
+    },
+    {
+      "game_id": "2026_13_LAC_TB",
+      "week": 13,
+      "kickoff_utc": "2026-12-06T18:02:51+00:00",
+      "away_team": "Los Angeles Chargers",
+      "home_team": "Tampa Bay Buccaneers",
+      "independent_home_margin": 8.11,
+      "independent_total": 41.57,
+      "model_home_win_probability_experimental": 0.71664,
+      "status": "HISTORICO",
+      "blocking_issues": [
+        "availability_quality_not_verified",
+        "game_already_started",
+        "injury_data_not_verified",
+        "not_bettable_game_started",
+        "probabilities_not_prospectively_validated",
+        "qb_not_verified",
+        "source_not_before_kickoff",
+        "sources_not_before_kickoff"
+      ],
+      "best_quotes_by_selection": [
+        {
+          "market": "moneyline",
+          "selection": "Los Angeles Chargers",
+          "book": "Bovada",
+          "line": null,
+          "american_odds": 260,
+          "probability_experimental": 0.25844,
+          "ev_experimental_per_dollar": null,
+          "push_probability_experimental": null,
+          "books_compared": 4,
+          "movement": {
+            "status": "matched_book_observations",
+            "first": {
+              "at_utc": "2026-12-01T06:24:57.162460+00:00",
+              "point": null,
+              "american_odds": 290
+            },
+            "last": {
+              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "point": null,
+              "american_odds": 240
+            },
+            "observations": 2
+          },
+          "recommendation": "NO_APROBADA"
+        },
+        {
+          "market": "moneyline",
+          "selection": "Tampa Bay Buccaneers",
+          "book": "Bovada",
+          "line": null,
+          "american_odds": -375,
+          "probability_experimental": 0.71664,
+          "ev_experimental_per_dollar": null,
+          "push_probability_experimental": null,
+          "books_compared": 4,
+          "movement": {
+            "status": "matched_book_observations",
+            "first": {
+              "at_utc": "2026-12-01T06:24:57.162460+00:00",
+              "point": null,
+              "american_odds": -370
+            },
+            "last": {
+              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "point": null,
+              "american_odds": -290
+            },
+            "observations": 2
+          },
+          "recommendation": "NO_APROBADA"
+        },
+        {
+          "market": "spread",
+          "selection": "Los Angeles Chargers",
+          "book": "MyBookie.ag",
+          "line": 6.5,
+          "american_odds": -105,
+          "probability_experimental": 0.45177,
+          "ev_experimental_per_dollar": -0.118,
+          "push_probability_experimental": 0.0,
+          "books_compared": 6,
+          "movement": {
+            "status": "single_archived_observation",
+            "first": {
+              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "point": 6.0,
+              "american_odds": -110
+            }
+          },
+          "recommendation": "NO_APROBADA"
+        },
+        {
+          "market": "spread",
+          "selection": "Tampa Bay Buccaneers",
+          "book": "BetRivers",
+          "line": -7.5,
+          "american_odds": 210,
+          "probability_experimental": 0.51831,
+          "ev_experimental_per_dollar": 0.6068,
+          "push_probability_experimental": 0.0,
+          "books_compared": 6,
+          "movement": {
+            "status": "matched_book_observations",
+            "first": {
+              "at_utc": "2026-11-28T03:44:35.765816+00:00",
+              "point": -5.5,
+              "american_odds": -114
+            },
+            "last": {
+              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "point": -6.0,
+              "american_odds": -109
+            },
+            "observations": 3
+          },
+          "recommendation": "NO_APROBADA"
+        },
+        {
+          "market": "total",
+          "selection": "Over",
+          "book": "FanDuel",
+          "line": 32.5,
+          "american_odds": -112,
+          "probability_experimental": 0.74561,
+          "ev_experimental_per_dollar": 0.4113,
+          "push_probability_experimental": 0.0,
+          "books_compared": 5,
+          "movement": {
+            "status": "matched_book_observations",
+            "first": {
+              "at_utc": "2026-11-28T03:44:35.765816+00:00",
+              "point": 40.5,
+              "american_odds": -115
+            },
+            "last": {
+              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "point": 41.5,
+              "american_odds": -105
+            },
+            "observations": 3
+          },
+          "recommendation": "NO_APROBADA"
+        },
+        {
+          "market": "total",
+          "selection": "Under",
+          "book": "Bovada",
+          "line": 35.0,
+          "american_odds": -110,
+          "probability_experimental": 0.30326,
+          "ev_experimental_per_dollar": -0.3951,
+          "push_probability_experimental": 0.02591,
+          "books_compared": 5,
+          "movement": {
+            "status": "matched_book_observations",
+            "first": {
+              "at_utc": "2026-12-01T06:24:57.162460+00:00",
+              "point": 40.5,
+              "american_odds": -110
+            },
+            "last": {
+              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "point": 41.5,
+              "american_odds": -108
+            },
+            "observations": 2
+          },
+          "recommendation": "NO_APROBADA"
+        }
+      ],
+      "approved_picks": []
+    },
+    {
+      "game_id": "2026_13_GB_NO",
+      "week": 13,
+      "kickoff_utc": "2026-12-06T18:02:54+00:00",
+      "away_team": "Green Bay Packers",
+      "home_team": "New Orleans Saints",
+      "independent_home_margin": -3.2,
+      "independent_total": 43.58,
+      "model_home_win_probability_experimental": 0.3903,
+      "status": "HISTORICO",
+      "blocking_issues": [
+        "availability_quality_not_verified",
+        "game_already_started",
+        "injury_data_not_verified",
+        "not_bettable_game_started",
+        "probabilities_not_prospectively_validated",
+        "qb_not_verified",
+        "source_not_before_kickoff",
+        "sources_not_before_kickoff"
+      ],
+      "best_quotes_by_selection": [
+        {
+          "market": "moneyline",
+          "selection": "Green Bay Packers",
+          "book": "BetMGM",
+          "line": null,
+          "american_odds": -325,
+          "probability_experimental": 0.58053,
+          "ev_experimental_per_dollar": null,
+          "push_probability_experimental": null,
+          "books_compared": 6,
+          "movement": {
+            "status": "matched_book_observations",
+            "first": {
+              "at_utc": "2026-12-01T06:24:57.162460+00:00",
+              "point": null,
+              "american_odds": -325
+            },
+            "last": {
+              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "point": null,
+              "american_odds": -275
+            },
+            "observations": 2
+          },
+          "recommendation": "NO_APROBADA"
+        },
+        {
+          "market": "moneyline",
+          "selection": "New Orleans Saints",
+          "book": "BetMGM",
+          "line": null,
+          "american_odds": 260,
+          "probability_experimental": 0.3903,
+          "ev_experimental_per_dollar": null,
+          "push_probability_experimental": null,
+          "books_compared": 6,
+          "movement": {
+            "status": "matched_book_observations",
+            "first": {
+              "at_utc": "2026-12-01T06:24:57.162460+00:00",
+              "point": null,
+              "american_odds": 270
+            },
+            "last": {
+              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "point": null,
+              "american_odds": 225
+            },
+            "observations": 2
+          },
+          "recommendation": "NO_APROBADA"
+        },
+        {
+          "market": "spread",
+          "selection": "Green Bay Packers",
+          "book": "FanDuel",
+          "line": -5.5,
+          "american_odds": 102,
+          "probability_experimental": 0.43127,
+          "ev_experimental_per_dollar": -0.1288,
+          "push_probability_experimental": 0.0,
+          "books_compared": 6,
+          "movement": {
+            "status": "matched_book_observations",
+            "first": {
+              "at_utc": "2026-11-28T03:44:35.765816+00:00",
+              "point": -5.5,
+              "american_odds": -105
+            },
+            "last": {
+              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "point": -6.5,
+              "american_odds": -104
+            },
+            "observations": 3
+          },
+          "recommendation": "NO_APROBADA"
+        },
+        {
+          "market": "spread",
+          "selection": "New Orleans Saints",
+          "book": "BetRivers",
+          "line": 5.5,
+          "american_odds": -107,
+          "probability_experimental": 0.56873,
+          "ev_experimental_per_dollar": 0.1003,
+          "push_probability_experimental": 0.0,
+          "books_compared": 6,
+          "movement": {
+            "status": "matched_book_observations",
+            "first": {
+              "at_utc": "2026-11-28T03:44:35.765816+00:00",
+              "point": 5.5,
+              "american_odds": -110
+            },
+            "last": {
+              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "point": 6.0,
+              "american_odds": -109
+            },
+            "observations": 3
+          },
+          "recommendation": "NO_APROBADA"
+        },
+        {
+          "market": "total",
+          "selection": "Over",
+          "book": "BetRivers",
+          "line": 44.5,
+          "american_odds": -112,
+          "probability_experimental": 0.47328,
+          "ev_experimental_per_dollar": -0.1041,
+          "push_probability_experimental": 0.0,
+          "books_compared": 6,
+          "movement": {
+            "status": "matched_book_observations",
+            "first": {
+              "at_utc": "2026-11-28T03:44:35.765816+00:00",
+              "point": 45.5,
+              "american_odds": -107
+            },
+            "last": {
+              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "point": 43.5,
+              "american_odds": -108
+            },
+            "observations": 3
+          },
+          "recommendation": "NO_APROBADA"
+        },
+        {
+          "market": "total",
+          "selection": "Under",
+          "book": "BetMGM",
+          "line": 46.5,
+          "american_odds": 100,
+          "probability_experimental": 0.58423,
+          "ev_experimental_per_dollar": 0.1685,
+          "push_probability_experimental": 0.0,
+          "books_compared": 6,
+          "movement": {
+            "status": "matched_book_observations",
+            "first": {
+              "at_utc": "2026-12-01T06:24:57.162460+00:00",
+              "point": 44.5,
+              "american_odds": -112
+            },
+            "last": {
+              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "point": 43.5,
+              "american_odds": -110
+            },
+            "observations": 2
           },
           "recommendation": "NO_APROBADA"
         }
@@ -1109,11 +1272,11 @@
               "american_odds": -1200
             },
             "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "at_utc": "2026-12-06T19:07:17.037060+00:00",
               "point": null,
               "american_odds": -1600
             },
-            "observations": 2
+            "observations": 3
           },
           "recommendation": "NO_APROBADA"
         },
@@ -1135,26 +1298,37 @@
               "american_odds": 850
             },
             "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "at_utc": "2026-12-06T19:07:17.037060+00:00",
               "point": null,
               "american_odds": 1050
             },
-            "observations": 2
+            "observations": 3
           },
           "recommendation": "NO_APROBADA"
         },
         {
           "market": "spread",
           "selection": "Denver Broncos",
-          "book": "LowVig.ag",
-          "line": -17.0,
-          "american_odds": -105,
-          "probability_experimental": 0.1956,
-          "ev_experimental_per_dollar": -0.5967,
-          "push_probability_experimental": 0.02146,
+          "book": "MyBookie.ag",
+          "line": -16.5,
+          "american_odds": -110,
+          "probability_experimental": 0.21706,
+          "ev_experimental_per_dollar": -0.5856,
+          "push_probability_experimental": 0.0,
           "books_compared": 9,
           "movement": {
-            "status": "insufficient_matched_history"
+            "status": "matched_book_observations",
+            "first": {
+              "at_utc": "2026-12-01T06:24:57.162460+00:00",
+              "point": -14.5,
+              "american_odds": -110
+            },
+            "last": {
+              "at_utc": "2026-12-06T19:07:17.037060+00:00",
+              "point": -16.5,
+              "american_odds": -110
+            },
+            "observations": 3
           },
           "recommendation": "NO_APROBADA"
         },
@@ -1163,9 +1337,9 @@
           "selection": "Miami Dolphins",
           "book": "DraftKings",
           "line": 16.5,
-          "american_odds": 102,
+          "american_odds": 101,
           "probability_experimental": 0.78294,
-          "ev_experimental_per_dollar": 0.5815,
+          "ev_experimental_per_dollar": 0.5737,
           "push_probability_experimental": 0.0,
           "books_compared": 9,
           "movement": {
@@ -1176,52 +1350,52 @@
               "american_odds": -106
             },
             "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "at_utc": "2026-12-06T19:07:17.037060+00:00",
               "point": 16.5,
-              "american_odds": 102
+              "american_odds": 101
             },
-            "observations": 2
+            "observations": 3
           },
           "recommendation": "NO_APROBADA"
         },
         {
           "market": "total",
           "selection": "Over",
-          "book": "LowVig.ag",
-          "line": 36.0,
-          "american_odds": -107,
-          "probability_experimental": 0.65244,
-          "ev_experimental_per_dollar": 0.2887,
-          "push_probability_experimental": 0.02651,
-          "books_compared": 9,
-          "movement": {
-            "status": "insufficient_matched_history"
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Under",
           "book": "Bovada",
-          "line": 36.5,
-          "american_odds": -108,
-          "probability_experimental": 0.34756,
-          "ev_experimental_per_dollar": -0.3306,
-          "push_probability_experimental": 0.0,
+          "line": 37.0,
+          "american_odds": -105,
+          "probability_experimental": 0.62517,
+          "ev_experimental_per_dollar": 0.2478,
+          "push_probability_experimental": 0.02728,
           "books_compared": 9,
           "movement": {
             "status": "matched_book_observations",
             "first": {
               "at_utc": "2026-12-01T06:24:57.162460+00:00",
               "point": 36.0,
-              "american_odds": -115
+              "american_odds": -105
             },
             "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 36.5,
-              "american_odds": -108
+              "at_utc": "2026-12-06T19:07:17.037060+00:00",
+              "point": 37.0,
+              "american_odds": -105
             },
-            "observations": 2
+            "observations": 3
+          },
+          "recommendation": "NO_APROBADA"
+        },
+        {
+          "market": "total",
+          "selection": "Under",
+          "book": "LowVig.ag",
+          "line": 37.0,
+          "american_odds": -104,
+          "probability_experimental": 0.34756,
+          "ev_experimental_per_dollar": -0.291,
+          "push_probability_experimental": 0.02728,
+          "books_compared": 9,
+          "movement": {
+            "status": "insufficient_matched_history"
           },
           "recommendation": "NO_APROBADA"
         }
@@ -1250,7 +1424,7 @@
           "selection": "Arizona Cardinals",
           "book": "BetMGM",
           "line": null,
-          "american_odds": 165,
+          "american_odds": 175,
           "probability_experimental": 0.56281,
           "ev_experimental_per_dollar": null,
           "push_probability_experimental": null,
@@ -1263,11 +1437,11 @@
               "american_odds": 185
             },
             "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "at_utc": "2026-12-06T19:07:17.037060+00:00",
               "point": null,
-              "american_odds": 165
+              "american_odds": 175
             },
-            "observations": 2
+            "observations": 3
           },
           "recommendation": "NO_APROBADA"
         },
@@ -1276,7 +1450,7 @@
           "selection": "Philadelphia Eagles",
           "book": "BetMGM",
           "line": null,
-          "american_odds": -200,
+          "american_odds": -210,
           "probability_experimental": 0.40774,
           "ev_experimental_per_dollar": null,
           "push_probability_experimental": null,
@@ -1289,37 +1463,37 @@
               "american_odds": -225
             },
             "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "at_utc": "2026-12-06T19:07:17.037060+00:00",
               "point": null,
-              "american_odds": -200
+              "american_odds": -210
             },
-            "observations": 2
+            "observations": 3
           },
           "recommendation": "NO_APROBADA"
         },
         {
           "market": "spread",
           "selection": "Arizona Cardinals",
-          "book": "MyBookie.ag",
-          "line": 4.5,
-          "american_odds": -110,
-          "probability_experimental": 0.7035,
-          "ev_experimental_per_dollar": 0.343,
+          "book": "FanDuel",
+          "line": 3.5,
+          "american_odds": 100,
+          "probability_experimental": 0.67696,
+          "ev_experimental_per_dollar": 0.3539,
           "push_probability_experimental": 0.0,
           "books_compared": 9,
           "movement": {
             "status": "matched_book_observations",
             "first": {
-              "at_utc": "2026-12-01T06:24:57.162460+00:00",
-              "point": 4.5,
-              "american_odds": -110
+              "at_utc": "2026-11-28T03:44:35.765816+00:00",
+              "point": 3.5,
+              "american_odds": -115
             },
             "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 4.5,
-              "american_odds": -110
+              "at_utc": "2026-12-06T19:07:17.037060+00:00",
+              "point": 3.5,
+              "american_odds": 100
             },
-            "observations": 2
+            "observations": 4
           },
           "recommendation": "NO_APROBADA"
         },
@@ -1327,11 +1501,11 @@
           "market": "spread",
           "selection": "Philadelphia Eagles",
           "book": "BetMGM",
-          "line": -3.5,
-          "american_odds": -112,
-          "probability_experimental": 0.32304,
-          "ev_experimental_per_dollar": -0.3885,
-          "push_probability_experimental": 0.0,
+          "line": -4.0,
+          "american_odds": -105,
+          "probability_experimental": 0.2965,
+          "ev_experimental_per_dollar": -0.3946,
+          "push_probability_experimental": 0.02654,
           "books_compared": 9,
           "movement": {
             "status": "matched_book_observations",
@@ -1341,35 +1515,9 @@
               "american_odds": -110
             },
             "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": -3.5,
-              "american_odds": -112
-            },
-            "observations": 2
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Over",
-          "book": "BetRivers",
-          "line": 37.5,
-          "american_odds": -112,
-          "probability_experimental": 0.61574,
-          "ev_experimental_per_dollar": 0.1655,
-          "push_probability_experimental": 0.0,
-          "books_compared": 9,
-          "movement": {
-            "status": "matched_book_observations",
-            "first": {
-              "at_utc": "2026-11-28T03:44:35.765816+00:00",
-              "point": 37.5,
-              "american_odds": 100
-            },
-            "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 37.5,
-              "american_odds": -112
+              "at_utc": "2026-12-06T19:07:17.037060+00:00",
+              "point": -4.0,
+              "american_odds": -105
             },
             "observations": 3
           },
@@ -1377,16 +1525,53 @@
         },
         {
           "market": "total",
-          "selection": "Under",
-          "book": "LowVig.ag",
-          "line": 38.0,
-          "american_odds": -107,
-          "probability_experimental": 0.38426,
-          "ev_experimental_per_dollar": -0.2285,
-          "push_probability_experimental": 0.02811,
+          "selection": "Over",
+          "book": "FanDuel",
+          "line": 38.5,
+          "american_odds": 100,
+          "probability_experimental": 0.58763,
+          "ev_experimental_per_dollar": 0.1753,
+          "push_probability_experimental": 0.0,
           "books_compared": 9,
           "movement": {
-            "status": "insufficient_matched_history"
+            "status": "matched_book_observations",
+            "first": {
+              "at_utc": "2026-11-28T03:44:35.765816+00:00",
+              "point": 37.5,
+              "american_odds": -105
+            },
+            "last": {
+              "at_utc": "2026-12-06T19:07:17.037060+00:00",
+              "point": 38.5,
+              "american_odds": 100
+            },
+            "observations": 4
+          },
+          "recommendation": "NO_APROBADA"
+        },
+        {
+          "market": "total",
+          "selection": "Under",
+          "book": "Bovada",
+          "line": 38.5,
+          "american_odds": -110,
+          "probability_experimental": 0.41237,
+          "ev_experimental_per_dollar": -0.2127,
+          "push_probability_experimental": 0.0,
+          "books_compared": 9,
+          "movement": {
+            "status": "matched_book_observations",
+            "first": {
+              "at_utc": "2026-12-01T06:24:57.162460+00:00",
+              "point": 38.0,
+              "american_odds": -110
+            },
+            "last": {
+              "at_utc": "2026-12-06T19:07:17.037060+00:00",
+              "point": 38.5,
+              "american_odds": -110
+            },
+            "observations": 3
           },
           "recommendation": "NO_APROBADA"
         }
@@ -1415,7 +1600,7 @@
           "selection": "Buffalo Bills",
           "book": "BetMGM",
           "line": null,
-          "american_odds": -475,
+          "american_odds": -450,
           "probability_experimental": 0.4964,
           "ev_experimental_per_dollar": null,
           "push_probability_experimental": null,
@@ -1428,11 +1613,11 @@
               "american_odds": -500
             },
             "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "at_utc": "2026-12-06T19:07:17.037060+00:00",
               "point": null,
-              "american_odds": -475
+              "american_odds": -450
             },
-            "observations": 2
+            "observations": 3
           },
           "recommendation": "NO_APROBADA"
         },
@@ -1441,7 +1626,7 @@
           "selection": "New England Patriots",
           "book": "BetMGM",
           "line": null,
-          "american_odds": 360,
+          "american_odds": 350,
           "probability_experimental": 0.47359,
           "ev_experimental_per_dollar": null,
           "push_probability_experimental": null,
@@ -1454,76 +1639,61 @@
               "american_odds": 400
             },
             "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "at_utc": "2026-12-06T19:07:17.037060+00:00",
               "point": null,
-              "american_odds": 360
+              "american_odds": 350
             },
-            "observations": 2
+            "observations": 3
           },
           "recommendation": "NO_APROBADA"
         },
         {
           "market": "spread",
           "selection": "Buffalo Bills",
-          "book": "BetMGM",
-          "line": -8.5,
+          "book": "Bovada",
+          "line": -8.0,
           "american_odds": -110,
           "probability_experimental": 0.27051,
-          "ev_experimental_per_dollar": -0.4836,
-          "push_probability_experimental": 0.0,
+          "ev_experimental_per_dollar": -0.4581,
+          "push_probability_experimental": 0.02547,
           "books_compared": 9,
           "movement": {
             "status": "matched_book_observations",
             "first": {
               "at_utc": "2026-12-01T06:24:57.162460+00:00",
-              "point": -10.0,
-              "american_odds": -108
+              "point": -9.5,
+              "american_odds": -112
             },
             "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": -8.5,
+              "at_utc": "2026-12-06T19:07:17.037060+00:00",
+              "point": -8.0,
               "american_odds": -110
             },
-            "observations": 2
+            "observations": 3
           },
           "recommendation": "NO_APROBADA"
         },
         {
           "market": "spread",
           "selection": "New England Patriots",
-          "book": "LowVig.ag",
-          "line": 9.0,
-          "american_odds": -106,
+          "book": "BetMGM",
+          "line": 8.5,
+          "american_odds": -105,
           "probability_experimental": 0.72949,
-          "ev_experimental_per_dollar": 0.442,
-          "push_probability_experimental": 0.02433,
-          "books_compared": 9,
-          "movement": {
-            "status": "insufficient_matched_history"
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Over",
-          "book": "DraftKings",
-          "line": 44.5,
-          "american_odds": -102,
-          "probability_experimental": 0.6096,
-          "ev_experimental_per_dollar": 0.2072,
+          "ev_experimental_per_dollar": 0.4242,
           "push_probability_experimental": 0.0,
           "books_compared": 9,
           "movement": {
             "status": "matched_book_observations",
             "first": {
-              "at_utc": "2026-11-28T03:44:35.765816+00:00",
-              "point": 44.5,
-              "american_odds": -109
+              "at_utc": "2026-12-01T06:24:57.162460+00:00",
+              "point": 10.0,
+              "american_odds": -110
             },
             "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 44.5,
-              "american_odds": -102
+              "at_utc": "2026-12-06T19:07:17.037060+00:00",
+              "point": 8.5,
+              "american_odds": -105
             },
             "observations": 3
           },
@@ -1531,13 +1701,39 @@
         },
         {
           "market": "total",
+          "selection": "Over",
+          "book": "BetRivers",
+          "line": 44.0,
+          "american_odds": -114,
+          "probability_experimental": 0.6096,
+          "ev_experimental_per_dollar": 0.172,
+          "push_probability_experimental": 0.02765,
+          "books_compared": 9,
+          "movement": {
+            "status": "matched_book_observations",
+            "first": {
+              "at_utc": "2026-11-28T03:44:35.765816+00:00",
+              "point": 43.5,
+              "american_odds": -120
+            },
+            "last": {
+              "at_utc": "2026-12-06T19:07:17.037060+00:00",
+              "point": 44.0,
+              "american_odds": -114
+            },
+            "observations": 4
+          },
+          "recommendation": "NO_APROBADA"
+        },
+        {
+          "market": "total",
           "selection": "Under",
           "book": "LowVig.ag",
-          "line": 44.0,
-          "american_odds": -105,
-          "probability_experimental": 0.36274,
-          "ev_experimental_per_dollar": -0.2641,
-          "push_probability_experimental": 0.02765,
+          "line": 44.5,
+          "american_odds": -102,
+          "probability_experimental": 0.3904,
+          "ev_experimental_per_dollar": -0.2269,
+          "push_probability_experimental": 0.0,
           "books_compared": 9,
           "movement": {
             "status": "insufficient_matched_history"
@@ -1569,7 +1765,7 @@
           "selection": "Carolina Panthers",
           "book": "BetMGM",
           "line": null,
-          "american_odds": 260,
+          "american_odds": 250,
           "probability_experimental": 0.45773,
           "ev_experimental_per_dollar": null,
           "push_probability_experimental": null,
@@ -1582,11 +1778,11 @@
               "american_odds": 240
             },
             "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "at_utc": "2026-12-06T19:07:17.037060+00:00",
               "point": null,
-              "american_odds": 260
+              "american_odds": 250
             },
-            "observations": 2
+            "observations": 3
           },
           "recommendation": "NO_APROBADA"
         },
@@ -1595,7 +1791,7 @@
           "selection": "Minnesota Vikings",
           "book": "BetMGM",
           "line": null,
-          "american_odds": -325,
+          "american_odds": -300,
           "probability_experimental": 0.51231,
           "ev_experimental_per_dollar": null,
           "push_probability_experimental": null,
@@ -1608,22 +1804,48 @@
               "american_odds": -295
             },
             "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "at_utc": "2026-12-06T19:07:17.037060+00:00",
               "point": null,
-              "american_odds": -325
+              "american_odds": -300
             },
-            "observations": 2
+            "observations": 3
           },
           "recommendation": "NO_APROBADA"
         },
         {
           "market": "spread",
           "selection": "Carolina Panthers",
-          "book": "LowVig.ag",
-          "line": 7.0,
-          "american_odds": -104,
+          "book": "BetMGM",
+          "line": 6.5,
+          "american_odds": -102,
           "probability_experimental": 0.66306,
-          "ev_experimental_per_dollar": 0.3276,
+          "ev_experimental_per_dollar": 0.3131,
+          "push_probability_experimental": 0.0,
+          "books_compared": 9,
+          "movement": {
+            "status": "matched_book_observations",
+            "first": {
+              "at_utc": "2026-12-01T06:24:57.162460+00:00",
+              "point": 6.5,
+              "american_odds": -108
+            },
+            "last": {
+              "at_utc": "2026-12-06T19:07:17.037060+00:00",
+              "point": 6.5,
+              "american_odds": -102
+            },
+            "observations": 3
+          },
+          "recommendation": "NO_APROBADA"
+        },
+        {
+          "market": "spread",
+          "selection": "Minnesota Vikings",
+          "book": "LowVig.ag",
+          "line": -7.0,
+          "american_odds": 104,
+          "probability_experimental": 0.30991,
+          "ev_experimental_per_dollar": -0.3408,
           "push_probability_experimental": 0.02703,
           "books_compared": 9,
           "movement": {
@@ -1632,39 +1854,13 @@
           "recommendation": "NO_APROBADA"
         },
         {
-          "market": "spread",
-          "selection": "Minnesota Vikings",
-          "book": "Bovada",
-          "line": -7.0,
-          "american_odds": -105,
-          "probability_experimental": 0.30991,
-          "ev_experimental_per_dollar": -0.3679,
-          "push_probability_experimental": 0.02703,
-          "books_compared": 9,
-          "movement": {
-            "status": "matched_book_observations",
-            "first": {
-              "at_utc": "2026-12-01T06:24:57.162460+00:00",
-              "point": -6.5,
-              "american_odds": -110
-            },
-            "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": -7.0,
-              "american_odds": -105
-            },
-            "observations": 2
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
           "market": "total",
           "selection": "Over",
           "book": "BetRivers",
-          "line": 43.5,
-          "american_odds": -118,
-          "probability_experimental": 0.51395,
-          "ev_experimental_per_dollar": -0.0505,
+          "line": 44.5,
+          "american_odds": -108,
+          "probability_experimental": 0.48489,
+          "ev_experimental_per_dollar": -0.0661,
           "push_probability_experimental": 0.0,
           "books_compared": 9,
           "movement": {
@@ -1675,11 +1871,11 @@
               "american_odds": -115
             },
             "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 43.5,
-              "american_odds": -118
+              "at_utc": "2026-12-06T19:07:17.037060+00:00",
+              "point": 44.5,
+              "american_odds": -108
             },
-            "observations": 3
+            "observations": 4
           },
           "recommendation": "NO_APROBADA"
         },
@@ -1688,9 +1884,9 @@
           "selection": "Under",
           "book": "LowVig.ag",
           "line": 44.5,
-          "american_odds": -107,
+          "american_odds": -102,
           "probability_experimental": 0.51511,
-          "ev_experimental_per_dollar": -0.0035,
+          "ev_experimental_per_dollar": 0.0201,
           "push_probability_experimental": 0.0,
           "books_compared": 9,
           "movement": {
@@ -1736,11 +1932,11 @@
               "american_odds": -145
             },
             "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "at_utc": "2026-12-06T19:07:17.037060+00:00",
               "point": null,
               "american_odds": -130
             },
-            "observations": 2
+            "observations": 3
           },
           "recommendation": "NO_APROBADA"
         },
@@ -1762,75 +1958,38 @@
               "american_odds": 125
             },
             "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "at_utc": "2026-12-06T19:07:17.037060+00:00",
               "point": null,
               "american_odds": 110
             },
-            "observations": 2
+            "observations": 3
           },
           "recommendation": "NO_APROBADA"
         },
         {
           "market": "spread",
           "selection": "Houston Texans",
-          "book": "BetUS",
-          "line": -1.0,
-          "american_odds": -120,
-          "probability_experimental": 0.42565,
-          "ev_experimental_per_dollar": -0.19,
-          "push_probability_experimental": 0.02969,
+          "book": "LowVig.ag",
+          "line": -2.0,
+          "american_odds": -103,
+          "probability_experimental": 0.39638,
+          "ev_experimental_per_dollar": -0.1895,
+          "push_probability_experimental": 0.02927,
           "books_compared": 9,
           "movement": {
-            "status": "matched_book_observations",
-            "first": {
-              "at_utc": "2026-12-01T06:24:57.162460+00:00",
-              "point": -3.0,
-              "american_odds": -105
-            },
-            "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": -1.0,
-              "american_odds": -120
-            },
-            "observations": 2
+            "status": "insufficient_matched_history"
           },
           "recommendation": "NO_APROBADA"
         },
         {
           "market": "spread",
           "selection": "Pittsburgh Steelers",
-          "book": "BetRivers",
-          "line": 2.5,
-          "american_odds": -107,
-          "probability_experimental": 0.60362,
-          "ev_experimental_per_dollar": 0.1678,
-          "push_probability_experimental": 0.0,
-          "books_compared": 9,
-          "movement": {
-            "status": "matched_book_observations",
-            "first": {
-              "at_utc": "2026-12-01T06:24:57.162460+00:00",
-              "point": 3.0,
-              "american_odds": -110
-            },
-            "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 2.5,
-              "american_odds": -107
-            },
-            "observations": 2
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Over",
           "book": "LowVig.ag",
-          "line": 37.0,
-          "american_odds": -105,
-          "probability_experimental": 0.73283,
-          "ev_experimental_per_dollar": 0.4542,
-          "push_probability_experimental": 0.02341,
+          "line": 2.0,
+          "american_odds": -107,
+          "probability_experimental": 0.57435,
+          "ev_experimental_per_dollar": 0.1404,
+          "push_probability_experimental": 0.02927,
           "books_compared": 9,
           "movement": {
             "status": "insufficient_matched_history"
@@ -1839,12 +1998,12 @@
         },
         {
           "market": "total",
-          "selection": "Under",
+          "selection": "Over",
           "book": "FanDuel",
-          "line": 37.5,
-          "american_odds": -115,
-          "probability_experimental": 0.26717,
-          "ev_experimental_per_dollar": -0.5005,
+          "line": 36.5,
+          "american_odds": -105,
+          "probability_experimental": 0.75624,
+          "ev_experimental_per_dollar": 0.4765,
           "push_probability_experimental": 0.0,
           "books_compared": 9,
           "movement": {
@@ -1852,14 +2011,40 @@
             "first": {
               "at_utc": "2026-12-01T06:24:57.162460+00:00",
               "point": 40.5,
-              "american_odds": -105
-            },
-            "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 37.5,
               "american_odds": -115
             },
-            "observations": 2
+            "last": {
+              "at_utc": "2026-12-06T19:07:17.037060+00:00",
+              "point": 36.5,
+              "american_odds": -105
+            },
+            "observations": 3
+          },
+          "recommendation": "NO_APROBADA"
+        },
+        {
+          "market": "total",
+          "selection": "Under",
+          "book": "DraftKings",
+          "line": 36.5,
+          "american_odds": -108,
+          "probability_experimental": 0.24376,
+          "ev_experimental_per_dollar": -0.5305,
+          "push_probability_experimental": 0.0,
+          "books_compared": 9,
+          "movement": {
+            "status": "matched_book_observations",
+            "first": {
+              "at_utc": "2026-12-01T06:24:57.162460+00:00",
+              "point": 40.5,
+              "american_odds": -111
+            },
+            "last": {
+              "at_utc": "2026-12-06T19:07:17.037060+00:00",
+              "point": 36.5,
+              "american_odds": -108
+            },
+            "observations": 3
           },
           "recommendation": "NO_APROBADA"
         }
@@ -1888,7 +2073,7 @@
           "selection": "Dallas Cowboys",
           "book": "BetMGM",
           "line": null,
-          "american_odds": 240,
+          "american_odds": 260,
           "probability_experimental": 0.51201,
           "ev_experimental_per_dollar": null,
           "push_probability_experimental": null,
@@ -1901,11 +2086,11 @@
               "american_odds": 250
             },
             "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "at_utc": "2026-12-06T19:07:17.037060+00:00",
               "point": null,
-              "american_odds": 240
+              "american_odds": 260
             },
-            "observations": 2
+            "observations": 3
           },
           "recommendation": "NO_APROBADA"
         },
@@ -1914,7 +2099,7 @@
           "selection": "Seattle Seahawks",
           "book": "BetMGM",
           "line": null,
-          "american_odds": -300,
+          "american_odds": -325,
           "probability_experimental": 0.45803,
           "ev_experimental_per_dollar": null,
           "push_probability_experimental": null,
@@ -1927,52 +2112,63 @@
               "american_odds": -300
             },
             "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "at_utc": "2026-12-06T19:07:17.037060+00:00",
               "point": null,
-              "american_odds": -300
+              "american_odds": -325
             },
-            "observations": 2
+            "observations": 3
           },
           "recommendation": "NO_APROBADA"
         },
         {
           "market": "spread",
           "selection": "Dallas Cowboys",
-          "book": "BetMGM",
+          "book": "FanDuel",
           "line": 6.5,
-          "american_odds": -105,
+          "american_odds": -104,
           "probability_experimental": 0.71126,
-          "ev_experimental_per_dollar": 0.3887,
+          "ev_experimental_per_dollar": 0.3952,
           "push_probability_experimental": 0.0,
           "books_compared": 9,
           "movement": {
             "status": "matched_book_observations",
             "first": {
-              "at_utc": "2026-12-01T06:24:57.162460+00:00",
+              "at_utc": "2026-11-28T03:44:35.765816+00:00",
               "point": 6.5,
-              "american_odds": -105
+              "american_odds": -115
             },
             "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "at_utc": "2026-12-06T19:07:17.037060+00:00",
               "point": 6.5,
-              "american_odds": -105
+              "american_odds": -104
             },
-            "observations": 2
+            "observations": 4
           },
           "recommendation": "NO_APROBADA"
         },
         {
           "market": "spread",
           "selection": "Seattle Seahawks",
-          "book": "LowVig.ag",
-          "line": -7.0,
-          "american_odds": 112,
-          "probability_experimental": 0.26358,
-          "ev_experimental_per_dollar": -0.4161,
-          "push_probability_experimental": 0.02516,
+          "book": "BetRivers",
+          "line": -6.5,
+          "american_odds": -108,
+          "probability_experimental": 0.28874,
+          "ev_experimental_per_dollar": -0.4439,
+          "push_probability_experimental": 0.0,
           "books_compared": 9,
           "movement": {
-            "status": "insufficient_matched_history"
+            "status": "matched_book_observations",
+            "first": {
+              "at_utc": "2026-11-28T03:44:35.765816+00:00",
+              "point": -6.5,
+              "american_odds": -110
+            },
+            "last": {
+              "at_utc": "2026-12-06T19:07:17.037060+00:00",
+              "point": -6.5,
+              "american_odds": -108
+            },
+            "observations": 4
           },
           "recommendation": "NO_APROBADA"
         },
@@ -1994,18 +2190,18 @@
               "american_odds": -110
             },
             "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
+              "at_utc": "2026-12-06T19:07:17.037060+00:00",
               "point": 51.5,
               "american_odds": -105
             },
-            "observations": 3
+            "observations": 4
           },
           "recommendation": "NO_APROBADA"
         },
         {
           "market": "total",
           "selection": "Under",
-          "book": "DraftKings",
+          "book": "LowVig.ag",
           "line": 51.5,
           "american_odds": -103,
           "probability_experimental": 0.61435,
@@ -2013,1887 +2209,7 @@
           "push_probability_experimental": 0.0,
           "books_compared": 9,
           "movement": {
-            "status": "matched_book_observations",
-            "first": {
-              "at_utc": "2026-11-28T03:44:35.765816+00:00",
-              "point": 51.5,
-              "american_odds": -110
-            },
-            "last": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 51.5,
-              "american_odds": -103
-            },
-            "observations": 3
-          },
-          "recommendation": "NO_APROBADA"
-        }
-      ],
-      "approved_picks": []
-    },
-    {
-      "game_id": "2026_14_MIN_NE",
-      "week": 14,
-      "kickoff_utc": "2026-12-11T01:15:00+00:00",
-      "away_team": "Minnesota Vikings",
-      "home_team": "New England Patriots",
-      "independent_home_margin": 5.79,
-      "independent_total": 45.01,
-      "model_home_win_probability_experimental": 0.65477,
-      "status": "SEGUIMIENTO_SIN_APROBACION",
-      "blocking_issues": [
-        "availability_quality_not_verified",
-        "future_week_injury_data_missing",
-        "injury_data_not_verified",
-        "probabilities_not_prospectively_validated",
-        "qb_not_verified"
-      ],
-      "best_quotes_by_selection": [
-        {
-          "market": "moneyline",
-          "selection": "Minnesota Vikings",
-          "book": "BetRivers",
-          "line": null,
-          "american_odds": -275,
-          "probability_experimental": 0.31792,
-          "ev_experimental_per_dollar": null,
-          "push_probability_experimental": null,
-          "books_compared": 3,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": null,
-              "american_odds": -275
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "moneyline",
-          "selection": "New England Patriots",
-          "book": "BetRivers",
-          "line": null,
-          "american_odds": 215,
-          "probability_experimental": 0.65477,
-          "ev_experimental_per_dollar": null,
-          "push_probability_experimental": null,
-          "books_compared": 3,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": null,
-              "american_odds": 215
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "spread",
-          "selection": "Minnesota Vikings",
-          "book": "BetUS",
-          "line": -5.0,
-          "american_odds": -110,
-          "probability_experimental": 0.19768,
-          "ev_experimental_per_dollar": -0.601,
-          "push_probability_experimental": 0.02159,
-          "books_compared": 6,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": -5.0,
-              "american_odds": -110
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "spread",
-          "selection": "New England Patriots",
-          "book": "LowVig.ag",
-          "line": 5.5,
-          "american_odds": 100,
-          "probability_experimental": 0.80232,
-          "ev_experimental_per_dollar": 0.6046,
-          "push_probability_experimental": 0.0,
-          "books_compared": 6,
-          "movement": {
             "status": "insufficient_matched_history"
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Over",
-          "book": "BetUS",
-          "line": 38.0,
-          "american_odds": -110,
-          "probability_experimental": 0.68234,
-          "ev_experimental_per_dollar": 0.3281,
-          "push_probability_experimental": 0.02551,
-          "books_compared": 6,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 38.0,
-              "american_odds": -110
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Under",
-          "book": "DraftKings",
-          "line": 38.5,
-          "american_odds": -103,
-          "probability_experimental": 0.31766,
-          "ev_experimental_per_dollar": -0.3739,
-          "push_probability_experimental": 0.0,
-          "books_compared": 6,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 38.5,
-              "american_odds": -103
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        }
-      ],
-      "approved_picks": []
-    },
-    {
-      "game_id": "2026_14_ATL_CLE",
-      "week": 14,
-      "kickoff_utc": "2026-12-13T18:00:00+00:00",
-      "away_team": "Atlanta Falcons",
-      "home_team": "Cleveland Browns",
-      "independent_home_margin": 3.7,
-      "independent_total": 44.0,
-      "model_home_win_probability_experimental": 0.59518,
-      "status": "SEGUIMIENTO_SIN_APROBACION",
-      "blocking_issues": [
-        "availability_quality_not_verified",
-        "future_week_injury_data_missing",
-        "injury_data_not_verified",
-        "probabilities_not_prospectively_validated",
-        "qb_not_verified"
-      ],
-      "best_quotes_by_selection": [
-        {
-          "market": "moneyline",
-          "selection": "Atlanta Falcons",
-          "book": "BetRivers",
-          "line": null,
-          "american_odds": 100,
-          "probability_experimental": 0.37593,
-          "ev_experimental_per_dollar": null,
-          "push_probability_experimental": null,
-          "books_compared": 3,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": null,
-              "american_odds": 100
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "moneyline",
-          "selection": "Cleveland Browns",
-          "book": "BetRivers",
-          "line": null,
-          "american_odds": -122,
-          "probability_experimental": 0.59518,
-          "ev_experimental_per_dollar": null,
-          "push_probability_experimental": null,
-          "books_compared": 3,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": null,
-              "american_odds": -122
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "spread",
-          "selection": "Atlanta Falcons",
-          "book": "BetUS",
-          "line": 2.5,
-          "american_odds": -110,
-          "probability_experimental": 0.46401,
-          "ev_experimental_per_dollar": -0.1142,
-          "push_probability_experimental": 0.0,
-          "books_compared": 6,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 2.5,
-              "american_odds": -110
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "spread",
-          "selection": "Cleveland Browns",
-          "book": "DraftKings",
-          "line": -1.5,
-          "american_odds": -104,
-          "probability_experimental": 0.56577,
-          "ev_experimental_per_dollar": 0.1098,
-          "push_probability_experimental": 0.0,
-          "books_compared": 6,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": -1.5,
-              "american_odds": -104
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Over",
-          "book": "BetUS",
-          "line": 39.5,
-          "american_odds": -110,
-          "probability_experimental": 0.62848,
-          "ev_experimental_per_dollar": 0.1998,
-          "push_probability_experimental": 0.0,
-          "books_compared": 6,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 39.5,
-              "american_odds": -110
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Under",
-          "book": "DraftKings",
-          "line": 40.5,
-          "american_odds": -109,
-          "probability_experimental": 0.39937,
-          "ev_experimental_per_dollar": -0.2342,
-          "push_probability_experimental": 0.0,
-          "books_compared": 6,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 40.5,
-              "american_odds": -109
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        }
-      ],
-      "approved_picks": []
-    },
-    {
-      "game_id": "2026_14_CHI_MIA",
-      "week": 14,
-      "kickoff_utc": "2026-12-13T18:00:00+00:00",
-      "away_team": "Chicago Bears",
-      "home_team": "Miami Dolphins",
-      "independent_home_margin": -4.94,
-      "independent_total": 44.15,
-      "model_home_win_probability_experimental": 0.34108,
-      "status": "SEGUIMIENTO_SIN_APROBACION",
-      "blocking_issues": [
-        "availability_quality_not_verified",
-        "future_week_injury_data_missing",
-        "injury_data_not_verified",
-        "probabilities_not_prospectively_validated",
-        "qb_not_verified"
-      ],
-      "best_quotes_by_selection": [
-        {
-          "market": "moneyline",
-          "selection": "Chicago Bears",
-          "book": "BetRivers",
-          "line": null,
-          "american_odds": -2000,
-          "probability_experimental": 0.6309,
-          "ev_experimental_per_dollar": null,
-          "push_probability_experimental": null,
-          "books_compared": 3,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": null,
-              "american_odds": -2000
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "moneyline",
-          "selection": "Miami Dolphins",
-          "book": "BetRivers",
-          "line": null,
-          "american_odds": 950,
-          "probability_experimental": 0.34108,
-          "ev_experimental_per_dollar": null,
-          "push_probability_experimental": null,
-          "books_compared": 3,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": null,
-              "american_odds": 950
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "spread",
-          "selection": "Chicago Bears",
-          "book": "DraftKings",
-          "line": -15.5,
-          "american_odds": -110,
-          "probability_experimental": 0.21332,
-          "ev_experimental_per_dollar": -0.5928,
-          "push_probability_experimental": 0.0,
-          "books_compared": 6,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": -15.5,
-              "american_odds": -110
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "spread",
-          "selection": "Miami Dolphins",
-          "book": "FanDuel",
-          "line": 15.5,
-          "american_odds": 100,
-          "probability_experimental": 0.78668,
-          "ev_experimental_per_dollar": 0.5734,
-          "push_probability_experimental": 0.0,
-          "books_compared": 6,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 15.5,
-              "american_odds": 100
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Over",
-          "book": "LowVig.ag",
-          "line": 43.0,
-          "american_odds": -113,
-          "probability_experimental": 0.51888,
-          "ev_experimental_per_dollar": 0.007,
-          "push_probability_experimental": 0.02895,
-          "books_compared": 6,
-          "movement": {
-            "status": "insufficient_matched_history"
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Under",
-          "book": "DraftKings",
-          "line": 44.5,
-          "american_odds": -110,
-          "probability_experimental": 0.51017,
-          "ev_experimental_per_dollar": -0.026,
-          "push_probability_experimental": 0.0,
-          "books_compared": 6,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 44.5,
-              "american_odds": -110
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        }
-      ],
-      "approved_picks": []
-    },
-    {
-      "game_id": "2026_14_DEN_NYJ",
-      "week": 14,
-      "kickoff_utc": "2026-12-13T18:00:00+00:00",
-      "away_team": "Denver Broncos",
-      "home_team": "New York Jets",
-      "independent_home_margin": 2.94,
-      "independent_total": 44.97,
-      "model_home_win_probability_experimental": 0.57287,
-      "status": "SEGUIMIENTO_SIN_APROBACION",
-      "blocking_issues": [
-        "availability_quality_not_verified",
-        "future_week_injury_data_missing",
-        "injury_data_not_verified",
-        "probabilities_not_prospectively_validated",
-        "qb_not_verified"
-      ],
-      "best_quotes_by_selection": [
-        {
-          "market": "moneyline",
-          "selection": "Denver Broncos",
-          "book": "BetRivers",
-          "line": null,
-          "american_odds": -167,
-          "probability_experimental": 0.39783,
-          "ev_experimental_per_dollar": null,
-          "push_probability_experimental": null,
-          "books_compared": 3,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": null,
-              "american_odds": -167
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "moneyline",
-          "selection": "New York Jets",
-          "book": "BetRivers",
-          "line": null,
-          "american_odds": 138,
-          "probability_experimental": 0.57287,
-          "ev_experimental_per_dollar": null,
-          "push_probability_experimental": null,
-          "books_compared": 3,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": null,
-              "american_odds": 138
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "spread",
-          "selection": "Denver Broncos",
-          "book": "DraftKings",
-          "line": -3.5,
-          "american_odds": -104,
-          "probability_experimental": 0.31391,
-          "ev_experimental_per_dollar": -0.3843,
-          "push_probability_experimental": 0.0,
-          "books_compared": 6,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": -3.5,
-              "american_odds": -104
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "spread",
-          "selection": "New York Jets",
-          "book": "LowVig.ag",
-          "line": 3.5,
-          "american_odds": 100,
-          "probability_experimental": 0.68609,
-          "ev_experimental_per_dollar": 0.3722,
-          "push_probability_experimental": 0.0,
-          "books_compared": 6,
-          "movement": {
-            "status": "insufficient_matched_history"
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Over",
-          "book": "LowVig.ag",
-          "line": 42.0,
-          "american_odds": -102,
-          "probability_experimental": 0.5714,
-          "ev_experimental_per_dollar": 0.16,
-          "push_probability_experimental": 0.02838,
-          "books_compared": 6,
-          "movement": {
-            "status": "insufficient_matched_history"
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Under",
-          "book": "FanDuel",
-          "line": 42.5,
-          "american_odds": 100,
-          "probability_experimental": 0.4286,
-          "ev_experimental_per_dollar": -0.1428,
-          "push_probability_experimental": 0.0,
-          "books_compared": 6,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 42.5,
-              "american_odds": 100
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        }
-      ],
-      "approved_picks": []
-    },
-    {
-      "game_id": "2026_14_HOU_WAS",
-      "week": 14,
-      "kickoff_utc": "2026-12-13T18:00:00+00:00",
-      "away_team": "Houston Texans",
-      "home_team": "Washington Commanders",
-      "independent_home_margin": -1.76,
-      "independent_total": 46.64,
-      "model_home_win_probability_experimental": 0.43245,
-      "status": "SEGUIMIENTO_SIN_APROBACION",
-      "blocking_issues": [
-        "availability_quality_not_verified",
-        "future_week_injury_data_missing",
-        "injury_data_not_verified",
-        "probabilities_not_prospectively_validated",
-        "qb_not_verified"
-      ],
-      "best_quotes_by_selection": [
-        {
-          "market": "moneyline",
-          "selection": "Houston Texans",
-          "book": "BetRivers",
-          "line": null,
-          "american_odds": -136,
-          "probability_experimental": 0.53778,
-          "ev_experimental_per_dollar": null,
-          "push_probability_experimental": null,
-          "books_compared": 3,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": null,
-              "american_odds": -136
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "moneyline",
-          "selection": "Washington Commanders",
-          "book": "BetRivers",
-          "line": null,
-          "american_odds": 112,
-          "probability_experimental": 0.43245,
-          "ev_experimental_per_dollar": null,
-          "push_probability_experimental": null,
-          "books_compared": 3,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": null,
-              "american_odds": 112
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "spread",
-          "selection": "Houston Texans",
-          "book": "LowVig.ag",
-          "line": -1.5,
-          "american_odds": -105,
-          "probability_experimental": 0.50781,
-          "ev_experimental_per_dollar": -0.0086,
-          "push_probability_experimental": 0.0,
-          "books_compared": 6,
-          "movement": {
-            "status": "insufficient_matched_history"
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "spread",
-          "selection": "Washington Commanders",
-          "book": "DraftKings",
-          "line": 2.5,
-          "american_odds": -109,
-          "probability_experimental": 0.52221,
-          "ev_experimental_per_dollar": 0.0013,
-          "push_probability_experimental": 0.0,
-          "books_compared": 6,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 2.5,
-              "american_odds": -109
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Over",
-          "book": "BetUS",
-          "line": 45.5,
-          "american_odds": -110,
-          "probability_experimental": 0.53309,
-          "ev_experimental_per_dollar": 0.0177,
-          "push_probability_experimental": 0.0,
-          "books_compared": 6,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 45.5,
-              "american_odds": -110
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Under",
-          "book": "DraftKings",
-          "line": 46.5,
-          "american_odds": -110,
-          "probability_experimental": 0.49593,
-          "ev_experimental_per_dollar": -0.0532,
-          "push_probability_experimental": 0.0,
-          "books_compared": 6,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 46.5,
-              "american_odds": -110
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        }
-      ],
-      "approved_picks": []
-    },
-    {
-      "game_id": "2026_14_IND_PHI",
-      "week": 14,
-      "kickoff_utc": "2026-12-13T18:00:00+00:00",
-      "away_team": "Indianapolis Colts",
-      "home_team": "Philadelphia Eagles",
-      "independent_home_margin": 0.88,
-      "independent_total": 40.26,
-      "model_home_win_probability_experimental": 0.51141,
-      "status": "SEGUIMIENTO_SIN_APROBACION",
-      "blocking_issues": [
-        "availability_quality_not_verified",
-        "future_week_injury_data_missing",
-        "injury_data_not_verified",
-        "probabilities_not_prospectively_validated",
-        "qb_not_verified"
-      ],
-      "best_quotes_by_selection": [
-        {
-          "market": "moneyline",
-          "selection": "Indianapolis Colts",
-          "book": "BetRivers",
-          "line": null,
-          "american_odds": 155,
-          "probability_experimental": 0.45863,
-          "ev_experimental_per_dollar": null,
-          "push_probability_experimental": null,
-          "books_compared": 3,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": null,
-              "american_odds": 155
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "moneyline",
-          "selection": "Philadelphia Eagles",
-          "book": "BetRivers",
-          "line": null,
-          "american_odds": -190,
-          "probability_experimental": 0.51141,
-          "ev_experimental_per_dollar": null,
-          "push_probability_experimental": null,
-          "books_compared": 3,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": null,
-              "american_odds": -190
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "spread",
-          "selection": "Indianapolis Colts",
-          "book": "LowVig.ag",
-          "line": 3.5,
-          "american_odds": -105,
-          "probability_experimental": 0.57818,
-          "ev_experimental_per_dollar": 0.1288,
-          "push_probability_experimental": 0.0,
-          "books_compared": 6,
-          "movement": {
-            "status": "insufficient_matched_history"
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "spread",
-          "selection": "Philadelphia Eagles",
-          "book": "LowVig.ag",
-          "line": -3.5,
-          "american_odds": -105,
-          "probability_experimental": 0.42182,
-          "ev_experimental_per_dollar": -0.1764,
-          "push_probability_experimental": 0.0,
-          "books_compared": 6,
-          "movement": {
-            "status": "insufficient_matched_history"
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Over",
-          "book": "LowVig.ag",
-          "line": 42.5,
-          "american_odds": -102,
-          "probability_experimental": 0.43519,
-          "ev_experimental_per_dollar": -0.1382,
-          "push_probability_experimental": 0.0,
-          "books_compared": 6,
-          "movement": {
-            "status": "insufficient_matched_history"
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Under",
-          "book": "BetRivers",
-          "line": 42.5,
-          "american_odds": -109,
-          "probability_experimental": 0.56481,
-          "ev_experimental_per_dollar": 0.083,
-          "push_probability_experimental": 0.0,
-          "books_compared": 6,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 42.5,
-              "american_odds": -109
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        }
-      ],
-      "approved_picks": []
-    },
-    {
-      "game_id": "2026_14_KC_CIN",
-      "week": 14,
-      "kickoff_utc": "2026-12-13T18:00:00+00:00",
-      "away_team": "Kansas City Chiefs",
-      "home_team": "Cincinnati Bengals",
-      "independent_home_margin": 2.06,
-      "independent_total": 50.09,
-      "model_home_win_probability_experimental": 0.54674,
-      "status": "SEGUIMIENTO_SIN_APROBACION",
-      "blocking_issues": [
-        "availability_quality_not_verified",
-        "future_week_injury_data_missing",
-        "injury_data_not_verified",
-        "probabilities_not_prospectively_validated",
-        "qb_not_verified"
-      ],
-      "best_quotes_by_selection": [
-        {
-          "market": "moneyline",
-          "selection": "Cincinnati Bengals",
-          "book": "BetRivers",
-          "line": null,
-          "american_odds": -115,
-          "probability_experimental": 0.54674,
-          "ev_experimental_per_dollar": null,
-          "push_probability_experimental": null,
-          "books_compared": 3,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": null,
-              "american_odds": -115
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "moneyline",
-          "selection": "Kansas City Chiefs",
-          "book": "BetRivers",
-          "line": null,
-          "american_odds": -106,
-          "probability_experimental": 0.42359,
-          "ev_experimental_per_dollar": null,
-          "push_probability_experimental": null,
-          "books_compared": 3,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": null,
-              "american_odds": -106
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "spread",
-          "selection": "Cincinnati Bengals",
-          "book": "DraftKings",
-          "line": 1.5,
-          "american_odds": -123,
-          "probability_experimental": 0.60565,
-          "ev_experimental_per_dollar": 0.098,
-          "push_probability_experimental": 0.0,
-          "books_compared": 6,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 1.5,
-              "american_odds": -123
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "spread",
-          "selection": "Kansas City Chiefs",
-          "book": "FanDuel",
-          "line": 1.5,
-          "american_odds": -110,
-          "probability_experimental": 0.48319,
-          "ev_experimental_per_dollar": -0.0775,
-          "push_probability_experimental": 0.0,
-          "books_compared": 6,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 1.5,
-              "american_odds": -110
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Over",
-          "book": "DraftKings",
-          "line": 48.5,
-          "american_odds": -106,
-          "probability_experimental": 0.54611,
-          "ev_experimental_per_dollar": 0.0613,
-          "push_probability_experimental": 0.0,
-          "books_compared": 6,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 48.5,
-              "american_odds": -106
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Under",
-          "book": "BetRivers",
-          "line": 49.5,
-          "american_odds": -109,
-          "probability_experimental": 0.48286,
-          "ev_experimental_per_dollar": -0.0741,
-          "push_probability_experimental": 0.0,
-          "books_compared": 6,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 49.5,
-              "american_odds": -109
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        }
-      ],
-      "approved_picks": []
-    },
-    {
-      "game_id": "2026_14_NO_CAR",
-      "week": 14,
-      "kickoff_utc": "2026-12-13T18:00:00+00:00",
-      "away_team": "New Orleans Saints",
-      "home_team": "Carolina Panthers",
-      "independent_home_margin": 5.53,
-      "independent_total": 43.36,
-      "model_home_win_probability_experimental": 0.64753,
-      "status": "SEGUIMIENTO_SIN_APROBACION",
-      "blocking_issues": [
-        "availability_quality_not_verified",
-        "future_week_injury_data_missing",
-        "injury_data_not_verified",
-        "probabilities_not_prospectively_validated",
-        "qb_not_verified"
-      ],
-      "best_quotes_by_selection": [
-        {
-          "market": "moneyline",
-          "selection": "Carolina Panthers",
-          "book": "BetRivers",
-          "line": null,
-          "american_odds": -286,
-          "probability_experimental": 0.64753,
-          "ev_experimental_per_dollar": null,
-          "push_probability_experimental": null,
-          "books_compared": 3,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": null,
-              "american_odds": -286
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "moneyline",
-          "selection": "New Orleans Saints",
-          "book": "BetRivers",
-          "line": null,
-          "american_odds": 225,
-          "probability_experimental": 0.32493,
-          "ev_experimental_per_dollar": null,
-          "push_probability_experimental": null,
-          "books_compared": 3,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": null,
-              "american_odds": 225
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "spread",
-          "selection": "Carolina Panthers",
-          "book": "BetRivers",
-          "line": -6.5,
-          "american_odds": -109,
-          "probability_experimental": 0.47089,
-          "ev_experimental_per_dollar": -0.0971,
-          "push_probability_experimental": 0.0,
-          "books_compared": 6,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": -6.5,
-              "american_odds": -109
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "spread",
-          "selection": "New Orleans Saints",
-          "book": "LowVig.ag",
-          "line": 6.5,
-          "american_odds": 100,
-          "probability_experimental": 0.52911,
-          "ev_experimental_per_dollar": 0.0582,
-          "push_probability_experimental": 0.0,
-          "books_compared": 6,
-          "movement": {
-            "status": "insufficient_matched_history"
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Over",
-          "book": "DraftKings",
-          "line": 44.5,
-          "american_odds": -104,
-          "probability_experimental": 0.46691,
-          "ev_experimental_per_dollar": -0.0841,
-          "push_probability_experimental": 0.0,
-          "books_compared": 6,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 44.5,
-              "american_odds": -104
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Under",
-          "book": "LowVig.ag",
-          "line": 45.0,
-          "american_odds": -107,
-          "probability_experimental": 0.53309,
-          "ev_experimental_per_dollar": 0.0602,
-          "push_probability_experimental": 0.02885,
-          "books_compared": 6,
-          "movement": {
-            "status": "insufficient_matched_history"
-          },
-          "recommendation": "NO_APROBADA"
-        }
-      ],
-      "approved_picks": []
-    },
-    {
-      "game_id": "2026_14_TB_BAL",
-      "week": 14,
-      "kickoff_utc": "2026-12-13T18:00:00+00:00",
-      "away_team": "Tampa Bay Buccaneers",
-      "home_team": "Baltimore Ravens",
-      "independent_home_margin": -2.17,
-      "independent_total": 42.59,
-      "model_home_win_probability_experimental": 0.42035,
-      "status": "SEGUIMIENTO_SIN_APROBACION",
-      "blocking_issues": [
-        "availability_quality_not_verified",
-        "future_week_injury_data_missing",
-        "injury_data_not_verified",
-        "probabilities_not_prospectively_validated",
-        "qb_not_verified"
-      ],
-      "best_quotes_by_selection": [
-        {
-          "market": "moneyline",
-          "selection": "Baltimore Ravens",
-          "book": "BetRivers",
-          "line": null,
-          "american_odds": -139,
-          "probability_experimental": 0.42035,
-          "ev_experimental_per_dollar": null,
-          "push_probability_experimental": null,
-          "books_compared": 3,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": null,
-              "american_odds": -139
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "moneyline",
-          "selection": "Tampa Bay Buccaneers",
-          "book": "BetRivers",
-          "line": null,
-          "american_odds": 115,
-          "probability_experimental": 0.55002,
-          "ev_experimental_per_dollar": null,
-          "push_probability_experimental": null,
-          "books_compared": 3,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": null,
-              "american_odds": 115
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "spread",
-          "selection": "Baltimore Ravens",
-          "book": "DraftKings",
-          "line": -1.5,
-          "american_odds": -114,
-          "probability_experimental": 0.39117,
-          "ev_experimental_per_dollar": -0.2657,
-          "push_probability_experimental": 0.0,
-          "books_compared": 6,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": -1.5,
-              "american_odds": -114
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "spread",
-          "selection": "Tampa Bay Buccaneers",
-          "book": "LowVig.ag",
-          "line": 2.5,
-          "american_odds": -105,
-          "probability_experimental": 0.63742,
-          "ev_experimental_per_dollar": 0.2445,
-          "push_probability_experimental": 0.0,
-          "books_compared": 6,
-          "movement": {
-            "status": "insufficient_matched_history"
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Over",
-          "book": "BetRivers",
-          "line": 43.5,
-          "american_odds": -115,
-          "probability_experimental": 0.47357,
-          "ev_experimental_per_dollar": -0.1146,
-          "push_probability_experimental": 0.0,
-          "books_compared": 6,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 43.5,
-              "american_odds": -115
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Under",
-          "book": "LowVig.ag",
-          "line": 44.0,
-          "american_odds": -102,
-          "probability_experimental": 0.52643,
-          "ev_experimental_per_dollar": 0.0714,
-          "push_probability_experimental": 0.0289,
-          "books_compared": 6,
-          "movement": {
-            "status": "insufficient_matched_history"
-          },
-          "recommendation": "NO_APROBADA"
-        }
-      ],
-      "approved_picks": []
-    },
-    {
-      "game_id": "2026_14_TEN_DET",
-      "week": 14,
-      "kickoff_utc": "2026-12-13T18:00:00+00:00",
-      "away_team": "Tennessee Titans",
-      "home_team": "Detroit Lions",
-      "independent_home_margin": 9.79,
-      "independent_total": 48.56,
-      "model_home_win_probability_experimental": 0.75784,
-      "status": "SEGUIMIENTO_SIN_APROBACION",
-      "blocking_issues": [
-        "availability_quality_not_verified",
-        "future_week_injury_data_missing",
-        "injury_data_not_verified",
-        "probabilities_not_prospectively_validated",
-        "qb_not_verified"
-      ],
-      "best_quotes_by_selection": [
-        {
-          "market": "moneyline",
-          "selection": "Detroit Lions",
-          "book": "BetRivers",
-          "line": null,
-          "american_odds": -910,
-          "probability_experimental": 0.75784,
-          "ev_experimental_per_dollar": null,
-          "push_probability_experimental": null,
-          "books_compared": 3,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": null,
-              "american_odds": -910
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "moneyline",
-          "selection": "Tennessee Titans",
-          "book": "BetRivers",
-          "line": null,
-          "american_odds": 600,
-          "probability_experimental": 0.21928,
-          "ev_experimental_per_dollar": null,
-          "push_probability_experimental": null,
-          "books_compared": 3,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": null,
-              "american_odds": 600
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "spread",
-          "selection": "Detroit Lions",
-          "book": "BetRivers",
-          "line": -11.5,
-          "american_odds": -108,
-          "probability_experimental": 0.44879,
-          "ev_experimental_per_dollar": -0.1357,
-          "push_probability_experimental": 0.0,
-          "books_compared": 6,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": -11.5,
-              "american_odds": -108
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "spread",
-          "selection": "Tennessee Titans",
-          "book": "LowVig.ag",
-          "line": 12.5,
-          "american_odds": -105,
-          "probability_experimental": 0.58083,
-          "ev_experimental_per_dollar": 0.134,
-          "push_probability_experimental": 0.0,
-          "books_compared": 6,
-          "movement": {
-            "status": "insufficient_matched_history"
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Over",
-          "book": "BetRivers",
-          "line": 54.5,
-          "american_odds": -110,
-          "probability_experimental": 0.33261,
-          "ev_experimental_per_dollar": -0.365,
-          "push_probability_experimental": 0.0,
-          "books_compared": 6,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 54.5,
-              "american_odds": -110
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Under",
-          "book": "LowVig.ag",
-          "line": 55.0,
-          "american_odds": -102,
-          "probability_experimental": 0.66739,
-          "ev_experimental_per_dollar": 0.3477,
-          "push_probability_experimental": 0.02603,
-          "books_compared": 6,
-          "movement": {
-            "status": "insufficient_matched_history"
-          },
-          "recommendation": "NO_APROBADA"
-        }
-      ],
-      "approved_picks": []
-    },
-    {
-      "game_id": "2026_14_LAC_LV",
-      "week": 14,
-      "kickoff_utc": "2026-12-13T21:05:00+00:00",
-      "away_team": "Los Angeles Chargers",
-      "home_team": "Las Vegas Raiders",
-      "independent_home_margin": 1.73,
-      "independent_total": 43.5,
-      "model_home_win_probability_experimental": 0.53689,
-      "status": "SEGUIMIENTO_SIN_APROBACION",
-      "blocking_issues": [
-        "availability_quality_not_verified",
-        "future_week_injury_data_missing",
-        "injury_data_not_verified",
-        "probabilities_not_prospectively_validated",
-        "qb_not_verified"
-      ],
-      "best_quotes_by_selection": [
-        {
-          "market": "moneyline",
-          "selection": "Las Vegas Raiders",
-          "book": "BetRivers",
-          "line": null,
-          "american_odds": -190,
-          "probability_experimental": 0.53689,
-          "ev_experimental_per_dollar": null,
-          "push_probability_experimental": null,
-          "books_compared": 3,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": null,
-              "american_odds": -190
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "moneyline",
-          "selection": "Los Angeles Chargers",
-          "book": "BetRivers",
-          "line": null,
-          "american_odds": 155,
-          "probability_experimental": 0.43334,
-          "ev_experimental_per_dollar": null,
-          "push_probability_experimental": null,
-          "books_compared": 3,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": null,
-              "american_odds": 155
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "spread",
-          "selection": "Las Vegas Raiders",
-          "book": "FanDuel",
-          "line": -3.5,
-          "american_odds": 100,
-          "probability_experimental": 0.447,
-          "ev_experimental_per_dollar": -0.106,
-          "push_probability_experimental": 0.0,
-          "books_compared": 6,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": -3.5,
-              "american_odds": 100
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "spread",
-          "selection": "Los Angeles Chargers",
-          "book": "LowVig.ag",
-          "line": 3.5,
-          "american_odds": -101,
-          "probability_experimental": 0.553,
-          "ev_experimental_per_dollar": 0.1005,
-          "push_probability_experimental": 0.0,
-          "books_compared": 6,
-          "movement": {
-            "status": "insufficient_matched_history"
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Over",
-          "book": "LowVig.ag",
-          "line": 43.0,
-          "american_odds": -107,
-          "probability_experimental": 0.5,
-          "ev_experimental_per_dollar": -0.0037,
-          "push_probability_experimental": 0.02904,
-          "books_compared": 6,
-          "movement": {
-            "status": "insufficient_matched_history"
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Under",
-          "book": "BetUS",
-          "line": 43.5,
-          "american_odds": -110,
-          "probability_experimental": 0.5,
-          "ev_experimental_per_dollar": -0.0455,
-          "push_probability_experimental": 0.0,
-          "books_compared": 6,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 43.5,
-              "american_odds": -110
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        }
-      ],
-      "approved_picks": []
-    },
-    {
-      "game_id": "2026_14_NYG_SEA",
-      "week": 14,
-      "kickoff_utc": "2026-12-13T21:25:00+00:00",
-      "away_team": "New York Giants",
-      "home_team": "Seattle Seahawks",
-      "independent_home_margin": 2.07,
-      "independent_total": 43.47,
-      "model_home_win_probability_experimental": 0.54704,
-      "status": "SEGUIMIENTO_SIN_APROBACION",
-      "blocking_issues": [
-        "availability_quality_not_verified",
-        "future_week_injury_data_missing",
-        "injury_data_not_verified",
-        "probabilities_not_prospectively_validated",
-        "qb_not_verified"
-      ],
-      "best_quotes_by_selection": [
-        {
-          "market": "moneyline",
-          "selection": "New York Giants",
-          "book": "BetRivers",
-          "line": null,
-          "american_odds": 275,
-          "probability_experimental": 0.42329,
-          "ev_experimental_per_dollar": null,
-          "push_probability_experimental": null,
-          "books_compared": 3,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": null,
-              "american_odds": 275
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "moneyline",
-          "selection": "Seattle Seahawks",
-          "book": "BetRivers",
-          "line": null,
-          "american_odds": -360,
-          "probability_experimental": 0.54704,
-          "ev_experimental_per_dollar": null,
-          "push_probability_experimental": null,
-          "books_compared": 3,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": null,
-              "american_odds": -360
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "spread",
-          "selection": "New York Giants",
-          "book": "DraftKings",
-          "line": 7.0,
-          "american_odds": -108,
-          "probability_experimental": 0.63062,
-          "ev_experimental_per_dollar": 0.2426,
-          "push_probability_experimental": 0.02803,
-          "books_compared": 6,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 7.0,
-              "american_odds": -108
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "spread",
-          "selection": "Seattle Seahawks",
-          "book": "LowVig.ag",
-          "line": -7.0,
-          "american_odds": 110,
-          "probability_experimental": 0.34135,
-          "ev_experimental_per_dollar": -0.2551,
-          "push_probability_experimental": 0.02803,
-          "books_compared": 6,
-          "movement": {
-            "status": "insufficient_matched_history"
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Over",
-          "book": "LowVig.ag",
-          "line": 41.0,
-          "american_odds": -102,
-          "probability_experimental": 0.55706,
-          "ev_experimental_per_dollar": 0.1318,
-          "push_probability_experimental": 0.02859,
-          "books_compared": 6,
-          "movement": {
-            "status": "insufficient_matched_history"
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Under",
-          "book": "DraftKings",
-          "line": 42.5,
-          "american_odds": -115,
-          "probability_experimental": 0.47183,
-          "ev_experimental_per_dollar": -0.1179,
-          "push_probability_experimental": 0.0,
-          "books_compared": 6,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 42.5,
-              "american_odds": -115
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        }
-      ],
-      "approved_picks": []
-    },
-    {
-      "game_id": "2026_14_BUF_GB",
-      "week": 14,
-      "kickoff_utc": "2026-12-14T01:20:00+00:00",
-      "away_team": "Buffalo Bills",
-      "home_team": "Green Bay Packers",
-      "independent_home_margin": -1.78,
-      "independent_total": 46.66,
-      "model_home_win_probability_experimental": 0.43186,
-      "status": "SEGUIMIENTO_SIN_APROBACION",
-      "blocking_issues": [
-        "availability_quality_not_verified",
-        "future_week_injury_data_missing",
-        "injury_data_not_verified",
-        "probabilities_not_prospectively_validated",
-        "qb_not_verified"
-      ],
-      "best_quotes_by_selection": [
-        {
-          "market": "moneyline",
-          "selection": "Buffalo Bills",
-          "book": "BetRivers",
-          "line": null,
-          "american_odds": -162,
-          "probability_experimental": 0.53838,
-          "ev_experimental_per_dollar": null,
-          "push_probability_experimental": null,
-          "books_compared": 3,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": null,
-              "american_odds": -162
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "moneyline",
-          "selection": "Green Bay Packers",
-          "book": "BetRivers",
-          "line": null,
-          "american_odds": 133,
-          "probability_experimental": 0.43186,
-          "ev_experimental_per_dollar": null,
-          "push_probability_experimental": null,
-          "books_compared": 3,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": null,
-              "american_odds": 133
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "spread",
-          "selection": "Buffalo Bills",
-          "book": "DraftKings",
-          "line": -3.0,
-          "american_odds": -104,
-          "probability_experimental": 0.44849,
-          "ev_experimental_per_dollar": -0.0904,
-          "push_probability_experimental": 0.0299,
-          "books_compared": 6,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": -3.0,
-              "american_odds": -104
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "spread",
-          "selection": "Green Bay Packers",
-          "book": "LowVig.ag",
-          "line": 3.0,
-          "american_odds": -105,
-          "probability_experimental": 0.52161,
-          "ev_experimental_per_dollar": 0.0483,
-          "push_probability_experimental": 0.0299,
-          "books_compared": 6,
-          "movement": {
-            "status": "insufficient_matched_history"
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Over",
-          "book": "BetUS",
-          "line": 45.5,
-          "american_odds": -110,
-          "probability_experimental": 0.53367,
-          "ev_experimental_per_dollar": 0.0188,
-          "push_probability_experimental": 0.0,
-          "books_compared": 6,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 45.5,
-              "american_odds": -110
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Under",
-          "book": "FanDuel",
-          "line": 46.5,
-          "american_odds": -105,
-          "probability_experimental": 0.49535,
-          "ev_experimental_per_dollar": -0.0329,
-          "push_probability_experimental": 0.0,
-          "books_compared": 6,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 46.5,
-              "american_odds": -105
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        }
-      ],
-      "approved_picks": []
-    },
-    {
-      "game_id": "2026_14_PIT_JAX",
-      "week": 14,
-      "kickoff_utc": "2026-12-15T01:15:00+00:00",
-      "away_team": "Pittsburgh Steelers",
-      "home_team": "Jacksonville Jaguars",
-      "independent_home_margin": 7.39,
-      "independent_total": 45.84,
-      "model_home_win_probability_experimental": 0.69801,
-      "status": "SEGUIMIENTO_SIN_APROBACION",
-      "blocking_issues": [
-        "availability_quality_not_verified",
-        "future_week_injury_data_missing",
-        "injury_data_not_verified",
-        "probabilities_not_prospectively_validated",
-        "qb_not_verified"
-      ],
-      "best_quotes_by_selection": [
-        {
-          "market": "moneyline",
-          "selection": "Jacksonville Jaguars",
-          "book": "BetRivers",
-          "line": null,
-          "american_odds": -305,
-          "probability_experimental": 0.69801,
-          "ev_experimental_per_dollar": null,
-          "push_probability_experimental": null,
-          "books_compared": 3,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": null,
-              "american_odds": -305
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "moneyline",
-          "selection": "Pittsburgh Steelers",
-          "book": "BetRivers",
-          "line": null,
-          "american_odds": 240,
-          "probability_experimental": 0.27627,
-          "ev_experimental_per_dollar": null,
-          "push_probability_experimental": null,
-          "books_compared": 3,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": null,
-              "american_odds": 240
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "spread",
-          "selection": "Jacksonville Jaguars",
-          "book": "LowVig.ag",
-          "line": -6.5,
-          "american_odds": -105,
-          "probability_experimental": 0.52671,
-          "ev_experimental_per_dollar": 0.0283,
-          "push_probability_experimental": 0.0,
-          "books_compared": 6,
-          "movement": {
-            "status": "insufficient_matched_history"
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "spread",
-          "selection": "Pittsburgh Steelers",
-          "book": "DraftKings",
-          "line": 7.0,
-          "american_odds": -107,
-          "probability_experimental": 0.47329,
-          "ev_experimental_per_dollar": -0.0544,
-          "push_probability_experimental": 0.03001,
-          "books_compared": 6,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 7.0,
-              "american_odds": -107
-            }
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Over",
-          "book": "LowVig.ag",
-          "line": 42.0,
-          "american_odds": -107,
-          "probability_experimental": 0.59612,
-          "ev_experimental_per_dollar": 0.1812,
-          "push_probability_experimental": 0.02794,
-          "books_compared": 6,
-          "movement": {
-            "status": "insufficient_matched_history"
-          },
-          "recommendation": "NO_APROBADA"
-        },
-        {
-          "market": "total",
-          "selection": "Under",
-          "book": "DraftKings",
-          "line": 42.5,
-          "american_odds": -110,
-          "probability_experimental": 0.40388,
-          "ev_experimental_per_dollar": -0.229,
-          "push_probability_experimental": 0.0,
-          "books_compared": 6,
-          "movement": {
-            "status": "single_archived_observation",
-            "first": {
-              "at_utc": "2026-12-05T03:22:17.766224+00:00",
-              "point": 42.5,
-              "american_odds": -110
-            }
           },
           "recommendation": "NO_APROBADA"
         }
