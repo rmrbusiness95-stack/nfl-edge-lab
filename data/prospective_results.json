@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-02T13:31:07.473350+00:00",
+  "generated_at_utc": "2026-12-09T01:38:15.971009+00:00",
   "source": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
   "snapshots": [
     {
@@ -46843,9 +46843,750 @@
               "over_result": "over"
             }
           ]
+        },
+        {
+          "game_id": "2026_13_KC_LA",
+          "home_team": "Los Angeles Rams",
+          "away_team": "Kansas City Chiefs",
+          "home_score": 10,
+          "away_score": 17,
+          "actual_home_margin": -7,
+          "actual_total": 27,
+          "model_home_margin": 3.13,
+          "model_total": 48.05,
+          "model_margin_absolute_error": 10.13,
+          "model_total_absolute_error": 21.05,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": -1.5,
+              "total_line": 44.5,
+              "market_margin_absolute_error": 8.5,
+              "market_total_absolute_error": 17.5,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetUS",
+              "home_spread": 1.5,
+              "total_line": 44.0,
+              "market_margin_absolute_error": 5.5,
+              "market_total_absolute_error": 17.0,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": 1.5,
+              "total_line": 43.5,
+              "market_margin_absolute_error": 5.5,
+              "market_total_absolute_error": 16.5,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": 1.5,
+              "total_line": 43.0,
+              "market_margin_absolute_error": 5.5,
+              "market_total_absolute_error": 16.0,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": 1.5,
+              "total_line": 43.0,
+              "market_margin_absolute_error": 5.5,
+              "market_total_absolute_error": 16.0,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": 1.0,
+              "total_line": 44.5,
+              "market_margin_absolute_error": 6.0,
+              "market_total_absolute_error": 17.5,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            },
+            {
+              "book": "MyBookie.ag",
+              "home_spread": 1.5,
+              "total_line": 44.0,
+              "market_margin_absolute_error": 5.5,
+              "market_total_absolute_error": 17.0,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            }
+          ]
+        },
+        {
+          "game_id": "2026_13_DET_ATL",
+          "home_team": "Atlanta Falcons",
+          "away_team": "Detroit Lions",
+          "home_score": 12,
+          "away_score": 20,
+          "actual_home_margin": -8,
+          "actual_total": 32,
+          "model_home_margin": -5.29,
+          "model_total": 49.52,
+          "model_margin_absolute_error": 2.71,
+          "model_total_absolute_error": 17.52,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": 3.5,
+              "total_line": 49.5,
+              "market_margin_absolute_error": 4.5,
+              "market_total_absolute_error": 17.5,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": 3.5,
+              "total_line": 51.5,
+              "market_margin_absolute_error": 4.5,
+              "market_total_absolute_error": 19.5,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": 3.5,
+              "total_line": 50.5,
+              "market_margin_absolute_error": 4.5,
+              "market_total_absolute_error": 18.5,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": 3.5,
+              "total_line": 50.5,
+              "market_margin_absolute_error": 4.5,
+              "market_total_absolute_error": 18.5,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": 3.5,
+              "total_line": 50.5,
+              "market_margin_absolute_error": 4.5,
+              "market_total_absolute_error": 18.5,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            }
+          ]
+        },
+        {
+          "game_id": "2026_13_JAX_CHI",
+          "home_team": "Chicago Bears",
+          "away_team": "Jacksonville Jaguars",
+          "home_score": 27,
+          "away_score": 9,
+          "actual_home_margin": 18,
+          "actual_total": 36,
+          "model_home_margin": -1.21,
+          "model_total": 46.47,
+          "model_margin_absolute_error": 19.21,
+          "model_total_absolute_error": 10.47,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": -3.0,
+              "total_line": 49.5,
+              "market_margin_absolute_error": 15.0,
+              "market_total_absolute_error": 13.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": -3.0,
+              "total_line": 50.5,
+              "market_margin_absolute_error": 15.0,
+              "market_total_absolute_error": 14.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": -3.0,
+              "total_line": 50.0,
+              "market_margin_absolute_error": 15.0,
+              "market_total_absolute_error": 14.0,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": -3.0,
+              "total_line": 50.0,
+              "market_margin_absolute_error": 15.0,
+              "market_total_absolute_error": 14.0,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": -3.0,
+              "total_line": 50.5,
+              "market_margin_absolute_error": 15.0,
+              "market_total_absolute_error": 14.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            }
+          ]
+        },
+        {
+          "game_id": "2026_13_CIN_CLE",
+          "home_team": "Cleveland Browns",
+          "away_team": "Cincinnati Bengals",
+          "home_score": 27,
+          "away_score": 10,
+          "actual_home_margin": 17,
+          "actual_total": 37,
+          "model_home_margin": -4.94,
+          "model_total": 48.68,
+          "model_margin_absolute_error": 21.94,
+          "model_total_absolute_error": 11.68,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": 6.0,
+              "total_line": 46.5,
+              "market_margin_absolute_error": 23.0,
+              "market_total_absolute_error": 9.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": 5.5,
+              "total_line": 46.5,
+              "market_margin_absolute_error": 22.5,
+              "market_total_absolute_error": 9.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": 4.5,
+              "total_line": 46.5,
+              "market_margin_absolute_error": 21.5,
+              "market_total_absolute_error": 9.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": 4.5,
+              "total_line": 46.5,
+              "market_margin_absolute_error": 21.5,
+              "market_total_absolute_error": 9.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetUS",
+              "home_spread": 4.5,
+              "total_line": 46.5,
+              "market_margin_absolute_error": 21.5,
+              "market_total_absolute_error": 9.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": 5.5,
+              "total_line": 47.5,
+              "market_margin_absolute_error": 22.5,
+              "market_total_absolute_error": 10.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            }
+          ]
+        },
+        {
+          "game_id": "2026_13_GB_NO",
+          "home_team": "New Orleans Saints",
+          "away_team": "Green Bay Packers",
+          "home_score": 20,
+          "away_score": 33,
+          "actual_home_margin": -13,
+          "actual_total": 53,
+          "model_home_margin": -2.24,
+          "model_total": 44.94,
+          "model_margin_absolute_error": 10.76,
+          "model_total_absolute_error": 8.06,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": 4.5,
+              "total_line": 46.5,
+              "market_margin_absolute_error": 8.5,
+              "market_total_absolute_error": 6.5,
+              "home_ats_result": "no_cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetUS",
+              "home_spread": 5.5,
+              "total_line": 45.5,
+              "market_margin_absolute_error": 7.5,
+              "market_total_absolute_error": 7.5,
+              "home_ats_result": "no_cover",
+              "over_result": "over"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": 5.5,
+              "total_line": 45.5,
+              "market_margin_absolute_error": 7.5,
+              "market_total_absolute_error": 7.5,
+              "home_ats_result": "no_cover",
+              "over_result": "over"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": 5.5,
+              "total_line": 45.5,
+              "market_margin_absolute_error": 7.5,
+              "market_total_absolute_error": 7.5,
+              "home_ats_result": "no_cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": 5.5,
+              "total_line": 45.5,
+              "market_margin_absolute_error": 7.5,
+              "market_total_absolute_error": 7.5,
+              "home_ats_result": "no_cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": 5.5,
+              "total_line": 45.5,
+              "market_margin_absolute_error": 7.5,
+              "market_total_absolute_error": 7.5,
+              "home_ats_result": "no_cover",
+              "over_result": "over"
+            }
+          ]
+        },
+        {
+          "game_id": "2026_13_LAC_TB",
+          "home_team": "Tampa Bay Buccaneers",
+          "away_team": "Los Angeles Chargers",
+          "home_score": 20,
+          "away_score": 12,
+          "actual_home_margin": 8,
+          "actual_total": 32,
+          "model_home_margin": 6.75,
+          "model_total": 41.94,
+          "model_margin_absolute_error": 1.25,
+          "model_total_absolute_error": 9.94,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": -5.5,
+              "total_line": 40.5,
+              "market_margin_absolute_error": 2.5,
+              "market_total_absolute_error": 8.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetUS",
+              "home_spread": -5.5,
+              "total_line": 39.5,
+              "market_margin_absolute_error": 2.5,
+              "market_total_absolute_error": 7.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": -5.5,
+              "total_line": 40.5,
+              "market_margin_absolute_error": 2.5,
+              "market_total_absolute_error": 8.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": -5.5,
+              "total_line": 40.5,
+              "market_margin_absolute_error": 2.5,
+              "market_total_absolute_error": 8.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": -5.5,
+              "total_line": 40.5,
+              "market_margin_absolute_error": 2.5,
+              "market_total_absolute_error": 8.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": -5.5,
+              "total_line": 40.5,
+              "market_margin_absolute_error": 2.5,
+              "market_total_absolute_error": 8.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            }
+          ]
+        },
+        {
+          "game_id": "2026_13_WAS_TEN",
+          "home_team": "Tennessee Titans",
+          "away_team": "Washington Commanders",
+          "home_score": 27,
+          "away_score": 20,
+          "actual_home_margin": 7,
+          "actual_total": 47,
+          "model_home_margin": -1.77,
+          "model_total": 45.93,
+          "model_margin_absolute_error": 8.77,
+          "model_total_absolute_error": 1.07,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": 4.5,
+              "total_line": 47.5,
+              "market_margin_absolute_error": 11.5,
+              "market_total_absolute_error": 0.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetUS",
+              "home_spread": 4.5,
+              "total_line": 48.0,
+              "market_margin_absolute_error": 11.5,
+              "market_total_absolute_error": 1.0,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": 4.5,
+              "total_line": 47.5,
+              "market_margin_absolute_error": 11.5,
+              "market_total_absolute_error": 0.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": 4.5,
+              "total_line": 46.5,
+              "market_margin_absolute_error": 11.5,
+              "market_total_absolute_error": 0.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": 4.5,
+              "total_line": 46.5,
+              "market_margin_absolute_error": 11.5,
+              "market_total_absolute_error": 0.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": 4.5,
+              "total_line": 46.5,
+              "market_margin_absolute_error": 11.5,
+              "market_total_absolute_error": 0.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            }
+          ]
+        },
+        {
+          "game_id": "2026_13_PHI_ARI",
+          "home_team": "Arizona Cardinals",
+          "away_team": "Philadelphia Eagles",
+          "home_score": 39,
+          "away_score": 38,
+          "actual_home_margin": 1,
+          "actual_total": 77,
+          "model_home_margin": 2.87,
+          "model_total": 40.7,
+          "model_margin_absolute_error": 1.87,
+          "model_total_absolute_error": 36.3,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": 3.0,
+              "total_line": 37.5,
+              "market_margin_absolute_error": 4.0,
+              "market_total_absolute_error": 39.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetUS",
+              "home_spread": 3.5,
+              "total_line": 37.0,
+              "market_margin_absolute_error": 4.5,
+              "market_total_absolute_error": 40.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": 3.5,
+              "total_line": 37.5,
+              "market_margin_absolute_error": 4.5,
+              "market_total_absolute_error": 39.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": 4.0,
+              "total_line": 37.0,
+              "market_margin_absolute_error": 5.0,
+              "market_total_absolute_error": 40.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": 4.0,
+              "total_line": 37.0,
+              "market_margin_absolute_error": 5.0,
+              "market_total_absolute_error": 40.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": 3.5,
+              "total_line": 37.5,
+              "market_margin_absolute_error": 4.5,
+              "market_total_absolute_error": 39.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            }
+          ]
+        },
+        {
+          "game_id": "2026_13_BUF_NE",
+          "home_team": "New England Patriots",
+          "away_team": "Buffalo Bills",
+          "home_score": 26,
+          "away_score": 24,
+          "actual_home_margin": 2,
+          "actual_total": 50,
+          "model_home_margin": -3.92,
+          "model_total": 48.07,
+          "model_margin_absolute_error": 5.92,
+          "model_total_absolute_error": 1.93,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": 12.5,
+              "total_line": 44.5,
+              "market_margin_absolute_error": 14.5,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": 13.5,
+              "total_line": 44.5,
+              "market_margin_absolute_error": 15.5,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": 13.5,
+              "total_line": 44.5,
+              "market_margin_absolute_error": 15.5,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetUS",
+              "home_spread": 13.5,
+              "total_line": 44.5,
+              "market_margin_absolute_error": 15.5,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": 13.5,
+              "total_line": 44.5,
+              "market_margin_absolute_error": 15.5,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": 12.5,
+              "total_line": 43.5,
+              "market_margin_absolute_error": 14.5,
+              "market_total_absolute_error": 6.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            }
+          ]
+        },
+        {
+          "game_id": "2026_13_CAR_MIN",
+          "home_team": "Minnesota Vikings",
+          "away_team": "Carolina Panthers",
+          "home_score": 30,
+          "away_score": 17,
+          "actual_home_margin": 13,
+          "actual_total": 47,
+          "model_home_margin": 0.16,
+          "model_total": 43.02,
+          "model_margin_absolute_error": 12.84,
+          "model_total_absolute_error": 3.98,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": -5.5,
+              "total_line": 43.5,
+              "market_margin_absolute_error": 7.5,
+              "market_total_absolute_error": 3.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetUS",
+              "home_spread": -5.5,
+              "total_line": 42.0,
+              "market_margin_absolute_error": 7.5,
+              "market_total_absolute_error": 5.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": -4.5,
+              "total_line": 42.5,
+              "market_margin_absolute_error": 8.5,
+              "market_total_absolute_error": 4.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": -4.5,
+              "total_line": 42.0,
+              "market_margin_absolute_error": 8.5,
+              "market_total_absolute_error": 5.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": -4.5,
+              "total_line": 42.0,
+              "market_margin_absolute_error": 8.5,
+              "market_total_absolute_error": 5.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": -5.0,
+              "total_line": 42.5,
+              "market_margin_absolute_error": 8.0,
+              "market_total_absolute_error": 4.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            }
+          ]
+        },
+        {
+          "game_id": "2026_13_DAL_SEA",
+          "home_team": "Seattle Seahawks",
+          "away_team": "Dallas Cowboys",
+          "home_score": 36,
+          "away_score": 10,
+          "actual_home_margin": 26,
+          "actual_total": 46,
+          "model_home_margin": 0.16,
+          "model_total": 47.7,
+          "model_margin_absolute_error": 25.84,
+          "model_total_absolute_error": 1.7,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": -6.0,
+              "total_line": 51.5,
+              "market_margin_absolute_error": 20.0,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": -6.5,
+              "total_line": 51.5,
+              "market_margin_absolute_error": 19.5,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": -6.0,
+              "total_line": 51.0,
+              "market_margin_absolute_error": 20.0,
+              "market_total_absolute_error": 5.0,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": -6.0,
+              "total_line": 51.0,
+              "market_margin_absolute_error": 20.0,
+              "market_total_absolute_error": 5.0,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": -6.5,
+              "total_line": 50.5,
+              "market_margin_absolute_error": 19.5,
+              "market_total_absolute_error": 4.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            }
+          ]
         }
       ],
-      "pending_games": 11,
+      "pending_games": 0,
       "invalid_time_games": 0
     },
     {
@@ -47333,9 +48074,60 @@
               "over_result": "over"
             }
           ]
+        },
+        {
+          "game_id": "2026_13_KC_LA",
+          "home_team": "Los Angeles Rams",
+          "away_team": "Kansas City Chiefs",
+          "home_score": 10,
+          "away_score": 17,
+          "actual_home_margin": -7,
+          "actual_total": 27,
+          "model_home_margin": 3.13,
+          "model_total": 48.05,
+          "model_margin_absolute_error": 10.13,
+          "model_total_absolute_error": 21.05,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": 1.5,
+              "total_line": 43.5,
+              "market_margin_absolute_error": 5.5,
+              "market_total_absolute_error": 16.5,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": 1.0,
+              "total_line": 43.5,
+              "market_margin_absolute_error": 6.0,
+              "market_total_absolute_error": 16.5,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            },
+            {
+              "book": "MyBookie.ag",
+              "home_spread": 1.5,
+              "total_line": 43.5,
+              "market_margin_absolute_error": 5.5,
+              "market_total_absolute_error": 16.5,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            },
+            {
+              "book": "Bovada",
+              "home_spread": 1.5,
+              "total_line": 43.5,
+              "market_margin_absolute_error": 5.5,
+              "market_total_absolute_error": 16.5,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            }
+          ]
         }
       ],
-      "pending_games": 1,
+      "pending_games": 0,
       "invalid_time_games": 0
     },
     {
@@ -47343,13 +48135,3121 @@
       "archived_at_utc": "2026-12-01T06:24:57.286939+00:00",
       "model_generated_at_utc": "2026-12-01T06:24:56.631241+00:00",
       "odds_generated_at_utc": "2026-12-01T06:24:57.162460+00:00",
-      "settled_games": [],
+      "settled_games": [
+        {
+          "game_id": "2026_13_KC_LA",
+          "home_team": "Los Angeles Rams",
+          "away_team": "Kansas City Chiefs",
+          "home_score": 10,
+          "away_score": 17,
+          "actual_home_margin": -7,
+          "actual_total": 27,
+          "model_home_margin": 4.09,
+          "model_total": 47.72,
+          "model_margin_absolute_error": 11.09,
+          "model_total_absolute_error": 20.72,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": 2.5,
+              "total_line": 43.5,
+              "market_margin_absolute_error": 4.5,
+              "market_total_absolute_error": 16.5,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetUS",
+              "home_spread": 2.0,
+              "total_line": 44.0,
+              "market_margin_absolute_error": 5.0,
+              "market_total_absolute_error": 17.0,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": 2.5,
+              "total_line": 43.5,
+              "market_margin_absolute_error": 4.5,
+              "market_total_absolute_error": 16.5,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": 1.5,
+              "total_line": 44.0,
+              "market_margin_absolute_error": 5.5,
+              "market_total_absolute_error": 17.0,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": 1.5,
+              "total_line": 44.0,
+              "market_margin_absolute_error": 5.5,
+              "market_total_absolute_error": 17.0,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": 2.5,
+              "total_line": 43.5,
+              "market_margin_absolute_error": 4.5,
+              "market_total_absolute_error": 16.5,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            },
+            {
+              "book": "MyBookie.ag",
+              "home_spread": 2.5,
+              "total_line": 43.5,
+              "market_margin_absolute_error": 4.5,
+              "market_total_absolute_error": 16.5,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            },
+            {
+              "book": "Bovada",
+              "home_spread": 2.5,
+              "total_line": 43.5,
+              "market_margin_absolute_error": 4.5,
+              "market_total_absolute_error": 16.5,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetMGM",
+              "home_spread": 2.0,
+              "total_line": 43.5,
+              "market_margin_absolute_error": 5.0,
+              "market_total_absolute_error": 16.5,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            }
+          ]
+        },
+        {
+          "game_id": "2026_13_DET_ATL",
+          "home_team": "Atlanta Falcons",
+          "away_team": "Detroit Lions",
+          "home_score": 12,
+          "away_score": 20,
+          "actual_home_margin": -8,
+          "actual_total": 32,
+          "model_home_margin": -6.24,
+          "model_total": 48.68,
+          "model_margin_absolute_error": 1.76,
+          "model_total_absolute_error": 16.68,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": 5.5,
+              "total_line": 52.5,
+              "market_margin_absolute_error": 2.5,
+              "market_total_absolute_error": 20.5,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": 4.5,
+              "total_line": 52.5,
+              "market_margin_absolute_error": 3.5,
+              "market_total_absolute_error": 20.5,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": 5.5,
+              "total_line": 52.5,
+              "market_margin_absolute_error": 2.5,
+              "market_total_absolute_error": 20.5,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": 5.5,
+              "total_line": 52.5,
+              "market_margin_absolute_error": 2.5,
+              "market_total_absolute_error": 20.5,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetUS",
+              "home_spread": 5.5,
+              "total_line": 52.5,
+              "market_margin_absolute_error": 2.5,
+              "market_total_absolute_error": 20.5,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": 4.5,
+              "total_line": 51.5,
+              "market_margin_absolute_error": 3.5,
+              "market_total_absolute_error": 19.5,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            },
+            {
+              "book": "MyBookie.ag",
+              "home_spread": 5.5,
+              "total_line": 52.5,
+              "market_margin_absolute_error": 2.5,
+              "market_total_absolute_error": 20.5,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetMGM",
+              "home_spread": 5.5,
+              "total_line": 52.5,
+              "market_margin_absolute_error": 2.5,
+              "market_total_absolute_error": 20.5,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            },
+            {
+              "book": "Bovada",
+              "home_spread": 5.5,
+              "total_line": 52.0,
+              "market_margin_absolute_error": 2.5,
+              "market_total_absolute_error": 20.0,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            }
+          ]
+        },
+        {
+          "game_id": "2026_13_JAX_CHI",
+          "home_team": "Chicago Bears",
+          "away_team": "Jacksonville Jaguars",
+          "home_score": 27,
+          "away_score": 9,
+          "actual_home_margin": 18,
+          "actual_total": 36,
+          "model_home_margin": -0.96,
+          "model_total": 46.98,
+          "model_margin_absolute_error": 18.96,
+          "model_total_absolute_error": 10.98,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": -3.5,
+              "total_line": 47.5,
+              "market_margin_absolute_error": 14.5,
+              "market_total_absolute_error": 11.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": -3.5,
+              "total_line": 47.5,
+              "market_margin_absolute_error": 14.5,
+              "market_total_absolute_error": 11.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": -3.5,
+              "total_line": 47.0,
+              "market_margin_absolute_error": 14.5,
+              "market_total_absolute_error": 11.0,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": -3.5,
+              "total_line": 47.0,
+              "market_margin_absolute_error": 14.5,
+              "market_total_absolute_error": 11.0,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetUS",
+              "home_spread": -3.5,
+              "total_line": 47.0,
+              "market_margin_absolute_error": 14.5,
+              "market_total_absolute_error": 11.0,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": -3.5,
+              "total_line": 47.5,
+              "market_margin_absolute_error": 14.5,
+              "market_total_absolute_error": 11.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "MyBookie.ag",
+              "home_spread": null,
+              "total_line": 47.5,
+              "market_margin_absolute_error": null,
+              "market_total_absolute_error": 11.5,
+              "home_ats_result": null,
+              "over_result": "under"
+            },
+            {
+              "book": "BetMGM",
+              "home_spread": -3.5,
+              "total_line": 47.5,
+              "market_margin_absolute_error": 14.5,
+              "market_total_absolute_error": 11.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "Bovada",
+              "home_spread": -3.5,
+              "total_line": 47.0,
+              "market_margin_absolute_error": 14.5,
+              "market_total_absolute_error": 11.0,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            }
+          ]
+        },
+        {
+          "game_id": "2026_13_CIN_CLE",
+          "home_team": "Cleveland Browns",
+          "away_team": "Cincinnati Bengals",
+          "home_score": 27,
+          "away_score": 10,
+          "actual_home_margin": 17,
+          "actual_total": 37,
+          "model_home_margin": -3.78,
+          "model_total": 48.33,
+          "model_margin_absolute_error": 20.78,
+          "model_total_absolute_error": 11.33,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": 7.0,
+              "total_line": 43.5,
+              "market_margin_absolute_error": 24.0,
+              "market_total_absolute_error": 6.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": 7.5,
+              "total_line": 42.5,
+              "market_margin_absolute_error": 24.5,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": 7.0,
+              "total_line": 43.0,
+              "market_margin_absolute_error": 24.0,
+              "market_total_absolute_error": 6.0,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": 7.0,
+              "total_line": 43.0,
+              "market_margin_absolute_error": 24.0,
+              "market_total_absolute_error": 6.0,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetUS",
+              "home_spread": 7.0,
+              "total_line": 43.0,
+              "market_margin_absolute_error": 24.0,
+              "market_total_absolute_error": 6.0,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": 7.0,
+              "total_line": 42.5,
+              "market_margin_absolute_error": 24.0,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "MyBookie.ag",
+              "home_spread": null,
+              "total_line": 42.5,
+              "market_margin_absolute_error": null,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": null,
+              "over_result": "under"
+            },
+            {
+              "book": "BetMGM",
+              "home_spread": 7.0,
+              "total_line": 43.0,
+              "market_margin_absolute_error": 24.0,
+              "market_total_absolute_error": 6.0,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "Bovada",
+              "home_spread": 7.0,
+              "total_line": 43.5,
+              "market_margin_absolute_error": 24.0,
+              "market_total_absolute_error": 6.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            }
+          ]
+        },
+        {
+          "game_id": "2026_13_MIA_DEN",
+          "home_team": "Denver Broncos",
+          "away_team": "Miami Dolphins",
+          "home_score": 41,
+          "away_score": 10,
+          "actual_home_margin": 31,
+          "actual_total": 51,
+          "model_home_margin": 6.11,
+          "model_total": 41.88,
+          "model_margin_absolute_error": 24.89,
+          "model_total_absolute_error": 9.12,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": -14.5,
+              "total_line": 35.5,
+              "market_margin_absolute_error": 16.5,
+              "market_total_absolute_error": 15.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": -15.5,
+              "total_line": 36.5,
+              "market_margin_absolute_error": 15.5,
+              "market_total_absolute_error": 14.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": -15.0,
+              "total_line": 36.0,
+              "market_margin_absolute_error": 16.0,
+              "market_total_absolute_error": 15.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": -15.0,
+              "total_line": 36.0,
+              "market_margin_absolute_error": 16.0,
+              "market_total_absolute_error": 15.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetUS",
+              "home_spread": -15.0,
+              "total_line": 36.0,
+              "market_margin_absolute_error": 16.0,
+              "market_total_absolute_error": 15.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": -15.5,
+              "total_line": 36.5,
+              "market_margin_absolute_error": 15.5,
+              "market_total_absolute_error": 14.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "MyBookie.ag",
+              "home_spread": -14.5,
+              "total_line": 36.0,
+              "market_margin_absolute_error": 16.5,
+              "market_total_absolute_error": 15.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetMGM",
+              "home_spread": -15.0,
+              "total_line": 36.0,
+              "market_margin_absolute_error": 16.0,
+              "market_total_absolute_error": 15.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "Bovada",
+              "home_spread": -14.5,
+              "total_line": 36.0,
+              "market_margin_absolute_error": 16.5,
+              "market_total_absolute_error": 15.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            }
+          ]
+        },
+        {
+          "game_id": "2026_13_GB_NO",
+          "home_team": "New Orleans Saints",
+          "away_team": "Green Bay Packers",
+          "home_score": 20,
+          "away_score": 33,
+          "actual_home_margin": -13,
+          "actual_total": 53,
+          "model_home_margin": -3.2,
+          "model_total": 43.58,
+          "model_margin_absolute_error": 9.8,
+          "model_total_absolute_error": 9.42,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": 7.0,
+              "total_line": 44.5,
+              "market_margin_absolute_error": 6.0,
+              "market_total_absolute_error": 8.5,
+              "home_ats_result": "no_cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetUS",
+              "home_spread": 7.0,
+              "total_line": 44.5,
+              "market_margin_absolute_error": 6.0,
+              "market_total_absolute_error": 8.5,
+              "home_ats_result": "no_cover",
+              "over_result": "over"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": 6.5,
+              "total_line": 44.5,
+              "market_margin_absolute_error": 6.5,
+              "market_total_absolute_error": 8.5,
+              "home_ats_result": "no_cover",
+              "over_result": "over"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": 7.0,
+              "total_line": 44.5,
+              "market_margin_absolute_error": 6.0,
+              "market_total_absolute_error": 8.5,
+              "home_ats_result": "no_cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": 7.0,
+              "total_line": 44.5,
+              "market_margin_absolute_error": 6.0,
+              "market_total_absolute_error": 8.5,
+              "home_ats_result": "no_cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": 6.5,
+              "total_line": 43.5,
+              "market_margin_absolute_error": 6.5,
+              "market_total_absolute_error": 9.5,
+              "home_ats_result": "no_cover",
+              "over_result": "over"
+            },
+            {
+              "book": "MyBookie.ag",
+              "home_spread": 7.0,
+              "total_line": 44.0,
+              "market_margin_absolute_error": 6.0,
+              "market_total_absolute_error": 9.0,
+              "home_ats_result": "no_cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetMGM",
+              "home_spread": 7.0,
+              "total_line": 44.5,
+              "market_margin_absolute_error": 6.0,
+              "market_total_absolute_error": 8.5,
+              "home_ats_result": "no_cover",
+              "over_result": "over"
+            },
+            {
+              "book": "Bovada",
+              "home_spread": 7.0,
+              "total_line": 44.0,
+              "market_margin_absolute_error": 6.0,
+              "market_total_absolute_error": 9.0,
+              "home_ats_result": "no_cover",
+              "over_result": "over"
+            }
+          ]
+        },
+        {
+          "game_id": "2026_13_LAC_TB",
+          "home_team": "Tampa Bay Buccaneers",
+          "away_team": "Los Angeles Chargers",
+          "home_score": 20,
+          "away_score": 12,
+          "actual_home_margin": 8,
+          "actual_total": 32,
+          "model_home_margin": 8.11,
+          "model_total": 41.57,
+          "model_margin_absolute_error": 0.11,
+          "model_total_absolute_error": 9.57,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": -7.0,
+              "total_line": 40.5,
+              "market_margin_absolute_error": 1.0,
+              "market_total_absolute_error": 8.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": -6.5,
+              "total_line": 40.5,
+              "market_margin_absolute_error": 1.5,
+              "market_total_absolute_error": 8.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": -7.0,
+              "total_line": 40.5,
+              "market_margin_absolute_error": 1.0,
+              "market_total_absolute_error": 8.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "MyBookie.ag",
+              "home_spread": null,
+              "total_line": 40.5,
+              "market_margin_absolute_error": null,
+              "market_total_absolute_error": 8.5,
+              "home_ats_result": null,
+              "over_result": "under"
+            },
+            {
+              "book": "BetMGM",
+              "home_spread": -6.5,
+              "total_line": 40.5,
+              "market_margin_absolute_error": 1.5,
+              "market_total_absolute_error": 8.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "Bovada",
+              "home_spread": -7.0,
+              "total_line": 40.5,
+              "market_margin_absolute_error": 1.0,
+              "market_total_absolute_error": 8.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            }
+          ]
+        },
+        {
+          "game_id": "2026_13_SF_NYG",
+          "home_team": "New York Giants",
+          "away_team": "San Francisco 49ers",
+          "home_score": 23,
+          "away_score": 33,
+          "actual_home_margin": -10,
+          "actual_total": 56,
+          "model_home_margin": -3.28,
+          "model_total": 47.71,
+          "model_margin_absolute_error": 6.72,
+          "model_total_absolute_error": 8.29,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": 6.0,
+              "total_line": 45.5,
+              "market_margin_absolute_error": 4.0,
+              "market_total_absolute_error": 10.5,
+              "home_ats_result": "no_cover",
+              "over_result": "over"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": 5.5,
+              "total_line": 46.5,
+              "market_margin_absolute_error": 4.5,
+              "market_total_absolute_error": 9.5,
+              "home_ats_result": "no_cover",
+              "over_result": "over"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": 6.0,
+              "total_line": 45.5,
+              "market_margin_absolute_error": 4.0,
+              "market_total_absolute_error": 10.5,
+              "home_ats_result": "no_cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": 6.0,
+              "total_line": 45.5,
+              "market_margin_absolute_error": 4.0,
+              "market_total_absolute_error": 10.5,
+              "home_ats_result": "no_cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetUS",
+              "home_spread": 6.0,
+              "total_line": 45.5,
+              "market_margin_absolute_error": 4.0,
+              "market_total_absolute_error": 10.5,
+              "home_ats_result": "no_cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": 5.5,
+              "total_line": 46.0,
+              "market_margin_absolute_error": 4.5,
+              "market_total_absolute_error": 10.0,
+              "home_ats_result": "no_cover",
+              "over_result": "over"
+            },
+            {
+              "book": "MyBookie.ag",
+              "home_spread": 5.5,
+              "total_line": 46.0,
+              "market_margin_absolute_error": 4.5,
+              "market_total_absolute_error": 10.0,
+              "home_ats_result": "no_cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetMGM",
+              "home_spread": 6.0,
+              "total_line": 46.0,
+              "market_margin_absolute_error": 4.0,
+              "market_total_absolute_error": 10.0,
+              "home_ats_result": "no_cover",
+              "over_result": "over"
+            },
+            {
+              "book": "Bovada",
+              "home_spread": 6.0,
+              "total_line": 46.0,
+              "market_margin_absolute_error": 4.0,
+              "market_total_absolute_error": 10.0,
+              "home_ats_result": "no_cover",
+              "over_result": "over"
+            }
+          ]
+        },
+        {
+          "game_id": "2026_13_WAS_TEN",
+          "home_team": "Tennessee Titans",
+          "away_team": "Washington Commanders",
+          "home_score": 27,
+          "away_score": 20,
+          "actual_home_margin": 7,
+          "actual_total": 47,
+          "model_home_margin": -2.69,
+          "model_total": 45.89,
+          "model_margin_absolute_error": 9.69,
+          "model_total_absolute_error": 1.11,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": 5.5,
+              "total_line": 48.5,
+              "market_margin_absolute_error": 12.5,
+              "market_total_absolute_error": 1.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetUS",
+              "home_spread": 5.5,
+              "total_line": 48.0,
+              "market_margin_absolute_error": 12.5,
+              "market_total_absolute_error": 1.0,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": 5.5,
+              "total_line": 48.5,
+              "market_margin_absolute_error": 12.5,
+              "market_total_absolute_error": 1.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": 5.5,
+              "total_line": 48.0,
+              "market_margin_absolute_error": 12.5,
+              "market_total_absolute_error": 1.0,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": 5.5,
+              "total_line": 48.0,
+              "market_margin_absolute_error": 12.5,
+              "market_total_absolute_error": 1.0,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": 6.0,
+              "total_line": 48.5,
+              "market_margin_absolute_error": 13.0,
+              "market_total_absolute_error": 1.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "MyBookie.ag",
+              "home_spread": 5.5,
+              "total_line": 48.5,
+              "market_margin_absolute_error": 12.5,
+              "market_total_absolute_error": 1.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetMGM",
+              "home_spread": 5.5,
+              "total_line": 48.5,
+              "market_margin_absolute_error": 12.5,
+              "market_total_absolute_error": 1.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "Bovada",
+              "home_spread": 5.0,
+              "total_line": 48.5,
+              "market_margin_absolute_error": 12.0,
+              "market_total_absolute_error": 1.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            }
+          ]
+        },
+        {
+          "game_id": "2026_13_PHI_ARI",
+          "home_team": "Arizona Cardinals",
+          "away_team": "Philadelphia Eagles",
+          "home_score": 39,
+          "away_score": 38,
+          "actual_home_margin": 1,
+          "actual_total": 77,
+          "model_home_margin": 2.6,
+          "model_total": 41.54,
+          "model_margin_absolute_error": 1.6,
+          "model_total_absolute_error": 35.46,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": 4.5,
+              "total_line": 38.5,
+              "market_margin_absolute_error": 5.5,
+              "market_total_absolute_error": 38.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetUS",
+              "home_spread": 4.5,
+              "total_line": 38.0,
+              "market_margin_absolute_error": 5.5,
+              "market_total_absolute_error": 39.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": 4.5,
+              "total_line": 38.5,
+              "market_margin_absolute_error": 5.5,
+              "market_total_absolute_error": 38.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": 4.5,
+              "total_line": 38.0,
+              "market_margin_absolute_error": 5.5,
+              "market_total_absolute_error": 39.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": 4.5,
+              "total_line": 38.0,
+              "market_margin_absolute_error": 5.5,
+              "market_total_absolute_error": 39.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": 4.0,
+              "total_line": 37.5,
+              "market_margin_absolute_error": 5.0,
+              "market_total_absolute_error": 39.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "MyBookie.ag",
+              "home_spread": 4.5,
+              "total_line": 38.0,
+              "market_margin_absolute_error": 5.5,
+              "market_total_absolute_error": 39.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetMGM",
+              "home_spread": 4.5,
+              "total_line": 38.0,
+              "market_margin_absolute_error": 5.5,
+              "market_total_absolute_error": 39.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "Bovada",
+              "home_spread": 4.5,
+              "total_line": 38.0,
+              "market_margin_absolute_error": 5.5,
+              "market_total_absolute_error": 39.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            }
+          ]
+        },
+        {
+          "game_id": "2026_13_BUF_NE",
+          "home_team": "New England Patriots",
+          "away_team": "Buffalo Bills",
+          "home_score": 26,
+          "away_score": 24,
+          "actual_home_margin": 2,
+          "actual_total": 50,
+          "model_home_margin": -0.38,
+          "model_total": 48.32,
+          "model_margin_absolute_error": 2.38,
+          "model_total_absolute_error": 1.68,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": 9.5,
+              "total_line": 42.5,
+              "market_margin_absolute_error": 11.5,
+              "market_total_absolute_error": 7.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": 9.5,
+              "total_line": 43.5,
+              "market_margin_absolute_error": 11.5,
+              "market_total_absolute_error": 6.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": 9.5,
+              "total_line": 43.0,
+              "market_margin_absolute_error": 11.5,
+              "market_total_absolute_error": 7.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetUS",
+              "home_spread": 10.0,
+              "total_line": 43.0,
+              "market_margin_absolute_error": 12.0,
+              "market_total_absolute_error": 7.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": 9.5,
+              "total_line": 43.0,
+              "market_margin_absolute_error": 11.5,
+              "market_total_absolute_error": 7.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": 10.0,
+              "total_line": 43.0,
+              "market_margin_absolute_error": 12.0,
+              "market_total_absolute_error": 7.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "MyBookie.ag",
+              "home_spread": 10.0,
+              "total_line": 42.5,
+              "market_margin_absolute_error": 12.0,
+              "market_total_absolute_error": 7.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetMGM",
+              "home_spread": 10.0,
+              "total_line": 43.0,
+              "market_margin_absolute_error": 12.0,
+              "market_total_absolute_error": 7.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "Bovada",
+              "home_spread": 9.5,
+              "total_line": 43.0,
+              "market_margin_absolute_error": 11.5,
+              "market_total_absolute_error": 7.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            }
+          ]
+        },
+        {
+          "game_id": "2026_13_CAR_MIN",
+          "home_team": "Minnesota Vikings",
+          "away_team": "Carolina Panthers",
+          "home_score": 30,
+          "away_score": 17,
+          "actual_home_margin": 13,
+          "actual_total": 47,
+          "model_home_margin": 0.91,
+          "model_total": 43.98,
+          "model_margin_absolute_error": 12.09,
+          "model_total_absolute_error": 3.02,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": -6.5,
+              "total_line": 43.5,
+              "market_margin_absolute_error": 6.5,
+              "market_total_absolute_error": 3.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": -6.5,
+              "total_line": 42.5,
+              "market_margin_absolute_error": 6.5,
+              "market_total_absolute_error": 4.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": -6.5,
+              "total_line": 43.5,
+              "market_margin_absolute_error": 6.5,
+              "market_total_absolute_error": 3.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetMGM",
+              "home_spread": -6.5,
+              "total_line": 43.0,
+              "market_margin_absolute_error": 6.5,
+              "market_total_absolute_error": 4.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "Bovada",
+              "home_spread": -6.5,
+              "total_line": 43.5,
+              "market_margin_absolute_error": 6.5,
+              "market_total_absolute_error": 3.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            }
+          ]
+        },
+        {
+          "game_id": "2026_13_HOU_PIT",
+          "home_team": "Pittsburgh Steelers",
+          "away_team": "Houston Texans",
+          "home_score": 13,
+          "away_score": 10,
+          "actual_home_margin": 3,
+          "actual_total": 23,
+          "model_home_margin": 0.99,
+          "model_total": 46.03,
+          "model_margin_absolute_error": 2.01,
+          "model_total_absolute_error": 23.03,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": 2.5,
+              "total_line": 40.5,
+              "market_margin_absolute_error": 5.5,
+              "market_total_absolute_error": 17.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": 3.0,
+              "total_line": 40.5,
+              "market_margin_absolute_error": 6.0,
+              "market_total_absolute_error": 17.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetUS",
+              "home_spread": 3.0,
+              "total_line": 40.5,
+              "market_margin_absolute_error": 6.0,
+              "market_total_absolute_error": 17.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": 3.0,
+              "total_line": 40.5,
+              "market_margin_absolute_error": 6.0,
+              "market_total_absolute_error": 17.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": 3.0,
+              "total_line": 40.5,
+              "market_margin_absolute_error": 6.0,
+              "market_total_absolute_error": 17.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": 3.0,
+              "total_line": 40.5,
+              "market_margin_absolute_error": 6.0,
+              "market_total_absolute_error": 17.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetMGM",
+              "home_spread": 2.5,
+              "total_line": 40.5,
+              "market_margin_absolute_error": 5.5,
+              "market_total_absolute_error": 17.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "Bovada",
+              "home_spread": 3.0,
+              "total_line": 40.5,
+              "market_margin_absolute_error": 6.0,
+              "market_total_absolute_error": 17.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            }
+          ]
+        },
+        {
+          "game_id": "2026_13_DAL_SEA",
+          "home_team": "Seattle Seahawks",
+          "away_team": "Dallas Cowboys",
+          "home_score": 36,
+          "away_score": 10,
+          "actual_home_margin": 26,
+          "actual_total": 46,
+          "model_home_margin": -0.9,
+          "model_total": 47.51,
+          "model_margin_absolute_error": 26.9,
+          "model_total_absolute_error": 1.51,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": -6.5,
+              "total_line": 51.5,
+              "market_margin_absolute_error": 19.5,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": -6.5,
+              "total_line": 51.5,
+              "market_margin_absolute_error": 19.5,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetUS",
+              "home_spread": -6.5,
+              "total_line": 51.5,
+              "market_margin_absolute_error": 19.5,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": -6.5,
+              "total_line": 51.5,
+              "market_margin_absolute_error": 19.5,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": -6.5,
+              "total_line": 51.5,
+              "market_margin_absolute_error": 19.5,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": -6.5,
+              "total_line": 51.5,
+              "market_margin_absolute_error": 19.5,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "MyBookie.ag",
+              "home_spread": -7.0,
+              "total_line": 51.5,
+              "market_margin_absolute_error": 19.0,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetMGM",
+              "home_spread": -6.5,
+              "total_line": 51.5,
+              "market_margin_absolute_error": 19.5,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "Bovada",
+              "home_spread": -6.5,
+              "total_line": 51.5,
+              "market_margin_absolute_error": 19.5,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            }
+          ]
+        }
+      ],
+      "pending_games": 0,
+      "invalid_time_games": 0
+    },
+    {
+      "snapshot_file": "data/prediction_snapshots/2026-12-05/ba205a5bba10a252c48e.json",
+      "archived_at_utc": "2026-12-05T03:22:17.859302+00:00",
+      "model_generated_at_utc": "2026-12-05T03:22:17.309308+00:00",
+      "odds_generated_at_utc": "2026-12-05T03:22:17.766224+00:00",
+      "settled_games": [
+        {
+          "game_id": "2026_13_DET_ATL",
+          "home_team": "Atlanta Falcons",
+          "away_team": "Detroit Lions",
+          "home_score": 12,
+          "away_score": 20,
+          "actual_home_margin": -8,
+          "actual_total": 32,
+          "model_home_margin": -6.24,
+          "model_total": 48.68,
+          "model_margin_absolute_error": 1.76,
+          "model_total_absolute_error": 16.68,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": 6.5,
+              "total_line": 53.5,
+              "market_margin_absolute_error": 1.5,
+              "market_total_absolute_error": 21.5,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": 6.5,
+              "total_line": 53.5,
+              "market_margin_absolute_error": 1.5,
+              "market_total_absolute_error": 21.5,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": 6.5,
+              "total_line": 53.5,
+              "market_margin_absolute_error": 1.5,
+              "market_total_absolute_error": 21.5,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": 6.5,
+              "total_line": 53.5,
+              "market_margin_absolute_error": 1.5,
+              "market_total_absolute_error": 21.5,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetUS",
+              "home_spread": 6.5,
+              "total_line": 53.5,
+              "market_margin_absolute_error": 1.5,
+              "market_total_absolute_error": 21.5,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": 6.5,
+              "total_line": 53.5,
+              "market_margin_absolute_error": 1.5,
+              "market_total_absolute_error": 21.5,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            },
+            {
+              "book": "MyBookie.ag",
+              "home_spread": 6.5,
+              "total_line": 53.5,
+              "market_margin_absolute_error": 1.5,
+              "market_total_absolute_error": 21.5,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetMGM",
+              "home_spread": 6.5,
+              "total_line": 53.5,
+              "market_margin_absolute_error": 1.5,
+              "market_total_absolute_error": 21.5,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            },
+            {
+              "book": "Bovada",
+              "home_spread": 6.5,
+              "total_line": 53.5,
+              "market_margin_absolute_error": 1.5,
+              "market_total_absolute_error": 21.5,
+              "home_ats_result": "no_cover",
+              "over_result": "under"
+            }
+          ]
+        },
+        {
+          "game_id": "2026_13_JAX_CHI",
+          "home_team": "Chicago Bears",
+          "away_team": "Jacksonville Jaguars",
+          "home_score": 27,
+          "away_score": 9,
+          "actual_home_margin": 18,
+          "actual_total": 36,
+          "model_home_margin": -0.96,
+          "model_total": 46.98,
+          "model_margin_absolute_error": 18.96,
+          "model_total_absolute_error": 10.98,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": -3.0,
+              "total_line": 43.5,
+              "market_margin_absolute_error": 15.0,
+              "market_total_absolute_error": 7.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": -3.0,
+              "total_line": 43.5,
+              "market_margin_absolute_error": 15.0,
+              "market_total_absolute_error": 7.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": -2.5,
+              "total_line": 44.0,
+              "market_margin_absolute_error": 15.5,
+              "market_total_absolute_error": 8.0,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": -3.0,
+              "total_line": 44.0,
+              "market_margin_absolute_error": 15.0,
+              "market_total_absolute_error": 8.0,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetUS",
+              "home_spread": -3.0,
+              "total_line": 44.0,
+              "market_margin_absolute_error": 15.0,
+              "market_total_absolute_error": 8.0,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": -3.0,
+              "total_line": 44.0,
+              "market_margin_absolute_error": 15.0,
+              "market_total_absolute_error": 8.0,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "MyBookie.ag",
+              "home_spread": -3.0,
+              "total_line": 44.0,
+              "market_margin_absolute_error": 15.0,
+              "market_total_absolute_error": 8.0,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetMGM",
+              "home_spread": -3.0,
+              "total_line": 43.5,
+              "market_margin_absolute_error": 15.0,
+              "market_total_absolute_error": 7.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "Bovada",
+              "home_spread": -3.0,
+              "total_line": 43.5,
+              "market_margin_absolute_error": 15.0,
+              "market_total_absolute_error": 7.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            }
+          ]
+        },
+        {
+          "game_id": "2026_13_CIN_CLE",
+          "home_team": "Cleveland Browns",
+          "away_team": "Cincinnati Bengals",
+          "home_score": 27,
+          "away_score": 10,
+          "actual_home_margin": 17,
+          "actual_total": 37,
+          "model_home_margin": -3.78,
+          "model_total": 48.33,
+          "model_margin_absolute_error": 20.78,
+          "model_total_absolute_error": 11.33,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": 7.0,
+              "total_line": 40.5,
+              "market_margin_absolute_error": 24.0,
+              "market_total_absolute_error": 3.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": 7.0,
+              "total_line": 40.5,
+              "market_margin_absolute_error": 24.0,
+              "market_total_absolute_error": 3.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": 8.0,
+              "total_line": 41.0,
+              "market_margin_absolute_error": 25.0,
+              "market_total_absolute_error": 4.0,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": 8.0,
+              "total_line": 41.0,
+              "market_margin_absolute_error": 25.0,
+              "market_total_absolute_error": 4.0,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetUS",
+              "home_spread": 7.5,
+              "total_line": 41.0,
+              "market_margin_absolute_error": 24.5,
+              "market_total_absolute_error": 4.0,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": 7.0,
+              "total_line": 41.0,
+              "market_margin_absolute_error": 24.0,
+              "market_total_absolute_error": 4.0,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "MyBookie.ag",
+              "home_spread": 7.0,
+              "total_line": 41.0,
+              "market_margin_absolute_error": 24.0,
+              "market_total_absolute_error": 4.0,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetMGM",
+              "home_spread": 7.0,
+              "total_line": 41.0,
+              "market_margin_absolute_error": 24.0,
+              "market_total_absolute_error": 4.0,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "Bovada",
+              "home_spread": 7.0,
+              "total_line": 41.0,
+              "market_margin_absolute_error": 24.0,
+              "market_total_absolute_error": 4.0,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            }
+          ]
+        },
+        {
+          "game_id": "2026_13_GB_NO",
+          "home_team": "New Orleans Saints",
+          "away_team": "Green Bay Packers",
+          "home_score": 20,
+          "away_score": 33,
+          "actual_home_margin": -13,
+          "actual_total": 53,
+          "model_home_margin": -3.2,
+          "model_total": 43.58,
+          "model_margin_absolute_error": 9.8,
+          "model_total_absolute_error": 9.42,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": 5.5,
+              "total_line": 43.5,
+              "market_margin_absolute_error": 7.5,
+              "market_total_absolute_error": 9.5,
+              "home_ats_result": "no_cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetUS",
+              "home_spread": 6.0,
+              "total_line": 43.5,
+              "market_margin_absolute_error": 7.0,
+              "market_total_absolute_error": 9.5,
+              "home_ats_result": "no_cover",
+              "over_result": "over"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": 6.5,
+              "total_line": 43.5,
+              "market_margin_absolute_error": 6.5,
+              "market_total_absolute_error": 9.5,
+              "home_ats_result": "no_cover",
+              "over_result": "over"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": 6.0,
+              "total_line": 43.0,
+              "market_margin_absolute_error": 7.0,
+              "market_total_absolute_error": 10.0,
+              "home_ats_result": "no_cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": 6.0,
+              "total_line": 43.0,
+              "market_margin_absolute_error": 7.0,
+              "market_total_absolute_error": 10.0,
+              "home_ats_result": "no_cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": 6.0,
+              "total_line": 43.5,
+              "market_margin_absolute_error": 7.0,
+              "market_total_absolute_error": 9.5,
+              "home_ats_result": "no_cover",
+              "over_result": "over"
+            },
+            {
+              "book": "MyBookie.ag",
+              "home_spread": 5.5,
+              "total_line": 43.5,
+              "market_margin_absolute_error": 7.5,
+              "market_total_absolute_error": 9.5,
+              "home_ats_result": "no_cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetMGM",
+              "home_spread": 6.0,
+              "total_line": 43.5,
+              "market_margin_absolute_error": 7.0,
+              "market_total_absolute_error": 9.5,
+              "home_ats_result": "no_cover",
+              "over_result": "over"
+            },
+            {
+              "book": "Bovada",
+              "home_spread": 6.0,
+              "total_line": 43.5,
+              "market_margin_absolute_error": 7.0,
+              "market_total_absolute_error": 9.5,
+              "home_ats_result": "no_cover",
+              "over_result": "over"
+            }
+          ]
+        },
+        {
+          "game_id": "2026_13_LAC_TB",
+          "home_team": "Tampa Bay Buccaneers",
+          "away_team": "Los Angeles Chargers",
+          "home_score": 20,
+          "away_score": 12,
+          "actual_home_margin": 8,
+          "actual_total": 32,
+          "model_home_margin": 8.11,
+          "model_total": 41.57,
+          "model_margin_absolute_error": 0.11,
+          "model_total_absolute_error": 9.57,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": -6.0,
+              "total_line": 41.5,
+              "market_margin_absolute_error": 2.0,
+              "market_total_absolute_error": 9.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetUS",
+              "home_spread": -6.0,
+              "total_line": 41.5,
+              "market_margin_absolute_error": 2.0,
+              "market_total_absolute_error": 9.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": -5.5,
+              "total_line": 41.5,
+              "market_margin_absolute_error": 2.5,
+              "market_total_absolute_error": 9.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": -6.0,
+              "total_line": 41.0,
+              "market_margin_absolute_error": 2.0,
+              "market_total_absolute_error": 9.0,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": -6.0,
+              "total_line": 41.0,
+              "market_margin_absolute_error": 2.0,
+              "market_total_absolute_error": 9.0,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": -6.0,
+              "total_line": 40.5,
+              "market_margin_absolute_error": 2.0,
+              "market_total_absolute_error": 8.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "MyBookie.ag",
+              "home_spread": -6.0,
+              "total_line": 41.5,
+              "market_margin_absolute_error": 2.0,
+              "market_total_absolute_error": 9.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetMGM",
+              "home_spread": -6.0,
+              "total_line": 41.5,
+              "market_margin_absolute_error": 2.0,
+              "market_total_absolute_error": 9.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "Bovada",
+              "home_spread": -6.0,
+              "total_line": 41.5,
+              "market_margin_absolute_error": 2.0,
+              "market_total_absolute_error": 9.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            }
+          ]
+        },
+        {
+          "game_id": "2026_13_SF_NYG",
+          "home_team": "New York Giants",
+          "away_team": "San Francisco 49ers",
+          "home_score": 23,
+          "away_score": 33,
+          "actual_home_margin": -10,
+          "actual_total": 56,
+          "model_home_margin": -3.28,
+          "model_total": 47.71,
+          "model_margin_absolute_error": 6.72,
+          "model_total_absolute_error": 8.29,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": 6.5,
+              "total_line": 45.5,
+              "market_margin_absolute_error": 3.5,
+              "market_total_absolute_error": 10.5,
+              "home_ats_result": "no_cover",
+              "over_result": "over"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": 6.5,
+              "total_line": 45.5,
+              "market_margin_absolute_error": 3.5,
+              "market_total_absolute_error": 10.5,
+              "home_ats_result": "no_cover",
+              "over_result": "over"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": 6.0,
+              "total_line": 45.0,
+              "market_margin_absolute_error": 4.0,
+              "market_total_absolute_error": 11.0,
+              "home_ats_result": "no_cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": 6.0,
+              "total_line": 45.0,
+              "market_margin_absolute_error": 4.0,
+              "market_total_absolute_error": 11.0,
+              "home_ats_result": "no_cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": 6.5,
+              "total_line": 46.0,
+              "market_margin_absolute_error": 3.5,
+              "market_total_absolute_error": 10.0,
+              "home_ats_result": "no_cover",
+              "over_result": "over"
+            },
+            {
+              "book": "MyBookie.ag",
+              "home_spread": 6.5,
+              "total_line": 45.5,
+              "market_margin_absolute_error": 3.5,
+              "market_total_absolute_error": 10.5,
+              "home_ats_result": "no_cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetMGM",
+              "home_spread": 6.5,
+              "total_line": 45.5,
+              "market_margin_absolute_error": 3.5,
+              "market_total_absolute_error": 10.5,
+              "home_ats_result": "no_cover",
+              "over_result": "over"
+            }
+          ]
+        },
+        {
+          "game_id": "2026_13_WAS_TEN",
+          "home_team": "Tennessee Titans",
+          "away_team": "Washington Commanders",
+          "home_score": 27,
+          "away_score": 20,
+          "actual_home_margin": 7,
+          "actual_total": 47,
+          "model_home_margin": -2.69,
+          "model_total": 45.89,
+          "model_margin_absolute_error": 9.69,
+          "model_total_absolute_error": 1.11,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": 3.5,
+              "total_line": 43.5,
+              "market_margin_absolute_error": 10.5,
+              "market_total_absolute_error": 3.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetUS",
+              "home_spread": 3.5,
+              "total_line": 43.0,
+              "market_margin_absolute_error": 10.5,
+              "market_total_absolute_error": 4.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": 3.5,
+              "total_line": 42.5,
+              "market_margin_absolute_error": 10.5,
+              "market_total_absolute_error": 4.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": 3.5,
+              "total_line": 43.0,
+              "market_margin_absolute_error": 10.5,
+              "market_total_absolute_error": 4.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": 3.5,
+              "total_line": 43.0,
+              "market_margin_absolute_error": 10.5,
+              "market_total_absolute_error": 4.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": 3.5,
+              "total_line": 42.5,
+              "market_margin_absolute_error": 10.5,
+              "market_total_absolute_error": 4.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "MyBookie.ag",
+              "home_spread": 3.5,
+              "total_line": 43.0,
+              "market_margin_absolute_error": 10.5,
+              "market_total_absolute_error": 4.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetMGM",
+              "home_spread": 3.5,
+              "total_line": 43.0,
+              "market_margin_absolute_error": 10.5,
+              "market_total_absolute_error": 4.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "Bovada",
+              "home_spread": 3.5,
+              "total_line": 43.0,
+              "market_margin_absolute_error": 10.5,
+              "market_total_absolute_error": 4.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            }
+          ]
+        },
+        {
+          "game_id": "2026_13_PHI_ARI",
+          "home_team": "Arizona Cardinals",
+          "away_team": "Philadelphia Eagles",
+          "home_score": 39,
+          "away_score": 38,
+          "actual_home_margin": 1,
+          "actual_total": 77,
+          "model_home_margin": 2.6,
+          "model_total": 41.54,
+          "model_margin_absolute_error": 1.6,
+          "model_total_absolute_error": 35.46,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": 3.5,
+              "total_line": 37.5,
+              "market_margin_absolute_error": 4.5,
+              "market_total_absolute_error": 39.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetUS",
+              "home_spread": 4.5,
+              "total_line": 38.0,
+              "market_margin_absolute_error": 5.5,
+              "market_total_absolute_error": 39.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": 3.5,
+              "total_line": 38.5,
+              "market_margin_absolute_error": 4.5,
+              "market_total_absolute_error": 38.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": 4.5,
+              "total_line": 38.0,
+              "market_margin_absolute_error": 5.5,
+              "market_total_absolute_error": 39.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": 4.5,
+              "total_line": 38.0,
+              "market_margin_absolute_error": 5.5,
+              "market_total_absolute_error": 39.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": 4.0,
+              "total_line": 37.5,
+              "market_margin_absolute_error": 5.0,
+              "market_total_absolute_error": 39.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "MyBookie.ag",
+              "home_spread": 4.5,
+              "total_line": 38.0,
+              "market_margin_absolute_error": 5.5,
+              "market_total_absolute_error": 39.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetMGM",
+              "home_spread": 3.5,
+              "total_line": 38.0,
+              "market_margin_absolute_error": 4.5,
+              "market_total_absolute_error": 39.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "Bovada",
+              "home_spread": 4.0,
+              "total_line": 38.0,
+              "market_margin_absolute_error": 5.0,
+              "market_total_absolute_error": 39.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            }
+          ]
+        },
+        {
+          "game_id": "2026_13_MIA_DEN",
+          "home_team": "Denver Broncos",
+          "away_team": "Miami Dolphins",
+          "home_score": 41,
+          "away_score": 10,
+          "actual_home_margin": 31,
+          "actual_total": 51,
+          "model_home_margin": 6.11,
+          "model_total": 41.88,
+          "model_margin_absolute_error": 24.89,
+          "model_total_absolute_error": 9.12,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": -16.5,
+              "total_line": 36.5,
+              "market_margin_absolute_error": 14.5,
+              "market_total_absolute_error": 14.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": -16.5,
+              "total_line": 36.5,
+              "market_margin_absolute_error": 14.5,
+              "market_total_absolute_error": 14.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": -17.0,
+              "total_line": 36.0,
+              "market_margin_absolute_error": 14.0,
+              "market_total_absolute_error": 15.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": -17.0,
+              "total_line": 36.0,
+              "market_margin_absolute_error": 14.0,
+              "market_total_absolute_error": 15.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetUS",
+              "home_spread": -17.0,
+              "total_line": 36.0,
+              "market_margin_absolute_error": 14.0,
+              "market_total_absolute_error": 15.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": -17.0,
+              "total_line": 36.5,
+              "market_margin_absolute_error": 14.0,
+              "market_total_absolute_error": 14.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "MyBookie.ag",
+              "home_spread": -17.0,
+              "total_line": 36.0,
+              "market_margin_absolute_error": 14.0,
+              "market_total_absolute_error": 15.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetMGM",
+              "home_spread": -17.0,
+              "total_line": 36.0,
+              "market_margin_absolute_error": 14.0,
+              "market_total_absolute_error": 15.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "Bovada",
+              "home_spread": -17.0,
+              "total_line": 36.5,
+              "market_margin_absolute_error": 14.0,
+              "market_total_absolute_error": 14.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            }
+          ]
+        },
+        {
+          "game_id": "2026_13_BUF_NE",
+          "home_team": "New England Patriots",
+          "away_team": "Buffalo Bills",
+          "home_score": 26,
+          "away_score": 24,
+          "actual_home_margin": 2,
+          "actual_total": 50,
+          "model_home_margin": -0.38,
+          "model_total": 48.32,
+          "model_margin_absolute_error": 2.38,
+          "model_total_absolute_error": 1.68,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": 8.5,
+              "total_line": 44.5,
+              "market_margin_absolute_error": 10.5,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": 9.5,
+              "total_line": 43.5,
+              "market_margin_absolute_error": 11.5,
+              "market_total_absolute_error": 6.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": 9.5,
+              "total_line": 44.0,
+              "market_margin_absolute_error": 11.5,
+              "market_total_absolute_error": 6.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetUS",
+              "home_spread": 9.0,
+              "total_line": 44.0,
+              "market_margin_absolute_error": 11.0,
+              "market_total_absolute_error": 6.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": 9.0,
+              "total_line": 44.0,
+              "market_margin_absolute_error": 11.0,
+              "market_total_absolute_error": 6.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": 8.5,
+              "total_line": 44.0,
+              "market_margin_absolute_error": 10.5,
+              "market_total_absolute_error": 6.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "MyBookie.ag",
+              "home_spread": 9.0,
+              "total_line": 44.0,
+              "market_margin_absolute_error": 11.0,
+              "market_total_absolute_error": 6.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetMGM",
+              "home_spread": 8.5,
+              "total_line": 44.0,
+              "market_margin_absolute_error": 10.5,
+              "market_total_absolute_error": 6.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "Bovada",
+              "home_spread": 9.0,
+              "total_line": 44.0,
+              "market_margin_absolute_error": 11.0,
+              "market_total_absolute_error": 6.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            }
+          ]
+        },
+        {
+          "game_id": "2026_13_CAR_MIN",
+          "home_team": "Minnesota Vikings",
+          "away_team": "Carolina Panthers",
+          "home_score": 30,
+          "away_score": 17,
+          "actual_home_margin": 13,
+          "actual_total": 47,
+          "model_home_margin": 0.91,
+          "model_total": 43.98,
+          "model_margin_absolute_error": 12.09,
+          "model_total_absolute_error": 3.02,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": -7.0,
+              "total_line": 44.5,
+              "market_margin_absolute_error": 6.0,
+              "market_total_absolute_error": 2.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetUS",
+              "home_spread": -7.0,
+              "total_line": 44.5,
+              "market_margin_absolute_error": 6.0,
+              "market_total_absolute_error": 2.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": -6.5,
+              "total_line": 44.5,
+              "market_margin_absolute_error": 6.5,
+              "market_total_absolute_error": 2.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": -7.0,
+              "total_line": 44.5,
+              "market_margin_absolute_error": 6.0,
+              "market_total_absolute_error": 2.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": -7.0,
+              "total_line": 44.5,
+              "market_margin_absolute_error": 6.0,
+              "market_total_absolute_error": 2.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": -7.5,
+              "total_line": 43.5,
+              "market_margin_absolute_error": 5.5,
+              "market_total_absolute_error": 3.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "MyBookie.ag",
+              "home_spread": -7.0,
+              "total_line": 44.5,
+              "market_margin_absolute_error": 6.0,
+              "market_total_absolute_error": 2.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetMGM",
+              "home_spread": -7.0,
+              "total_line": 44.5,
+              "market_margin_absolute_error": 6.0,
+              "market_total_absolute_error": 2.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "Bovada",
+              "home_spread": -7.0,
+              "total_line": 44.5,
+              "market_margin_absolute_error": 6.0,
+              "market_total_absolute_error": 2.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            }
+          ]
+        },
+        {
+          "game_id": "2026_13_HOU_PIT",
+          "home_team": "Pittsburgh Steelers",
+          "away_team": "Houston Texans",
+          "home_score": 13,
+          "away_score": 10,
+          "actual_home_margin": 3,
+          "actual_total": 23,
+          "model_home_margin": 0.99,
+          "model_total": 46.03,
+          "model_margin_absolute_error": 2.01,
+          "model_total_absolute_error": 23.03,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": 1.5,
+              "total_line": 36.5,
+              "market_margin_absolute_error": 4.5,
+              "market_total_absolute_error": 13.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": 2.5,
+              "total_line": 37.5,
+              "market_margin_absolute_error": 5.5,
+              "market_total_absolute_error": 14.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetUS",
+              "home_spread": 1.0,
+              "total_line": 37.0,
+              "market_margin_absolute_error": 4.0,
+              "market_total_absolute_error": 14.0,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": 2.0,
+              "total_line": 37.0,
+              "market_margin_absolute_error": 5.0,
+              "market_total_absolute_error": 14.0,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": 2.0,
+              "total_line": 37.0,
+              "market_margin_absolute_error": 5.0,
+              "market_total_absolute_error": 14.0,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": 2.5,
+              "total_line": 37.0,
+              "market_margin_absolute_error": 5.5,
+              "market_total_absolute_error": 14.0,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "MyBookie.ag",
+              "home_spread": 2.0,
+              "total_line": 37.0,
+              "market_margin_absolute_error": 5.0,
+              "market_total_absolute_error": 14.0,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetMGM",
+              "home_spread": 2.0,
+              "total_line": 37.0,
+              "market_margin_absolute_error": 5.0,
+              "market_total_absolute_error": 14.0,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "Bovada",
+              "home_spread": 2.0,
+              "total_line": 37.0,
+              "market_margin_absolute_error": 5.0,
+              "market_total_absolute_error": 14.0,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            }
+          ]
+        },
+        {
+          "game_id": "2026_13_DAL_SEA",
+          "home_team": "Seattle Seahawks",
+          "away_team": "Dallas Cowboys",
+          "home_score": 36,
+          "away_score": 10,
+          "actual_home_margin": 26,
+          "actual_total": 46,
+          "model_home_margin": -0.9,
+          "model_total": 47.51,
+          "model_margin_absolute_error": 26.9,
+          "model_total_absolute_error": 1.51,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": -6.5,
+              "total_line": 51.5,
+              "market_margin_absolute_error": 19.5,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": -6.5,
+              "total_line": 51.5,
+              "market_margin_absolute_error": 19.5,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetUS",
+              "home_spread": -6.5,
+              "total_line": 51.5,
+              "market_margin_absolute_error": 19.5,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": -7.0,
+              "total_line": 51.5,
+              "market_margin_absolute_error": 19.0,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": -7.0,
+              "total_line": 51.5,
+              "market_margin_absolute_error": 19.0,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": -6.5,
+              "total_line": 51.5,
+              "market_margin_absolute_error": 19.5,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "MyBookie.ag",
+              "home_spread": -6.5,
+              "total_line": 51.5,
+              "market_margin_absolute_error": 19.5,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetMGM",
+              "home_spread": -6.5,
+              "total_line": 51.5,
+              "market_margin_absolute_error": 19.5,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "Bovada",
+              "home_spread": -6.5,
+              "total_line": 51.5,
+              "market_margin_absolute_error": 19.5,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            }
+          ]
+        }
+      ],
       "pending_games": 14,
+      "invalid_time_games": 0
+    },
+    {
+      "snapshot_file": "data/prediction_snapshots/2026-12-06/5b1a104679703c74acd2.json",
+      "archived_at_utc": "2026-12-06T19:07:17.149934+00:00",
+      "model_generated_at_utc": "2026-12-06T19:07:16.493743+00:00",
+      "odds_generated_at_utc": "2026-12-06T19:07:17.037060+00:00",
+      "settled_games": [
+        {
+          "game_id": "2026_13_PHI_ARI",
+          "home_team": "Arizona Cardinals",
+          "away_team": "Philadelphia Eagles",
+          "home_score": 39,
+          "away_score": 38,
+          "actual_home_margin": 1,
+          "actual_total": 77,
+          "model_home_margin": 2.6,
+          "model_total": 41.54,
+          "model_margin_absolute_error": 1.6,
+          "model_total_absolute_error": 35.46,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": 3.5,
+              "total_line": 38.5,
+              "market_margin_absolute_error": 4.5,
+              "market_total_absolute_error": 38.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetUS",
+              "home_spread": 4.0,
+              "total_line": 38.0,
+              "market_margin_absolute_error": 5.0,
+              "market_total_absolute_error": 39.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": 3.5,
+              "total_line": 38.5,
+              "market_margin_absolute_error": 4.5,
+              "market_total_absolute_error": 38.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": 4.0,
+              "total_line": 38.0,
+              "market_margin_absolute_error": 5.0,
+              "market_total_absolute_error": 39.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": 4.0,
+              "total_line": 38.0,
+              "market_margin_absolute_error": 5.0,
+              "market_total_absolute_error": 39.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": 4.0,
+              "total_line": 37.5,
+              "market_margin_absolute_error": 5.0,
+              "market_total_absolute_error": 39.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "MyBookie.ag",
+              "home_spread": 4.0,
+              "total_line": 38.5,
+              "market_margin_absolute_error": 5.0,
+              "market_total_absolute_error": 38.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetMGM",
+              "home_spread": 4.0,
+              "total_line": 38.0,
+              "market_margin_absolute_error": 5.0,
+              "market_total_absolute_error": 39.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "Bovada",
+              "home_spread": 4.0,
+              "total_line": 38.5,
+              "market_margin_absolute_error": 5.0,
+              "market_total_absolute_error": 38.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            }
+          ]
+        },
+        {
+          "game_id": "2026_13_MIA_DEN",
+          "home_team": "Denver Broncos",
+          "away_team": "Miami Dolphins",
+          "home_score": 41,
+          "away_score": 10,
+          "actual_home_margin": 31,
+          "actual_total": 51,
+          "model_home_margin": 6.11,
+          "model_total": 41.88,
+          "model_margin_absolute_error": 24.89,
+          "model_total_absolute_error": 9.12,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": -16.5,
+              "total_line": 36.5,
+              "market_margin_absolute_error": 14.5,
+              "market_total_absolute_error": 14.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": -16.5,
+              "total_line": 36.5,
+              "market_margin_absolute_error": 14.5,
+              "market_total_absolute_error": 14.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": -17.0,
+              "total_line": 37.0,
+              "market_margin_absolute_error": 14.0,
+              "market_total_absolute_error": 14.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": -17.0,
+              "total_line": 37.0,
+              "market_margin_absolute_error": 14.0,
+              "market_total_absolute_error": 14.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetUS",
+              "home_spread": -17.0,
+              "total_line": 37.0,
+              "market_margin_absolute_error": 14.0,
+              "market_total_absolute_error": 14.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": -17.0,
+              "total_line": 36.5,
+              "market_margin_absolute_error": 14.0,
+              "market_total_absolute_error": 14.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "MyBookie.ag",
+              "home_spread": -16.5,
+              "total_line": 37.0,
+              "market_margin_absolute_error": 14.5,
+              "market_total_absolute_error": 14.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetMGM",
+              "home_spread": -17.0,
+              "total_line": 37.0,
+              "market_margin_absolute_error": 14.0,
+              "market_total_absolute_error": 14.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "Bovada",
+              "home_spread": -17.0,
+              "total_line": 37.0,
+              "market_margin_absolute_error": 14.0,
+              "market_total_absolute_error": 14.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            }
+          ]
+        },
+        {
+          "game_id": "2026_13_BUF_NE",
+          "home_team": "New England Patriots",
+          "away_team": "Buffalo Bills",
+          "home_score": 26,
+          "away_score": 24,
+          "actual_home_margin": 2,
+          "actual_total": 50,
+          "model_home_margin": -0.38,
+          "model_total": 48.32,
+          "model_margin_absolute_error": 2.38,
+          "model_total_absolute_error": 1.68,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": 8.5,
+              "total_line": 44.5,
+              "market_margin_absolute_error": 10.5,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": 9.5,
+              "total_line": 44.5,
+              "market_margin_absolute_error": 11.5,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": 9.0,
+              "total_line": 44.5,
+              "market_margin_absolute_error": 11.0,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetUS",
+              "home_spread": 9.0,
+              "total_line": 44.5,
+              "market_margin_absolute_error": 11.0,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": 8.5,
+              "total_line": 44.5,
+              "market_margin_absolute_error": 10.5,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": 8.5,
+              "total_line": 44.0,
+              "market_margin_absolute_error": 10.5,
+              "market_total_absolute_error": 6.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "MyBookie.ag",
+              "home_spread": 8.5,
+              "total_line": 44.5,
+              "market_margin_absolute_error": 10.5,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetMGM",
+              "home_spread": 8.5,
+              "total_line": 44.5,
+              "market_margin_absolute_error": 10.5,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "Bovada",
+              "home_spread": 8.0,
+              "total_line": 44.5,
+              "market_margin_absolute_error": 10.0,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            }
+          ]
+        },
+        {
+          "game_id": "2026_13_CAR_MIN",
+          "home_team": "Minnesota Vikings",
+          "away_team": "Carolina Panthers",
+          "home_score": 30,
+          "away_score": 17,
+          "actual_home_margin": 13,
+          "actual_total": 47,
+          "model_home_margin": 0.91,
+          "model_total": 43.98,
+          "model_margin_absolute_error": 12.09,
+          "model_total_absolute_error": 3.02,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": -6.5,
+              "total_line": 44.5,
+              "market_margin_absolute_error": 6.5,
+              "market_total_absolute_error": 2.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetUS",
+              "home_spread": -7.0,
+              "total_line": 45.0,
+              "market_margin_absolute_error": 6.0,
+              "market_total_absolute_error": 2.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": -7.0,
+              "total_line": 44.5,
+              "market_margin_absolute_error": 6.0,
+              "market_total_absolute_error": 2.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": -7.0,
+              "total_line": 44.5,
+              "market_margin_absolute_error": 6.0,
+              "market_total_absolute_error": 2.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": -7.0,
+              "total_line": 44.5,
+              "market_margin_absolute_error": 6.0,
+              "market_total_absolute_error": 2.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": -6.5,
+              "total_line": 44.5,
+              "market_margin_absolute_error": 6.5,
+              "market_total_absolute_error": 2.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "MyBookie.ag",
+              "home_spread": -6.5,
+              "total_line": 44.5,
+              "market_margin_absolute_error": 6.5,
+              "market_total_absolute_error": 2.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "BetMGM",
+              "home_spread": -6.5,
+              "total_line": 44.5,
+              "market_margin_absolute_error": 6.5,
+              "market_total_absolute_error": 2.5,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            },
+            {
+              "book": "Bovada",
+              "home_spread": -6.5,
+              "total_line": 45.0,
+              "market_margin_absolute_error": 6.5,
+              "market_total_absolute_error": 2.0,
+              "home_ats_result": "cover",
+              "over_result": "over"
+            }
+          ]
+        },
+        {
+          "game_id": "2026_13_HOU_PIT",
+          "home_team": "Pittsburgh Steelers",
+          "away_team": "Houston Texans",
+          "home_score": 13,
+          "away_score": 10,
+          "actual_home_margin": 3,
+          "actual_total": 23,
+          "model_home_margin": 0.99,
+          "model_total": 46.03,
+          "model_margin_absolute_error": 2.01,
+          "model_total_absolute_error": 23.03,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": 2.5,
+              "total_line": 36.5,
+              "market_margin_absolute_error": 5.5,
+              "market_total_absolute_error": 13.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": 2.5,
+              "total_line": 36.5,
+              "market_margin_absolute_error": 5.5,
+              "market_total_absolute_error": 13.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetUS",
+              "home_spread": 1.0,
+              "total_line": 36.0,
+              "market_margin_absolute_error": 4.0,
+              "market_total_absolute_error": 13.0,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": 2.0,
+              "total_line": 36.0,
+              "market_margin_absolute_error": 5.0,
+              "market_total_absolute_error": 13.0,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": 2.0,
+              "total_line": 36.0,
+              "market_margin_absolute_error": 5.0,
+              "market_total_absolute_error": 13.0,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": 2.0,
+              "total_line": 36.5,
+              "market_margin_absolute_error": 5.0,
+              "market_total_absolute_error": 13.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "MyBookie.ag",
+              "home_spread": 2.0,
+              "total_line": 36.5,
+              "market_margin_absolute_error": 5.0,
+              "market_total_absolute_error": 13.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetMGM",
+              "home_spread": 2.0,
+              "total_line": 36.5,
+              "market_margin_absolute_error": 5.0,
+              "market_total_absolute_error": 13.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "Bovada",
+              "home_spread": 2.0,
+              "total_line": 36.0,
+              "market_margin_absolute_error": 5.0,
+              "market_total_absolute_error": 13.0,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            }
+          ]
+        },
+        {
+          "game_id": "2026_13_DAL_SEA",
+          "home_team": "Seattle Seahawks",
+          "away_team": "Dallas Cowboys",
+          "home_score": 36,
+          "away_score": 10,
+          "actual_home_margin": 26,
+          "actual_total": 46,
+          "model_home_margin": -0.9,
+          "model_total": 47.51,
+          "model_margin_absolute_error": 26.9,
+          "model_total_absolute_error": 1.51,
+          "book_comparisons": [
+            {
+              "book": "DraftKings",
+              "home_spread": -7.0,
+              "total_line": 51.5,
+              "market_margin_absolute_error": 19.0,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "FanDuel",
+              "home_spread": -6.5,
+              "total_line": 51.5,
+              "market_margin_absolute_error": 19.5,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetUS",
+              "home_spread": -7.0,
+              "total_line": 51.5,
+              "market_margin_absolute_error": 19.0,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "LowVig.ag",
+              "home_spread": -7.0,
+              "total_line": 51.5,
+              "market_margin_absolute_error": 19.0,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetOnline.ag",
+              "home_spread": -7.0,
+              "total_line": 51.5,
+              "market_margin_absolute_error": 19.0,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetRivers",
+              "home_spread": -6.5,
+              "total_line": 51.5,
+              "market_margin_absolute_error": 19.5,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "MyBookie.ag",
+              "home_spread": -7.0,
+              "total_line": 51.5,
+              "market_margin_absolute_error": 19.0,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "BetMGM",
+              "home_spread": -7.0,
+              "total_line": 51.5,
+              "market_margin_absolute_error": 19.0,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            },
+            {
+              "book": "Bovada",
+              "home_spread": -7.0,
+              "total_line": 51.5,
+              "market_margin_absolute_error": 19.0,
+              "market_total_absolute_error": 5.5,
+              "home_ats_result": "cover",
+              "over_result": "under"
+            }
+          ]
+        }
+      ],
+      "pending_games": 0,
+      "invalid_time_games": 0
+    },
+    {
+      "snapshot_file": "data/prediction_snapshots/2026-12-08/0214fc02734f33e8c638.json",
+      "archived_at_utc": "2026-12-08T04:47:53.840196+00:00",
+      "model_generated_at_utc": "2026-12-08T04:47:53.414904+00:00",
+      "odds_generated_at_utc": "2026-12-08T04:47:53.756497+00:00",
+      "settled_games": [],
+      "pending_games": 15,
       "invalid_time_games": 0
     }
   ],
-  "snapshot_count": 27,
-  "settled_snapshot_game_records": 547,
+  "snapshot_count": 30,
+  "settled_snapshot_game_records": 592,
   "approved_picks": [],
   "notes": [
     "El informe es retrospectivo sobre pronosticos archivados; no demuestra EV o ROI.",
