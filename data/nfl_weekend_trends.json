@@ -1,5 +1,5 @@
 {
-  "generated_for_date": "2026-12-13",
+  "generated_for_date": "2026-12-14",
   "source": "nflverse nfldata games.csv",
   "trend_sample_start": 2002,
   "methodology": "ATS: margen equipo + puntos del equipo > 0; pushes excluidos del porcentaje; sólo partidos previos; condiciones situacionales históricas",
@@ -11,46 +11,46 @@
   ],
   "games": [
     {
-      "game_id": "2026_14_ATL_CLE",
-      "date": "2026-12-13",
-      "week": 14,
-      "home": "CLE",
+      "game_id": "2026_15_ATL_WAS",
+      "date": "2026-12-20",
+      "week": 15,
+      "home": "WAS",
       "away": "ATL",
-      "market_reference_spread_home": 3.0,
+      "market_reference_spread_home": 6.0,
       "market_reference_verified_live": false,
       "teams": [
         {
-          "team": "CLE",
+          "team": "WAS",
           "side": "home",
           "trends": [
             {
               "id": "recent12",
               "label": "Últimos 12 partidos (ATS)",
-              "w": 8,
-              "l": 4,
+              "w": 7,
+              "l": 5,
               "p": 0,
-              "rate": 66.7,
+              "rate": 58.3,
               "n": 12,
               "scope": "equipo, 2002–presente"
             },
             {
               "id": "home_away",
               "label": "En esta condición de local/visitante",
-              "w": 92,
-              "l": 103,
-              "p": 6,
-              "rate": 47.2,
+              "w": 87,
+              "l": 107,
+              "p": 7,
+              "rate": 44.8,
               "n": 201,
               "scope": "equipo, desde 2002"
             },
             {
               "id": "favorite",
               "label": "Cuando era favorito",
-              "w": 54,
-              "l": 65,
-              "p": 4,
-              "rate": 45.4,
-              "n": 123,
+              "w": 56,
+              "l": 74,
+              "p": 3,
+              "rate": 43.1,
+              "n": 133,
               "scope": "equipo, desde 2002"
             }
           ]
@@ -73,50 +73,60 @@
               "id": "home_away",
               "label": "En esta condición de local/visitante",
               "w": 99,
-              "l": 97,
+              "l": 98,
               "p": 4,
-              "rate": 50.5,
-              "n": 200,
+              "rate": 50.3,
+              "n": 201,
               "scope": "equipo, desde 2002"
             },
             {
               "id": "prior_loss",
               "label": "Después de perder",
               "w": 97,
-              "l": 101,
+              "l": 102,
               "p": 4,
-              "rate": 49.0,
-              "n": 202,
+              "rate": 48.7,
+              "n": 203,
               "scope": "equipo, desde 2002"
             },
             {
               "id": "prior_ats_loss",
               "label": "Después de no cubrir el spread",
               "w": 99,
-              "l": 102,
+              "l": 103,
               "p": 6,
-              "rate": 49.3,
-              "n": 207,
+              "rate": 49.0,
+              "n": 208,
               "scope": "equipo, desde 2002"
             },
             {
               "id": "prior_two_ats_losses",
               "label": "Después de 2 partidos sin cubrir",
               "w": 46,
-              "l": 51,
+              "l": 52,
               "p": 4,
-              "rate": 47.4,
-              "n": 101,
+              "rate": 46.9,
+              "n": 102,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "prior_big_loss",
+              "label": "Después de perder por 14+ puntos",
+              "w": 35,
+              "l": 35,
+              "p": 0,
+              "rate": 50.0,
+              "n": 70,
               "scope": "equipo, desde 2002"
             },
             {
               "id": "underdog",
               "label": "Cuando era underdog",
               "w": 96,
-              "l": 99,
+              "l": 100,
               "p": 3,
-              "rate": 49.2,
-              "n": 198,
+              "rate": 49.0,
+              "n": 199,
               "scope": "equipo, desde 2002"
             }
           ]
@@ -124,206 +134,17 @@
       ]
     },
     {
-      "game_id": "2026_14_BUF_GB",
-      "date": "2026-12-13",
-      "week": 14,
-      "home": "GB",
-      "away": "BUF",
-      "market_reference_spread_home": -2.5,
+      "game_id": "2026_15_BAL_PIT",
+      "date": "2026-12-20",
+      "week": 15,
+      "home": "PIT",
+      "away": "BAL",
+      "market_reference_spread_home": 3.0,
       "market_reference_verified_live": false,
       "teams": [
         {
-          "team": "GB",
+          "team": "PIT",
           "side": "home",
-          "trends": [
-            {
-              "id": "recent12",
-              "label": "Últimos 12 partidos (ATS)",
-              "w": 6,
-              "l": 5,
-              "p": 1,
-              "rate": 54.5,
-              "n": 12,
-              "scope": "equipo, 2002–presente"
-            },
-            {
-              "id": "home_away",
-              "label": "En esta condición de local/visitante",
-              "w": 111,
-              "l": 83,
-              "p": 5,
-              "rate": 57.2,
-              "n": 199,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "underdog",
-              "label": "Cuando era underdog",
-              "w": 69,
-              "l": 59,
-              "p": 6,
-              "rate": 53.9,
-              "n": 134,
-              "scope": "equipo, desde 2002"
-            }
-          ]
-        },
-        {
-          "team": "BUF",
-          "side": "away",
-          "trends": [
-            {
-              "id": "recent12",
-              "label": "Últimos 12 partidos (ATS)",
-              "w": 8,
-              "l": 3,
-              "p": 1,
-              "rate": 72.7,
-              "n": 12,
-              "scope": "equipo, 2002–presente"
-            },
-            {
-              "id": "home_away",
-              "label": "En esta condición de local/visitante",
-              "w": 102,
-              "l": 90,
-              "p": 7,
-              "rate": 53.1,
-              "n": 199,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "prior_loss",
-              "label": "Después de perder",
-              "w": 108,
-              "l": 74,
-              "p": 8,
-              "rate": 59.3,
-              "n": 190,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "prior_ats_loss",
-              "label": "Después de no cubrir el spread",
-              "w": 98,
-              "l": 75,
-              "p": 7,
-              "rate": 56.6,
-              "n": 180,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "favorite",
-              "label": "Cuando era favorito",
-              "w": 107,
-              "l": 89,
-              "p": 6,
-              "rate": 54.6,
-              "n": 202,
-              "scope": "equipo, desde 2002"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "game_id": "2026_14_CHI_MIA",
-      "date": "2026-12-13",
-      "week": 14,
-      "home": "MIA",
-      "away": "CHI",
-      "market_reference_spread_home": -16.5,
-      "market_reference_verified_live": false,
-      "teams": [
-        {
-          "team": "MIA",
-          "side": "home",
-          "trends": [
-            {
-              "id": "recent12",
-              "label": "Últimos 12 partidos (ATS)",
-              "w": 4,
-              "l": 7,
-              "p": 1,
-              "rate": 36.4,
-              "n": 12,
-              "scope": "equipo, 2002–presente"
-            },
-            {
-              "id": "home_away",
-              "label": "En esta condición de local/visitante",
-              "w": 92,
-              "l": 103,
-              "p": 5,
-              "rate": 47.2,
-              "n": 200,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "prior_loss",
-              "label": "Después de perder",
-              "w": 100,
-              "l": 113,
-              "p": 5,
-              "rate": 46.9,
-              "n": 218,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "prior_ats_loss",
-              "label": "Después de no cubrir el spread",
-              "w": 93,
-              "l": 105,
-              "p": 3,
-              "rate": 47.0,
-              "n": 201,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "prior_two_ats_losses",
-              "label": "Después de 2 partidos sin cubrir",
-              "w": 46,
-              "l": 57,
-              "p": 1,
-              "rate": 44.7,
-              "n": 104,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "prior_big_loss",
-              "label": "Después de perder por 14+ puntos",
-              "w": 39,
-              "l": 44,
-              "p": 2,
-              "rate": 47.0,
-              "n": 85,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "home_after_away_loss",
-              "label": "Local después de perder de visitante",
-              "w": 36,
-              "l": 49,
-              "p": 2,
-              "rate": 42.4,
-              "n": 87,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "underdog",
-              "label": "Cuando era underdog",
-              "w": 117,
-              "l": 120,
-              "p": 6,
-              "rate": 49.4,
-              "n": 243,
-              "scope": "equipo, desde 2002"
-            }
-          ]
-        },
-        {
-          "team": "CHI",
-          "side": "away",
           "trends": [
             {
               "id": "recent12",
@@ -338,21 +159,107 @@
             {
               "id": "home_away",
               "label": "En esta condición de local/visitante",
-              "w": 88,
-              "l": 104,
-              "p": 8,
-              "rate": 45.8,
-              "n": 200,
+              "w": 110,
+              "l": 87,
+              "p": 4,
+              "rate": 55.8,
+              "n": 201,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "divisional",
+              "label": "En partidos divisionales",
+              "w": 84,
+              "l": 60,
+              "p": 4,
+              "rate": 58.3,
+              "n": 148,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "short_rest",
+              "label": "Con descanso corto (≤6 días)",
+              "w": 29,
+              "l": 31,
+              "p": 2,
+              "rate": 48.3,
+              "n": 62,
               "scope": "equipo, desde 2002"
             },
             {
               "id": "favorite",
               "label": "Cuando era favorito",
-              "w": 76,
-              "l": 77,
+              "w": 128,
+              "l": 135,
+              "p": 3,
+              "rate": 48.7,
+              "n": 266,
+              "scope": "equipo, desde 2002"
+            }
+          ]
+        },
+        {
+          "team": "BAL",
+          "side": "away",
+          "trends": [
+            {
+              "id": "recent12",
+              "label": "Últimos 12 partidos (ATS)",
+              "w": 3,
+              "l": 8,
+              "p": 1,
+              "rate": 27.3,
+              "n": 12,
+              "scope": "equipo, 2002–presente"
+            },
+            {
+              "id": "home_away",
+              "label": "En esta condición de local/visitante",
+              "w": 102,
+              "l": 91,
               "p": 8,
-              "rate": 49.7,
-              "n": 161,
+              "rate": 52.8,
+              "n": 201,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "divisional",
+              "label": "En partidos divisionales",
+              "w": 67,
+              "l": 73,
+              "p": 6,
+              "rate": 47.9,
+              "n": 146,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "prior_loss",
+              "label": "Después de perder",
+              "w": 84,
+              "l": 77,
+              "p": 6,
+              "rate": 52.2,
+              "n": 167,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "prior_ats_loss",
+              "label": "Después de no cubrir el spread",
+              "w": 99,
+              "l": 87,
+              "p": 5,
+              "rate": 53.2,
+              "n": 191,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "underdog",
+              "label": "Cuando era underdog",
+              "w": 69,
+              "l": 62,
+              "p": 5,
+              "rate": 52.7,
+              "n": 136,
               "scope": "equipo, desde 2002"
             }
           ]
@@ -360,17 +267,53 @@
       ]
     },
     {
-      "game_id": "2026_14_DEN_NYJ",
-      "date": "2026-12-13",
-      "week": 14,
-      "home": "NYJ",
-      "away": "DEN",
+      "game_id": "2026_15_CIN_CAR",
+      "date": "2026-12-20",
+      "week": 15,
+      "home": "CAR",
+      "away": "CIN",
       "market_reference_spread_home": -3.0,
       "market_reference_verified_live": false,
       "teams": [
         {
-          "team": "NYJ",
+          "team": "CAR",
           "side": "home",
+          "trends": [
+            {
+              "id": "recent12",
+              "label": "Últimos 12 partidos (ATS)",
+              "w": 6,
+              "l": 6,
+              "p": 0,
+              "rate": 50.0,
+              "n": 12,
+              "scope": "equipo, 2002–presente"
+            },
+            {
+              "id": "home_away",
+              "label": "En esta condición de local/visitante",
+              "w": 93,
+              "l": 102,
+              "p": 5,
+              "rate": 47.7,
+              "n": 200,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "underdog",
+              "label": "Cuando era underdog",
+              "w": 118,
+              "l": 104,
+              "p": 4,
+              "rate": 53.2,
+              "n": 226,
+              "scope": "equipo, desde 2002"
+            }
+          ]
+        },
+        {
+          "team": "CIN",
+          "side": "away",
           "trends": [
             {
               "id": "recent12",
@@ -385,31 +328,434 @@
             {
               "id": "home_away",
               "label": "En esta condición de local/visitante",
-              "w": 97,
-              "l": 101,
-              "p": 2,
-              "rate": 49.0,
-              "n": 200,
+              "w": 113,
+              "l": 83,
+              "p": 5,
+              "rate": 57.7,
+              "n": 201,
               "scope": "equipo, desde 2002"
             },
             {
-              "id": "long_rest",
-              "label": "Con descanso largo (≥9 días)",
-              "w": 19,
-              "l": 26,
-              "p": 1,
-              "rate": 42.2,
-              "n": 46,
+              "id": "favorite",
+              "label": "Cuando era favorito",
+              "w": 95,
+              "l": 89,
+              "p": 11,
+              "rate": 51.6,
+              "n": 195,
+              "scope": "equipo, desde 2002"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "2026_15_CLE_NYG",
+      "date": "2026-12-20",
+      "week": 15,
+      "home": "NYG",
+      "away": "CLE",
+      "market_reference_spread_home": 2.5,
+      "market_reference_verified_live": false,
+      "teams": [
+        {
+          "team": "NYG",
+          "side": "home",
+          "trends": [
+            {
+              "id": "recent12",
+              "label": "Últimos 12 partidos (ATS)",
+              "w": 6,
+              "l": 6,
+              "p": 0,
+              "rate": 50.0,
+              "n": 12,
+              "scope": "equipo, 2002–presente"
+            },
+            {
+              "id": "home_away",
+              "label": "En esta condición de local/visitante",
+              "w": 89,
+              "l": 107,
+              "p": 5,
+              "rate": 45.4,
+              "n": 201,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "prior_loss",
+              "label": "Después de perder",
+              "w": 110,
+              "l": 106,
+              "p": 5,
+              "rate": 50.9,
+              "n": 221,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "prior_ats_loss",
+              "label": "Después de no cubrir el spread",
+              "w": 96,
+              "l": 94,
+              "p": 4,
+              "rate": 50.5,
+              "n": 194,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "prior_two_ats_losses",
+              "label": "Después de 2 partidos sin cubrir",
+              "w": 44,
+              "l": 46,
+              "p": 3,
+              "rate": 48.9,
+              "n": 93,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "prior_big_loss",
+              "label": "Después de perder por 14+ puntos",
+              "w": 43,
+              "l": 49,
+              "p": 2,
+              "rate": 46.7,
+              "n": 94,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "home_after_away_loss",
+              "label": "Local después de perder de visitante",
+              "w": 39,
+              "l": 44,
+              "p": 2,
+              "rate": 47.0,
+              "n": 85,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "favorite",
+              "label": "Cuando era favorito",
+              "w": 78,
+              "l": 81,
+              "p": 4,
+              "rate": 49.1,
+              "n": 163,
+              "scope": "equipo, desde 2002"
+            }
+          ]
+        },
+        {
+          "team": "CLE",
+          "side": "away",
+          "trends": [
+            {
+              "id": "recent12",
+              "label": "Últimos 12 partidos (ATS)",
+              "w": 9,
+              "l": 3,
+              "p": 0,
+              "rate": 75.0,
+              "n": 12,
+              "scope": "equipo, 2002–presente"
+            },
+            {
+              "id": "home_away",
+              "label": "En esta condición de local/visitante",
+              "w": 89,
+              "l": 108,
+              "p": 3,
+              "rate": 45.2,
+              "n": 200,
               "scope": "equipo, desde 2002"
             },
             {
               "id": "underdog",
               "label": "Cuando era underdog",
-              "w": 109,
-              "l": 131,
-              "p": 9,
-              "rate": 45.4,
-              "n": 249,
+              "w": 127,
+              "l": 146,
+              "p": 5,
+              "rate": 46.5,
+              "n": 278,
+              "scope": "equipo, desde 2002"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "2026_15_DAL_LA",
+      "date": "2026-12-20",
+      "week": 15,
+      "home": "LA",
+      "away": "DAL",
+      "market_reference_spread_home": 5.5,
+      "market_reference_verified_live": false,
+      "teams": [
+        {
+          "team": "LA",
+          "side": "home",
+          "trends": [
+            {
+              "id": "recent12",
+              "label": "Últimos 12 partidos (ATS)",
+              "w": 7,
+              "l": 5,
+              "p": 0,
+              "rate": 58.3,
+              "n": 12,
+              "scope": "equipo, 2002–presente"
+            },
+            {
+              "id": "home_away",
+              "label": "En esta condición de local/visitante",
+              "w": 43,
+              "l": 43,
+              "p": 3,
+              "rate": 50.0,
+              "n": 89,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "prior_loss",
+              "label": "Después de perder",
+              "w": 40,
+              "l": 30,
+              "p": 4,
+              "rate": 57.1,
+              "n": 74,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "prior_ats_loss",
+              "label": "Después de no cubrir el spread",
+              "w": 43,
+              "l": 34,
+              "p": 3,
+              "rate": 55.8,
+              "n": 80,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "prior_two_ats_losses",
+              "label": "Después de 2 partidos sin cubrir",
+              "w": 15,
+              "l": 16,
+              "p": 2,
+              "rate": 48.4,
+              "n": 33,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "prior_big_loss",
+              "label": "Después de perder por 14+ puntos",
+              "w": 13,
+              "l": 9,
+              "p": 1,
+              "rate": 59.1,
+              "n": 23,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "home_after_away_loss",
+              "label": "Local después de perder de visitante",
+              "w": 13,
+              "l": 11,
+              "p": 1,
+              "rate": 54.2,
+              "n": 25,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "favorite",
+              "label": "Cuando era favorito",
+              "w": 66,
+              "l": 51,
+              "p": 2,
+              "rate": 56.4,
+              "n": 119,
+              "scope": "equipo, desde 2002"
+            }
+          ]
+        },
+        {
+          "team": "DAL",
+          "side": "away",
+          "trends": [
+            {
+              "id": "recent12",
+              "label": "Últimos 12 partidos (ATS)",
+              "w": 4,
+              "l": 7,
+              "p": 1,
+              "rate": 36.4,
+              "n": 12,
+              "scope": "equipo, 2002–presente"
+            },
+            {
+              "id": "home_away",
+              "label": "En esta condición de local/visitante",
+              "w": 98,
+              "l": 98,
+              "p": 5,
+              "rate": 50.0,
+              "n": 201,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "prior_loss",
+              "label": "Después de perder",
+              "w": 93,
+              "l": 84,
+              "p": 4,
+              "rate": 52.5,
+              "n": 181,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "prior_ats_loss",
+              "label": "Después de no cubrir el spread",
+              "w": 98,
+              "l": 95,
+              "p": 4,
+              "rate": 50.8,
+              "n": 197,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "prior_two_ats_losses",
+              "label": "Después de 2 partidos sin cubrir",
+              "w": 53,
+              "l": 40,
+              "p": 1,
+              "rate": 57.0,
+              "n": 94,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "prior_big_loss",
+              "label": "Después de perder por 14+ puntos",
+              "w": 38,
+              "l": 24,
+              "p": 2,
+              "rate": 61.3,
+              "n": 64,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "previous_mnf",
+              "label": "Después de jugar Monday Night",
+              "w": 13,
+              "l": 17,
+              "p": 0,
+              "rate": 43.3,
+              "n": 30,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "long_rest",
+              "label": "Con descanso largo (≥9 días)",
+              "w": 29,
+              "l": 27,
+              "p": 1,
+              "rate": 51.8,
+              "n": 57,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "underdog",
+              "label": "Cuando era underdog",
+              "w": 82,
+              "l": 69,
+              "p": 3,
+              "rate": 54.3,
+              "n": 154,
+              "scope": "equipo, desde 2002"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "2026_15_DEN_LV",
+      "date": "2026-12-20",
+      "week": 15,
+      "home": "LV",
+      "away": "DEN",
+      "market_reference_spread_home": -5.5,
+      "market_reference_verified_live": false,
+      "teams": [
+        {
+          "team": "LV",
+          "side": "home",
+          "trends": [
+            {
+              "id": "recent12",
+              "label": "Últimos 12 partidos (ATS)",
+              "w": 6,
+              "l": 6,
+              "p": 0,
+              "rate": 50.0,
+              "n": 12,
+              "scope": "equipo, 2002–presente"
+            },
+            {
+              "id": "home_away",
+              "label": "En esta condición de local/visitante",
+              "w": 30,
+              "l": 26,
+              "p": 1,
+              "rate": 53.6,
+              "n": 57,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "divisional",
+              "label": "En partidos divisionales",
+              "w": 22,
+              "l": 17,
+              "p": 1,
+              "rate": 56.4,
+              "n": 40,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "prior_loss",
+              "label": "Después de perder",
+              "w": 32,
+              "l": 35,
+              "p": 2,
+              "rate": 47.8,
+              "n": 69,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "prior_ats_loss",
+              "label": "Después de no cubrir el spread",
+              "w": 27,
+              "l": 26,
+              "p": 2,
+              "rate": 50.9,
+              "n": 55,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "prior_big_loss",
+              "label": "Después de perder por 14+ puntos",
+              "w": 15,
+              "l": 16,
+              "p": 1,
+              "rate": 48.4,
+              "n": 32,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "underdog",
+              "label": "Cuando era underdog",
+              "w": 39,
+              "l": 35,
+              "p": 2,
+              "rate": 52.7,
+              "n": 76,
               "scope": "equipo, desde 2002"
             }
           ]
@@ -432,163 +778,40 @@
               "id": "home_away",
               "label": "En esta condición de local/visitante",
               "w": 96,
-              "l": 100,
-              "p": 4,
-              "rate": 49.0,
-              "n": 200,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "favorite",
-              "label": "Cuando era favorito",
-              "w": 105,
-              "l": 124,
-              "p": 8,
-              "rate": 45.9,
-              "n": 237,
-              "scope": "equipo, desde 2002"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "game_id": "2026_14_HOU_WAS",
-      "date": "2026-12-13",
-      "week": 14,
-      "home": "WAS",
-      "away": "HOU",
-      "market_reference_spread_home": -3.0,
-      "market_reference_verified_live": false,
-      "teams": [
-        {
-          "team": "WAS",
-          "side": "home",
-          "trends": [
-            {
-              "id": "recent12",
-              "label": "Últimos 12 partidos (ATS)",
-              "w": 7,
-              "l": 5,
-              "p": 0,
-              "rate": 58.3,
-              "n": 12,
-              "scope": "equipo, 2002–presente"
-            },
-            {
-              "id": "home_away",
-              "label": "En esta condición de local/visitante",
-              "w": 86,
-              "l": 107,
-              "p": 7,
-              "rate": 44.6,
-              "n": 200,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "prior_loss",
-              "label": "Después de perder",
-              "w": 106,
-              "l": 117,
-              "p": 10,
-              "rate": 47.5,
-              "n": 233,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "prior_ats_loss",
-              "label": "Después de no cubrir el spread",
-              "w": 90,
-              "l": 98,
-              "p": 11,
-              "rate": 47.9,
-              "n": 199,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "home_after_away_loss",
-              "label": "Local después de perder de visitante",
-              "w": 39,
-              "l": 42,
-              "p": 2,
-              "rate": 48.1,
-              "n": 83,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "underdog",
-              "label": "Cuando era underdog",
-              "w": 130,
-              "l": 125,
-              "p": 11,
-              "rate": 51.0,
-              "n": 266,
-              "scope": "equipo, desde 2002"
-            }
-          ]
-        },
-        {
-          "team": "HOU",
-          "side": "away",
-          "trends": [
-            {
-              "id": "recent12",
-              "label": "Últimos 12 partidos (ATS)",
-              "w": 4,
-              "l": 8,
-              "p": 0,
-              "rate": 33.3,
-              "n": 12,
-              "scope": "equipo, 2002–presente"
-            },
-            {
-              "id": "home_away",
-              "label": "En esta condición de local/visitante",
-              "w": 95,
               "l": 101,
               "p": 4,
-              "rate": 48.5,
-              "n": 200,
+              "rate": 48.7,
+              "n": 201,
               "scope": "equipo, desde 2002"
             },
             {
-              "id": "prior_loss",
-              "label": "Después de perder",
-              "w": 107,
-              "l": 106,
+              "id": "divisional",
+              "label": "En partidos divisionales",
+              "w": 69,
+              "l": 72,
               "p": 7,
-              "rate": 50.2,
-              "n": 220,
+              "rate": 48.9,
+              "n": 148,
               "scope": "equipo, desde 2002"
             },
             {
               "id": "prior_ats_loss",
               "label": "Después de no cubrir el spread",
               "w": 98,
-              "l": 100,
+              "l": 98,
               "p": 5,
-              "rate": 49.5,
-              "n": 203,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "prior_two_ats_losses",
-              "label": "Después de 2 partidos sin cubrir",
-              "w": 54,
-              "l": 43,
-              "p": 2,
-              "rate": 55.7,
-              "n": 99,
+              "rate": 50.0,
+              "n": 201,
               "scope": "equipo, desde 2002"
             },
             {
               "id": "favorite",
               "label": "Cuando era favorito",
-              "w": 70,
-              "l": 85,
-              "p": 6,
-              "rate": 45.2,
-              "n": 161,
+              "w": 105,
+              "l": 125,
+              "p": 8,
+              "rate": 45.7,
+              "n": 238,
               "scope": "equipo, desde 2002"
             }
           ]
@@ -596,76 +819,209 @@
       ]
     },
     {
-      "game_id": "2026_14_IND_PHI",
-      "date": "2026-12-13",
-      "week": 14,
-      "home": "PHI",
-      "away": "IND",
+      "game_id": "2026_15_DET_MIN",
+      "date": "2026-12-20",
+      "week": 15,
+      "home": "MIN",
+      "away": "DET",
       "market_reference_spread_home": 3.0,
       "market_reference_verified_live": false,
       "teams": [
         {
-          "team": "PHI",
+          "team": "MIN",
           "side": "home",
           "trends": [
             {
               "id": "recent12",
               "label": "Últimos 12 partidos (ATS)",
-              "w": 3,
-              "l": 9,
+              "w": 6,
+              "l": 6,
               "p": 0,
-              "rate": 25.0,
+              "rate": 50.0,
               "n": 12,
               "scope": "equipo, 2002–presente"
             },
             {
               "id": "home_away",
               "label": "En esta condición de local/visitante",
-              "w": 96,
-              "l": 100,
+              "w": 106,
+              "l": 90,
               "p": 4,
-              "rate": 49.0,
+              "rate": 54.1,
               "n": 200,
               "scope": "equipo, desde 2002"
             },
             {
-              "id": "prior_loss",
-              "label": "Después de perder",
-              "w": 77,
-              "l": 85,
-              "p": 1,
-              "rate": 47.5,
-              "n": 163,
+              "id": "divisional",
+              "label": "En partidos divisionales",
+              "w": 74,
+              "l": 70,
+              "p": 4,
+              "rate": 51.4,
+              "n": 148,
               "scope": "equipo, desde 2002"
             },
             {
               "id": "prior_ats_loss",
               "label": "Después de no cubrir el spread",
-              "w": 93,
-              "l": 102,
-              "p": 1,
-              "rate": 47.7,
-              "n": 196,
+              "w": 96,
+              "l": 83,
+              "p": 5,
+              "rate": 53.6,
+              "n": 184,
               "scope": "equipo, desde 2002"
             },
             {
-              "id": "home_after_away_loss",
-              "label": "Local después de perder de visitante",
-              "w": 24,
-              "l": 33,
-              "p": 0,
-              "rate": 42.1,
-              "n": 57,
+              "id": "long_rest",
+              "label": "Con descanso largo (≥9 días)",
+              "w": 19,
+              "l": 22,
+              "p": 2,
+              "rate": 46.3,
+              "n": 43,
               "scope": "equipo, desde 2002"
             },
             {
               "id": "favorite",
               "label": "Cuando era favorito",
-              "w": 135,
-              "l": 131,
+              "w": 109,
+              "l": 99,
+              "p": 6,
+              "rate": 52.4,
+              "n": 214,
+              "scope": "equipo, desde 2002"
+            }
+          ]
+        },
+        {
+          "team": "DET",
+          "side": "away",
+          "trends": [
+            {
+              "id": "recent12",
+              "label": "Últimos 12 partidos (ATS)",
+              "w": 6,
+              "l": 5,
+              "p": 1,
+              "rate": 54.5,
+              "n": 12,
+              "scope": "equipo, 2002–presente"
+            },
+            {
+              "id": "home_away",
+              "label": "En esta condición de local/visitante",
+              "w": 97,
+              "l": 98,
               "p": 5,
-              "rate": 50.8,
-              "n": 271,
+              "rate": 49.7,
+              "n": 200,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "divisional",
+              "label": "En partidos divisionales",
+              "w": 70,
+              "l": 70,
+              "p": 7,
+              "rate": 50.0,
+              "n": 147,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "prior_ats_loss",
+              "label": "Después de no cubrir el spread",
+              "w": 97,
+              "l": 92,
+              "p": 4,
+              "rate": 51.3,
+              "n": 193,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "underdog",
+              "label": "Cuando era underdog",
+              "w": 117,
+              "l": 119,
+              "p": 3,
+              "rate": 49.6,
+              "n": 239,
+              "scope": "equipo, desde 2002"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "2026_15_IND_TEN",
+      "date": "2026-12-20",
+      "week": 15,
+      "home": "TEN",
+      "away": "IND",
+      "market_reference_spread_home": 1.5,
+      "market_reference_verified_live": false,
+      "teams": [
+        {
+          "team": "TEN",
+          "side": "home",
+          "trends": [
+            {
+              "id": "recent12",
+              "label": "Últimos 12 partidos (ATS)",
+              "w": 6,
+              "l": 6,
+              "p": 0,
+              "rate": 50.0,
+              "n": 12,
+              "scope": "equipo, 2002–presente"
+            },
+            {
+              "id": "home_away",
+              "label": "En esta condición de local/visitante",
+              "w": 88,
+              "l": 104,
+              "p": 9,
+              "rate": 45.8,
+              "n": 201,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "divisional",
+              "label": "En partidos divisionales",
+              "w": 62,
+              "l": 83,
+              "p": 3,
+              "rate": 42.8,
+              "n": 148,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "prior_loss",
+              "label": "Después de perder",
+              "w": 98,
+              "l": 109,
+              "p": 10,
+              "rate": 47.3,
+              "n": 217,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "home_after_away_loss",
+              "label": "Local después de perder de visitante",
+              "w": 36,
+              "l": 38,
+              "p": 5,
+              "rate": 48.6,
+              "n": 79,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "favorite",
+              "label": "Cuando era favorito",
+              "w": 72,
+              "l": 89,
+              "p": 7,
+              "rate": 44.7,
+              "n": 168,
               "scope": "equipo, desde 2002"
             }
           ]
@@ -677,51 +1033,41 @@
             {
               "id": "recent12",
               "label": "Últimos 12 partidos (ATS)",
-              "w": 6,
-              "l": 6,
+              "w": 7,
+              "l": 5,
               "p": 0,
-              "rate": 50.0,
+              "rate": 58.3,
               "n": 12,
               "scope": "equipo, 2002–presente"
             },
             {
               "id": "home_away",
               "label": "En esta condición de local/visitante",
-              "w": 109,
+              "w": 110,
               "l": 83,
               "p": 8,
-              "rate": 56.8,
-              "n": 200,
+              "rate": 57.0,
+              "n": 201,
               "scope": "equipo, desde 2002"
             },
             {
-              "id": "prior_loss",
-              "label": "Después de perder",
-              "w": 84,
-              "l": 80,
-              "p": 2,
-              "rate": 51.2,
-              "n": 166,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "long_rest",
-              "label": "Con descanso largo (≥9 días)",
-              "w": 26,
-              "l": 17,
-              "p": 2,
-              "rate": 60.5,
-              "n": 45,
+              "id": "divisional",
+              "label": "En partidos divisionales",
+              "w": 72,
+              "l": 72,
+              "p": 4,
+              "rate": 50.0,
+              "n": 148,
               "scope": "equipo, desde 2002"
             },
             {
               "id": "underdog",
               "label": "Cuando era underdog",
-              "w": 84,
+              "w": 85,
               "l": 72,
               "p": 4,
-              "rate": 53.8,
-              "n": 160,
+              "rate": 54.1,
+              "n": 161,
               "scope": "equipo, desde 2002"
             }
           ]
@@ -729,502 +1075,17 @@
       ]
     },
     {
-      "game_id": "2026_14_KC_CIN",
-      "date": "2026-12-13",
-      "week": 14,
-      "home": "CIN",
-      "away": "KC",
+      "game_id": "2026_15_JAX_HOU",
+      "date": "2026-12-20",
+      "week": 15,
+      "home": "HOU",
+      "away": "JAX",
       "market_reference_spread_home": -2.5,
       "market_reference_verified_live": false,
       "teams": [
         {
-          "team": "CIN",
+          "team": "HOU",
           "side": "home",
-          "trends": [
-            {
-              "id": "recent12",
-              "label": "Últimos 12 partidos (ATS)",
-              "w": 6,
-              "l": 5,
-              "p": 1,
-              "rate": 54.5,
-              "n": 12,
-              "scope": "equipo, 2002–presente"
-            },
-            {
-              "id": "home_away",
-              "label": "En esta condición de local/visitante",
-              "w": 91,
-              "l": 99,
-              "p": 9,
-              "rate": 47.9,
-              "n": 199,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "prior_loss",
-              "label": "Después de perder",
-              "w": 99,
-              "l": 95,
-              "p": 8,
-              "rate": 51.0,
-              "n": 202,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "prior_ats_loss",
-              "label": "Después de no cubrir el spread",
-              "w": 89,
-              "l": 83,
-              "p": 9,
-              "rate": 51.7,
-              "n": 181,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "prior_big_loss",
-              "label": "Después de perder por 14+ puntos",
-              "w": 32,
-              "l": 34,
-              "p": 3,
-              "rate": 48.5,
-              "n": 69,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "home_after_away_loss",
-              "label": "Local después de perder de visitante",
-              "w": 30,
-              "l": 50,
-              "p": 3,
-              "rate": 37.5,
-              "n": 83,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "underdog",
-              "label": "Cuando era underdog",
-              "w": 108,
-              "l": 93,
-              "p": 3,
-              "rate": 53.7,
-              "n": 204,
-              "scope": "equipo, desde 2002"
-            }
-          ]
-        },
-        {
-          "team": "KC",
-          "side": "away",
-          "trends": [
-            {
-              "id": "recent12",
-              "label": "Últimos 12 partidos (ATS)",
-              "w": 7,
-              "l": 4,
-              "p": 1,
-              "rate": 63.6,
-              "n": 12,
-              "scope": "equipo, 2002–presente"
-            },
-            {
-              "id": "home_away",
-              "label": "En esta condición de local/visitante",
-              "w": 106,
-              "l": 91,
-              "p": 4,
-              "rate": 53.8,
-              "n": 201,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "long_rest",
-              "label": "Con descanso largo (≥9 días)",
-              "w": 20,
-              "l": 27,
-              "p": 0,
-              "rate": 42.6,
-              "n": 47,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "favorite",
-              "label": "Cuando era favorito",
-              "w": 121,
-              "l": 126,
-              "p": 5,
-              "rate": 49.0,
-              "n": 252,
-              "scope": "equipo, desde 2002"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "game_id": "2026_14_LAC_LV",
-      "date": "2026-12-13",
-      "week": 14,
-      "home": "LV",
-      "away": "LAC",
-      "market_reference_spread_home": 3.0,
-      "market_reference_verified_live": false,
-      "teams": [
-        {
-          "team": "LV",
-          "side": "home",
-          "trends": [
-            {
-              "id": "recent12",
-              "label": "Últimos 12 partidos (ATS)",
-              "w": 7,
-              "l": 5,
-              "p": 0,
-              "rate": 58.3,
-              "n": 12,
-              "scope": "equipo, 2002–presente"
-            },
-            {
-              "id": "home_away",
-              "label": "En esta condición de local/visitante",
-              "w": 30,
-              "l": 25,
-              "p": 1,
-              "rate": 54.5,
-              "n": 56,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "divisional",
-              "label": "En partidos divisionales",
-              "w": 22,
-              "l": 16,
-              "p": 1,
-              "rate": 57.9,
-              "n": 39,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "long_rest",
-              "label": "Con descanso largo (≥9 días)",
-              "w": 5,
-              "l": 6,
-              "p": 1,
-              "rate": 45.5,
-              "n": 12,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "favorite",
-              "label": "Cuando era favorito",
-              "w": 17,
-              "l": 20,
-              "p": 0,
-              "rate": 45.9,
-              "n": 37,
-              "scope": "equipo, desde 2002"
-            }
-          ]
-        },
-        {
-          "team": "LAC",
-          "side": "away",
-          "trends": [
-            {
-              "id": "recent12",
-              "label": "Últimos 12 partidos (ATS)",
-              "w": 1,
-              "l": 10,
-              "p": 1,
-              "rate": 9.1,
-              "n": 12,
-              "scope": "equipo, 2002–presente"
-            },
-            {
-              "id": "home_away",
-              "label": "En esta condición de local/visitante",
-              "w": 44,
-              "l": 32,
-              "p": 4,
-              "rate": 57.9,
-              "n": 80,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "divisional",
-              "label": "En partidos divisionales",
-              "w": 29,
-              "l": 25,
-              "p": 3,
-              "rate": 53.7,
-              "n": 57,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "prior_loss",
-              "label": "Después de perder",
-              "w": 36,
-              "l": 41,
-              "p": 3,
-              "rate": 46.8,
-              "n": 80,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "prior_ats_loss",
-              "label": "Después de no cubrir el spread",
-              "w": 35,
-              "l": 38,
-              "p": 3,
-              "rate": 47.9,
-              "n": 76,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "prior_two_ats_losses",
-              "label": "Después de 2 partidos sin cubrir",
-              "w": 18,
-              "l": 16,
-              "p": 3,
-              "rate": 52.9,
-              "n": 37,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "underdog",
-              "label": "Cuando era underdog",
-              "w": 31,
-              "l": 28,
-              "p": 4,
-              "rate": 52.5,
-              "n": 63,
-              "scope": "equipo, desde 2002"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "game_id": "2026_14_LA_SF",
-      "date": "2026-12-13",
-      "week": 14,
-      "home": "SF",
-      "away": "LA",
-      "market_reference_spread_home": 5.5,
-      "market_reference_verified_live": false,
-      "teams": [
-        {
-          "team": "SF",
-          "side": "home",
-          "trends": [
-            {
-              "id": "recent12",
-              "label": "Últimos 12 partidos (ATS)",
-              "w": 9,
-              "l": 3,
-              "p": 0,
-              "rate": 75.0,
-              "n": 12,
-              "scope": "equipo, 2002–presente"
-            },
-            {
-              "id": "home_away",
-              "label": "En esta condición de local/visitante",
-              "w": 96,
-              "l": 101,
-              "p": 4,
-              "rate": 48.7,
-              "n": 201,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "divisional",
-              "label": "En partidos divisionales",
-              "w": 75,
-              "l": 70,
-              "p": 3,
-              "rate": 51.7,
-              "n": 148,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "favorite",
-              "label": "Cuando era favorito",
-              "w": 105,
-              "l": 102,
-              "p": 3,
-              "rate": 50.7,
-              "n": 210,
-              "scope": "equipo, desde 2002"
-            }
-          ]
-        },
-        {
-          "team": "LA",
-          "side": "away",
-          "trends": [
-            {
-              "id": "recent12",
-              "label": "Últimos 12 partidos (ATS)",
-              "w": 7,
-              "l": 5,
-              "p": 0,
-              "rate": 58.3,
-              "n": 12,
-              "scope": "equipo, 2002–presente"
-            },
-            {
-              "id": "home_away",
-              "label": "En esta condición de local/visitante",
-              "w": 49,
-              "l": 37,
-              "p": 2,
-              "rate": 57.0,
-              "n": 88,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "divisional",
-              "label": "En partidos divisionales",
-              "w": 36,
-              "l": 26,
-              "p": 1,
-              "rate": 58.1,
-              "n": 63,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "prior_loss",
-              "label": "Después de perder",
-              "w": 40,
-              "l": 29,
-              "p": 4,
-              "rate": 58.0,
-              "n": 73,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "prior_ats_loss",
-              "label": "Después de no cubrir el spread",
-              "w": 43,
-              "l": 33,
-              "p": 3,
-              "rate": 56.6,
-              "n": 79,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "long_rest",
-              "label": "Con descanso largo (≥9 días)",
-              "w": 11,
-              "l": 13,
-              "p": 1,
-              "rate": 45.8,
-              "n": 25,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "underdog",
-              "label": "Cuando era underdog",
-              "w": 26,
-              "l": 29,
-              "p": 3,
-              "rate": 47.3,
-              "n": 58,
-              "scope": "equipo, desde 2002"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "game_id": "2026_14_NO_CAR",
-      "date": "2026-12-13",
-      "week": 14,
-      "home": "CAR",
-      "away": "NO",
-      "market_reference_spread_home": 5.5,
-      "market_reference_verified_live": false,
-      "teams": [
-        {
-          "team": "CAR",
-          "side": "home",
-          "trends": [
-            {
-              "id": "recent12",
-              "label": "Últimos 12 partidos (ATS)",
-              "w": 5,
-              "l": 7,
-              "p": 0,
-              "rate": 41.7,
-              "n": 12,
-              "scope": "equipo, 2002–presente"
-            },
-            {
-              "id": "home_away",
-              "label": "En esta condición de local/visitante",
-              "w": 92,
-              "l": 102,
-              "p": 5,
-              "rate": 47.4,
-              "n": 199,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "divisional",
-              "label": "En partidos divisionales",
-              "w": 77,
-              "l": 70,
-              "p": 1,
-              "rate": 52.4,
-              "n": 148,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "prior_loss",
-              "label": "Después de perder",
-              "w": 103,
-              "l": 103,
-              "p": 6,
-              "rate": 50.0,
-              "n": 212,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "prior_ats_loss",
-              "label": "Después de no cubrir el spread",
-              "w": 104,
-              "l": 86,
-              "p": 6,
-              "rate": 54.7,
-              "n": 196,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "home_after_away_loss",
-              "label": "Local después de perder de visitante",
-              "w": 39,
-              "l": 36,
-              "p": 4,
-              "rate": 52.0,
-              "n": 79,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "favorite",
-              "label": "Cuando era favorito",
-              "w": 74,
-              "l": 92,
-              "p": 5,
-              "rate": 44.6,
-              "n": 171,
-              "scope": "equipo, desde 2002"
-            }
-          ]
-        },
-        {
-          "team": "NO",
-          "side": "away",
           "trends": [
             {
               "id": "recent12",
@@ -1239,10 +1100,96 @@
             {
               "id": "home_away",
               "label": "En esta condición de local/visitante",
-              "w": 111,
-              "l": 86,
-              "p": 3,
-              "rate": 56.3,
+              "w": 90,
+              "l": 103,
+              "p": 8,
+              "rate": 46.6,
+              "n": 201,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "divisional",
+              "label": "En partidos divisionales",
+              "w": 77,
+              "l": 66,
+              "p": 5,
+              "rate": 53.8,
+              "n": 148,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "prior_loss",
+              "label": "Después de perder",
+              "w": 107,
+              "l": 107,
+              "p": 7,
+              "rate": 50.0,
+              "n": 221,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "prior_ats_loss",
+              "label": "Después de no cubrir el spread",
+              "w": 98,
+              "l": 101,
+              "p": 5,
+              "rate": 49.2,
+              "n": 204,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "prior_two_ats_losses",
+              "label": "Después de 2 partidos sin cubrir",
+              "w": 54,
+              "l": 44,
+              "p": 2,
+              "rate": 55.1,
+              "n": 100,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "home_after_away_loss",
+              "label": "Local después de perder de visitante",
+              "w": 35,
+              "l": 49,
+              "p": 5,
+              "rate": 41.7,
+              "n": 89,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "underdog",
+              "label": "Cuando era underdog",
+              "w": 115,
+              "l": 119,
+              "p": 6,
+              "rate": 49.1,
+              "n": 240,
+              "scope": "equipo, desde 2002"
+            }
+          ]
+        },
+        {
+          "team": "JAX",
+          "side": "away",
+          "trends": [
+            {
+              "id": "recent12",
+              "label": "Últimos 12 partidos (ATS)",
+              "w": 7,
+              "l": 5,
+              "p": 0,
+              "rate": 58.3,
+              "n": 12,
+              "scope": "equipo, 2002–presente"
+            },
+            {
+              "id": "home_away",
+              "label": "En esta condición de local/visitante",
+              "w": 96,
+              "l": 98,
+              "p": 6,
+              "rate": 49.5,
               "n": 200,
               "scope": "equipo, desde 2002"
             },
@@ -1250,416 +1197,10 @@
               "id": "divisional",
               "label": "En partidos divisionales",
               "w": 77,
-              "l": 68,
-              "p": 1,
-              "rate": 53.1,
-              "n": 146,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "prior_loss",
-              "label": "Después de perder",
-              "w": 99,
-              "l": 83,
-              "p": 1,
-              "rate": 54.4,
-              "n": 183,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "prior_ats_loss",
-              "label": "Después de no cubrir el spread",
-              "w": 96,
-              "l": 93,
-              "p": 2,
-              "rate": 50.8,
-              "n": 191,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "prior_two_ats_losses",
-              "label": "Después de 2 partidos sin cubrir",
-              "w": 51,
-              "l": 40,
-              "p": 1,
-              "rate": 56.0,
-              "n": 92,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "underdog",
-              "label": "Cuando era underdog",
-              "w": 87,
-              "l": 78,
-              "p": 2,
-              "rate": 52.7,
-              "n": 167,
-              "scope": "equipo, desde 2002"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "game_id": "2026_14_NYG_SEA",
-      "date": "2026-12-13",
-      "week": 14,
-      "home": "SEA",
-      "away": "NYG",
-      "market_reference_spread_home": 9.5,
-      "market_reference_verified_live": false,
-      "teams": [
-        {
-          "team": "SEA",
-          "side": "home",
-          "trends": [
-            {
-              "id": "recent12",
-              "label": "Últimos 12 partidos (ATS)",
-              "w": 5,
-              "l": 5,
-              "p": 2,
-              "rate": 50.0,
-              "n": 12,
-              "scope": "equipo, 2002–presente"
-            },
-            {
-              "id": "home_away",
-              "label": "En esta condición de local/visitante",
-              "w": 104,
-              "l": 89,
-              "p": 8,
-              "rate": 53.9,
-              "n": 201,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "previous_mnf",
-              "label": "Después de jugar Monday Night",
-              "w": 14,
-              "l": 11,
-              "p": 2,
-              "rate": 56.0,
-              "n": 27,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "short_rest",
-              "label": "Con descanso corto (≤6 días)",
-              "w": 23,
-              "l": 21,
+              "l": 67,
               "p": 4,
-              "rate": 52.3,
-              "n": 48,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "favorite",
-              "label": "Cuando era favorito",
-              "w": 118,
-              "l": 117,
-              "p": 10,
-              "rate": 50.2,
-              "n": 245,
-              "scope": "equipo, desde 2002"
-            }
-          ]
-        },
-        {
-          "team": "NYG",
-          "side": "away",
-          "trends": [
-            {
-              "id": "recent12",
-              "label": "Últimos 12 partidos (ATS)",
-              "w": 7,
-              "l": 5,
-              "p": 0,
-              "rate": 58.3,
-              "n": 12,
-              "scope": "equipo, 2002–presente"
-            },
-            {
-              "id": "home_away",
-              "label": "En esta condición de local/visitante",
-              "w": 109,
-              "l": 87,
-              "p": 4,
-              "rate": 55.6,
-              "n": 200,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "prior_loss",
-              "label": "Después de perder",
-              "w": 110,
-              "l": 105,
-              "p": 5,
-              "rate": 51.2,
-              "n": 220,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "prior_ats_loss",
-              "label": "Después de no cubrir el spread",
-              "w": 96,
-              "l": 93,
-              "p": 4,
-              "rate": 50.8,
-              "n": 193,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "prior_two_ats_losses",
-              "label": "Después de 2 partidos sin cubrir",
-              "w": 44,
-              "l": 45,
-              "p": 3,
-              "rate": 49.4,
-              "n": 92,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "underdog",
-              "label": "Cuando era underdog",
-              "w": 120,
-              "l": 113,
-              "p": 5,
-              "rate": 51.5,
-              "n": 238,
-              "scope": "equipo, desde 2002"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "game_id": "2026_14_TB_BAL",
-      "date": "2026-12-13",
-      "week": 14,
-      "home": "BAL",
-      "away": "TB",
-      "market_reference_spread_home": 2.5,
-      "market_reference_verified_live": false,
-      "teams": [
-        {
-          "team": "BAL",
-          "side": "home",
-          "trends": [
-            {
-              "id": "recent12",
-              "label": "Últimos 12 partidos (ATS)",
-              "w": 4,
-              "l": 7,
-              "p": 1,
-              "rate": 36.4,
-              "n": 12,
-              "scope": "equipo, 2002–presente"
-            },
-            {
-              "id": "home_away",
-              "label": "En esta condición de local/visitante",
-              "w": 95,
-              "l": 100,
-              "p": 5,
-              "rate": 48.7,
-              "n": 200,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "prior_loss",
-              "label": "Después de perder",
-              "w": 84,
-              "l": 76,
-              "p": 6,
-              "rate": 52.5,
-              "n": 166,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "long_rest",
-              "label": "Con descanso largo (≥9 días)",
-              "w": 27,
-              "l": 17,
-              "p": 2,
-              "rate": 61.4,
-              "n": 46,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "home_after_away_loss",
-              "label": "Local después de perder de visitante",
-              "w": 33,
-              "l": 33,
-              "p": 2,
-              "rate": 50.0,
-              "n": 68,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "favorite",
-              "label": "Cuando era favorito",
-              "w": 127,
-              "l": 128,
-              "p": 8,
-              "rate": 49.8,
-              "n": 263,
-              "scope": "equipo, desde 2002"
-            }
-          ]
-        },
-        {
-          "team": "TB",
-          "side": "away",
-          "trends": [
-            {
-              "id": "recent12",
-              "label": "Últimos 12 partidos (ATS)",
-              "w": 5,
-              "l": 6,
-              "p": 1,
-              "rate": 45.5,
-              "n": 12,
-              "scope": "equipo, 2002–presente"
-            },
-            {
-              "id": "home_away",
-              "label": "En esta condición de local/visitante",
-              "w": 100,
-              "l": 96,
-              "p": 4,
-              "rate": 51.0,
-              "n": 200,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "underdog",
-              "label": "Cuando era underdog",
-              "w": 101,
-              "l": 102,
-              "p": 7,
-              "rate": 49.8,
-              "n": 210,
-              "scope": "equipo, desde 2002"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "game_id": "2026_14_TEN_DET",
-      "date": "2026-12-13",
-      "week": 14,
-      "home": "DET",
-      "away": "TEN",
-      "market_reference_spread_home": 9.5,
-      "market_reference_verified_live": false,
-      "teams": [
-        {
-          "team": "DET",
-          "side": "home",
-          "trends": [
-            {
-              "id": "recent12",
-              "label": "Últimos 12 partidos (ATS)",
-              "w": 6,
-              "l": 5,
-              "p": 1,
-              "rate": 54.5,
-              "n": 12,
-              "scope": "equipo, 2002–presente"
-            },
-            {
-              "id": "home_away",
-              "label": "En esta condición de local/visitante",
-              "w": 101,
-              "l": 95,
-              "p": 5,
-              "rate": 51.5,
-              "n": 201,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "favorite",
-              "label": "Cuando era favorito",
-              "w": 79,
-              "l": 73,
-              "p": 7,
-              "rate": 52.0,
-              "n": 159,
-              "scope": "equipo, desde 2002"
-            }
-          ]
-        },
-        {
-          "team": "TEN",
-          "side": "away",
-          "trends": [
-            {
-              "id": "recent12",
-              "label": "Últimos 12 partidos (ATS)",
-              "w": 5,
-              "l": 7,
-              "p": 0,
-              "rate": 41.7,
-              "n": 12,
-              "scope": "equipo, 2002–presente"
-            },
-            {
-              "id": "home_away",
-              "label": "En esta condición de local/visitante",
-              "w": 90,
-              "l": 106,
-              "p": 4,
-              "rate": 45.9,
-              "n": 200,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "underdog",
-              "label": "Cuando era underdog",
-              "w": 105,
-              "l": 120,
-              "p": 6,
-              "rate": 46.7,
-              "n": 231,
-              "scope": "equipo, desde 2002"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "game_id": "2026_14_PIT_JAX",
-      "date": "2026-12-14",
-      "week": 14,
-      "home": "JAX",
-      "away": "PIT",
-      "market_reference_spread_home": 6.5,
-      "market_reference_verified_live": false,
-      "teams": [
-        {
-          "team": "JAX",
-          "side": "home",
-          "trends": [
-            {
-              "id": "recent12",
-              "label": "Últimos 12 partidos (ATS)",
-              "w": 7,
-              "l": 5,
-              "p": 0,
-              "rate": 58.3,
-              "n": 12,
-              "scope": "equipo, 2002–presente"
-            },
-            {
-              "id": "home_away",
-              "label": "En esta condición de local/visitante",
-              "w": 93,
-              "l": 105,
-              "p": 3,
-              "rate": 47.0,
-              "n": 201,
+              "rate": 53.5,
+              "n": 148,
               "scope": "equipo, desde 2002"
             },
             {
@@ -1693,13 +1234,13 @@
               "scope": "equipo, desde 2002"
             },
             {
-              "id": "home_after_away_loss",
-              "label": "Local después de perder de visitante",
-              "w": 42,
-              "l": 48,
+              "id": "short_rest",
+              "label": "Con descanso corto (≤6 días)",
+              "w": 13,
+              "l": 14,
               "p": 1,
-              "rate": 46.7,
-              "n": 91,
+              "rate": 48.1,
+              "n": 28,
               "scope": "equipo, desde 2002"
             },
             {
@@ -1713,39 +1254,455 @@
               "scope": "equipo, desde 2002"
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "game_id": "2026_15_MIA_GB",
+      "date": "2026-12-20",
+      "week": 15,
+      "home": "GB",
+      "away": "MIA",
+      "market_reference_spread_home": null,
+      "market_reference_verified_live": false,
+      "teams": [
         {
-          "team": "PIT",
-          "side": "away",
+          "team": "GB",
+          "side": "home",
           "trends": [
             {
               "id": "recent12",
               "label": "Últimos 12 partidos (ATS)",
-              "w": 8,
-              "l": 4,
-              "p": 0,
-              "rate": 66.7,
+              "w": 6,
+              "l": 5,
+              "p": 1,
+              "rate": 54.5,
               "n": 12,
               "scope": "equipo, 2002–presente"
             },
             {
               "id": "home_away",
               "label": "En esta condición de local/visitante",
+              "w": 111,
+              "l": 83,
+              "p": 5,
+              "rate": 57.2,
+              "n": 199,
+              "scope": "equipo, desde 2002"
+            }
+          ]
+        },
+        {
+          "team": "MIA",
+          "side": "away",
+          "trends": [
+            {
+              "id": "recent12",
+              "label": "Últimos 12 partidos (ATS)",
+              "w": 5,
+              "l": 6,
+              "p": 1,
+              "rate": 45.5,
+              "n": 12,
+              "scope": "equipo, 2002–presente"
+            },
+            {
+              "id": "home_away",
+              "label": "En esta condición de local/visitante",
+              "w": 99,
+              "l": 99,
+              "p": 3,
+              "rate": 50.0,
+              "n": 201,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "prior_loss",
+              "label": "Después de perder",
               "w": 101,
-              "l": 95,
-              "p": 4,
-              "rate": 51.5,
-              "n": 200,
+              "l": 113,
+              "p": 5,
+              "rate": 47.2,
+              "n": 219,
+              "scope": "equipo, desde 2002"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "2026_15_NO_TB",
+      "date": "2026-12-20",
+      "week": 15,
+      "home": "TB",
+      "away": "NO",
+      "market_reference_spread_home": 6.5,
+      "market_reference_verified_live": false,
+      "teams": [
+        {
+          "team": "TB",
+          "side": "home",
+          "trends": [
+            {
+              "id": "recent12",
+              "label": "Últimos 12 partidos (ATS)",
+              "w": 6,
+              "l": 5,
+              "p": 1,
+              "rate": 54.5,
+              "n": 12,
+              "scope": "equipo, 2002–presente"
+            },
+            {
+              "id": "home_away",
+              "label": "En esta condición de local/visitante",
+              "w": 82,
+              "l": 110,
+              "p": 9,
+              "rate": 42.7,
+              "n": 201,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "divisional",
+              "label": "En partidos divisionales",
+              "w": 69,
+              "l": 76,
+              "p": 2,
+              "rate": 47.6,
+              "n": 147,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "favorite",
+              "label": "Cuando era favorito",
+              "w": 81,
+              "l": 101,
+              "p": 6,
+              "rate": 44.5,
+              "n": 188,
+              "scope": "equipo, desde 2002"
+            }
+          ]
+        },
+        {
+          "team": "NO",
+          "side": "away",
+          "trends": [
+            {
+              "id": "recent12",
+              "label": "Últimos 12 partidos (ATS)",
+              "w": 3,
+              "l": 9,
+              "p": 0,
+              "rate": 25.0,
+              "n": 12,
+              "scope": "equipo, 2002–presente"
+            },
+            {
+              "id": "home_away",
+              "label": "En esta condición de local/visitante",
+              "w": 111,
+              "l": 87,
+              "p": 3,
+              "rate": 56.1,
+              "n": 201,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "divisional",
+              "label": "En partidos divisionales",
+              "w": 77,
+              "l": 69,
+              "p": 1,
+              "rate": 52.7,
+              "n": 147,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "prior_loss",
+              "label": "Después de perder",
+              "w": 99,
+              "l": 84,
+              "p": 1,
+              "rate": 54.1,
+              "n": 184,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "prior_ats_loss",
+              "label": "Después de no cubrir el spread",
+              "w": 96,
+              "l": 94,
+              "p": 2,
+              "rate": 50.5,
+              "n": 192,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "prior_two_ats_losses",
+              "label": "Después de 2 partidos sin cubrir",
+              "w": 51,
+              "l": 41,
+              "p": 1,
+              "rate": 55.4,
+              "n": 93,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "prior_big_loss",
+              "label": "Después de perder por 14+ puntos",
+              "w": 26,
+              "l": 25,
+              "p": 0,
+              "rate": 51.0,
+              "n": 51,
               "scope": "equipo, desde 2002"
             },
             {
               "id": "underdog",
               "label": "Cuando era underdog",
-              "w": 83,
-              "l": 47,
+              "w": 87,
+              "l": 79,
+              "p": 2,
+              "rate": 52.4,
+              "n": 168,
+              "scope": "equipo, desde 2002"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "2026_15_NYJ_ARI",
+      "date": "2026-12-20",
+      "week": 15,
+      "home": "ARI",
+      "away": "NYJ",
+      "market_reference_spread_home": -3.0,
+      "market_reference_verified_live": false,
+      "teams": [
+        {
+          "team": "ARI",
+          "side": "home",
+          "trends": [
+            {
+              "id": "recent12",
+              "label": "Últimos 12 partidos (ATS)",
+              "w": 4,
+              "l": 8,
+              "p": 0,
+              "rate": 33.3,
+              "n": 12,
+              "scope": "equipo, 2002–presente"
+            },
+            {
+              "id": "home_away",
+              "label": "En esta condición de local/visitante",
+              "w": 96,
+              "l": 103,
+              "p": 1,
+              "rate": 48.2,
+              "n": 200,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "long_rest",
+              "label": "Con descanso largo (≥9 días)",
+              "w": 18,
+              "l": 19,
+              "p": 0,
+              "rate": 48.6,
+              "n": 37,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "underdog",
+              "label": "Cuando era underdog",
+              "w": 137,
+              "l": 124,
               "p": 5,
-              "rate": 63.8,
-              "n": 135,
+              "rate": 52.5,
+              "n": 266,
+              "scope": "equipo, desde 2002"
+            }
+          ]
+        },
+        {
+          "team": "NYJ",
+          "side": "away",
+          "trends": [
+            {
+              "id": "recent12",
+              "label": "Últimos 12 partidos (ATS)",
+              "w": 6,
+              "l": 5,
+              "p": 1,
+              "rate": 54.5,
+              "n": 12,
+              "scope": "equipo, 2002–presente"
+            },
+            {
+              "id": "home_away",
+              "label": "En esta condición de local/visitante",
+              "w": 82,
+              "l": 108,
+              "p": 11,
+              "rate": 43.2,
+              "n": 201,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "prior_loss",
+              "label": "Después de perder",
+              "w": 108,
+              "l": 128,
+              "p": 4,
+              "rate": 45.8,
+              "n": 240,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "favorite",
+              "label": "Cuando era favorito",
+              "w": 70,
+              "l": 77,
+              "p": 4,
+              "rate": 47.6,
+              "n": 151,
+              "scope": "equipo, desde 2002"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "2026_15_NE_KC",
+      "date": "2026-12-21",
+      "week": 15,
+      "home": "KC",
+      "away": "NE",
+      "market_reference_spread_home": 10.0,
+      "market_reference_verified_live": false,
+      "teams": [
+        {
+          "team": "KC",
+          "side": "home",
+          "trends": [
+            {
+              "id": "recent12",
+              "label": "Últimos 12 partidos (ATS)",
+              "w": 6,
+              "l": 5,
+              "p": 1,
+              "rate": 54.5,
+              "n": 12,
+              "scope": "equipo, 2002–presente"
+            },
+            {
+              "id": "home_away",
+              "label": "En esta condición de local/visitante",
+              "w": 96,
+              "l": 99,
+              "p": 5,
+              "rate": 49.2,
+              "n": 200,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "prior_loss",
+              "label": "Después de perder",
+              "w": 87,
+              "l": 77,
+              "p": 3,
+              "rate": 53.0,
+              "n": 167,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "prior_ats_loss",
+              "label": "Después de no cubrir el spread",
+              "w": 88,
+              "l": 99,
+              "p": 3,
+              "rate": 47.1,
+              "n": 190,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "home_after_away_loss",
+              "label": "Local después de perder de visitante",
+              "w": 32,
+              "l": 30,
+              "p": 2,
+              "rate": 51.6,
+              "n": 64,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "favorite",
+              "label": "Cuando era favorito",
+              "w": 121,
+              "l": 127,
+              "p": 5,
+              "rate": 48.8,
+              "n": 253,
+              "scope": "equipo, desde 2002"
+            }
+          ]
+        },
+        {
+          "team": "NE",
+          "side": "away",
+          "trends": [
+            {
+              "id": "recent12",
+              "label": "Últimos 12 partidos (ATS)",
+              "w": 6,
+              "l": 6,
+              "p": 0,
+              "rate": 50.0,
+              "n": 12,
+              "scope": "equipo, 2002–presente"
+            },
+            {
+              "id": "home_away",
+              "label": "En esta condición de local/visitante",
+              "w": 114,
+              "l": 82,
+              "p": 5,
+              "rate": 58.2,
+              "n": 201,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "prior_loss",
+              "label": "Después de perder",
+              "w": 73,
+              "l": 52,
+              "p": 1,
+              "rate": 58.4,
+              "n": 126,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "long_rest",
+              "label": "Con descanso largo (≥9 días)",
+              "w": 26,
+              "l": 20,
+              "p": 3,
+              "rate": 56.5,
+              "n": 49,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "underdog",
+              "label": "Cuando era underdog",
+              "w": 57,
+              "l": 45,
+              "p": 4,
+              "rate": 55.9,
+              "n": 106,
               "scope": "equipo, desde 2002"
             }
           ]
@@ -1754,10 +1711,10 @@
     }
   ],
   "audit": {
-    "games": 14,
-    "trend_records": 142,
+    "games": 13,
+    "trend_records": 140,
     "historical_seasons": 25,
-    "historical_played_games_with_spreads": 6417,
+    "historical_played_games_with_spreads": 6429,
     "passed": true
   }
 }
