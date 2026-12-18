@@ -1,5 +1,5 @@
 {
-  "generated_for_date": "2026-12-14",
+  "generated_for_date": "2026-12-18",
   "source": "nflverse nfldata games.csv",
   "trend_sample_start": 2002,
   "methodology": "ATS: margen equipo + puntos del equipo > 0; pushes excluidos del porcentaje; sólo partidos previos; condiciones situacionales históricas",
@@ -16,7 +16,7 @@
       "week": 15,
       "home": "WAS",
       "away": "ATL",
-      "market_reference_spread_home": 6.0,
+      "market_reference_spread_home": 5.5,
       "market_reference_verified_live": false,
       "teams": [
         {
@@ -139,7 +139,7 @@
       "week": 15,
       "home": "PIT",
       "away": "BAL",
-      "market_reference_spread_home": 3.0,
+      "market_reference_spread_home": 2.5,
       "market_reference_verified_live": false,
       "teams": [
         {
@@ -149,10 +149,10 @@
             {
               "id": "recent12",
               "label": "Últimos 12 partidos (ATS)",
-              "w": 8,
-              "l": 4,
+              "w": 7,
+              "l": 5,
               "p": 0,
-              "rate": 66.7,
+              "rate": 58.3,
               "n": 12,
               "scope": "equipo, 2002–presente"
             },
@@ -177,6 +177,46 @@
               "scope": "equipo, desde 2002"
             },
             {
+              "id": "prior_loss",
+              "label": "Después de perder",
+              "w": 86,
+              "l": 61,
+              "p": 0,
+              "rate": 58.5,
+              "n": 147,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "prior_ats_loss",
+              "label": "Después de no cubrir el spread",
+              "w": 100,
+              "l": 79,
+              "p": 3,
+              "rate": 55.9,
+              "n": 182,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "prior_big_loss",
+              "label": "Después de perder por 14+ puntos",
+              "w": 29,
+              "l": 12,
+              "p": 0,
+              "rate": 70.7,
+              "n": 41,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "previous_mnf",
+              "label": "Después de jugar Monday Night",
+              "w": 17,
+              "l": 17,
+              "p": 1,
+              "rate": 50.0,
+              "n": 35,
+              "scope": "equipo, desde 2002"
+            },
+            {
               "id": "short_rest",
               "label": "Con descanso corto (≤6 días)",
               "w": 29,
@@ -184,6 +224,16 @@
               "p": 2,
               "rate": 48.3,
               "n": 62,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "home_after_away_loss",
+              "label": "Local después de perder de visitante",
+              "w": 33,
+              "l": 27,
+              "p": 0,
+              "rate": 55.0,
+              "n": 60,
               "scope": "equipo, desde 2002"
             },
             {
@@ -272,7 +322,7 @@
       "week": 15,
       "home": "CAR",
       "away": "CIN",
-      "market_reference_spread_home": -3.0,
+      "market_reference_spread_home": -3.5,
       "market_reference_verified_live": false,
       "teams": [
         {
@@ -355,7 +405,7 @@
       "week": 15,
       "home": "NYG",
       "away": "CLE",
-      "market_reference_spread_home": 2.5,
+      "market_reference_spread_home": 3.0,
       "market_reference_verified_live": false,
       "teams": [
         {
@@ -488,7 +538,7 @@
       "week": 15,
       "home": "LA",
       "away": "DAL",
-      "market_reference_spread_home": 5.5,
+      "market_reference_spread_home": 3.5,
       "market_reference_verified_live": false,
       "teams": [
         {
@@ -681,7 +731,7 @@
       "week": 15,
       "home": "LV",
       "away": "DEN",
-      "market_reference_spread_home": -5.5,
+      "market_reference_spread_home": -7.0,
       "market_reference_verified_live": false,
       "teams": [
         {
@@ -824,7 +874,7 @@
       "week": 15,
       "home": "MIN",
       "away": "DET",
-      "market_reference_spread_home": 3.0,
+      "market_reference_spread_home": 4.5,
       "market_reference_verified_live": false,
       "teams": [
         {
@@ -957,7 +1007,7 @@
       "week": 15,
       "home": "TEN",
       "away": "IND",
-      "market_reference_spread_home": 1.5,
+      "market_reference_spread_home": -1.5,
       "market_reference_verified_live": false,
       "teams": [
         {
@@ -1015,13 +1065,13 @@
               "scope": "equipo, desde 2002"
             },
             {
-              "id": "favorite",
-              "label": "Cuando era favorito",
-              "w": 72,
-              "l": 89,
-              "p": 7,
-              "rate": 44.7,
-              "n": 168,
+              "id": "underdog",
+              "label": "Cuando era underdog",
+              "w": 106,
+              "l": 120,
+              "p": 6,
+              "rate": 46.9,
+              "n": 232,
               "scope": "equipo, desde 2002"
             }
           ]
@@ -1061,13 +1111,13 @@
               "scope": "equipo, desde 2002"
             },
             {
-              "id": "underdog",
-              "label": "Cuando era underdog",
-              "w": 85,
-              "l": 72,
-              "p": 4,
-              "rate": 54.1,
-              "n": 161,
+              "id": "favorite",
+              "label": "Cuando era favorito",
+              "w": 124,
+              "l": 109,
+              "p": 7,
+              "rate": 53.2,
+              "n": 240,
               "scope": "equipo, desde 2002"
             }
           ]
@@ -1080,7 +1130,7 @@
       "week": 15,
       "home": "HOU",
       "away": "JAX",
-      "market_reference_spread_home": -2.5,
+      "market_reference_spread_home": 3.5,
       "market_reference_verified_live": false,
       "teams": [
         {
@@ -1158,13 +1208,13 @@
               "scope": "equipo, desde 2002"
             },
             {
-              "id": "underdog",
-              "label": "Cuando era underdog",
-              "w": 115,
-              "l": 119,
+              "id": "favorite",
+              "label": "Cuando era favorito",
+              "w": 70,
+              "l": 86,
               "p": 6,
-              "rate": 49.1,
-              "n": 240,
+              "rate": 44.9,
+              "n": 162,
               "scope": "equipo, desde 2002"
             }
           ]
@@ -1204,36 +1254,6 @@
               "scope": "equipo, desde 2002"
             },
             {
-              "id": "prior_loss",
-              "label": "Después de perder",
-              "w": 110,
-              "l": 122,
-              "p": 7,
-              "rate": 47.4,
-              "n": 239,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "prior_ats_loss",
-              "label": "Después de no cubrir el spread",
-              "w": 89,
-              "l": 107,
-              "p": 6,
-              "rate": 45.4,
-              "n": 202,
-              "scope": "equipo, desde 2002"
-            },
-            {
-              "id": "prior_big_loss",
-              "label": "Después de perder por 14+ puntos",
-              "w": 39,
-              "l": 50,
-              "p": 1,
-              "rate": 43.8,
-              "n": 90,
-              "scope": "equipo, desde 2002"
-            },
-            {
               "id": "short_rest",
               "label": "Con descanso corto (≤6 días)",
               "w": 13,
@@ -1244,13 +1264,13 @@
               "scope": "equipo, desde 2002"
             },
             {
-              "id": "favorite",
-              "label": "Cuando era favorito",
-              "w": 66,
-              "l": 74,
-              "p": 1,
-              "rate": 47.1,
-              "n": 141,
+              "id": "underdog",
+              "label": "Cuando era underdog",
+              "w": 123,
+              "l": 129,
+              "p": 8,
+              "rate": 48.8,
+              "n": 260,
               "scope": "equipo, desde 2002"
             }
           ]
@@ -1263,7 +1283,7 @@
       "week": 15,
       "home": "GB",
       "away": "MIA",
-      "market_reference_spread_home": null,
+      "market_reference_spread_home": 13.5,
       "market_reference_verified_live": false,
       "teams": [
         {
@@ -1284,10 +1304,40 @@
               "id": "home_away",
               "label": "En esta condición de local/visitante",
               "w": 111,
-              "l": 83,
+              "l": 84,
               "p": 5,
-              "rate": 57.2,
-              "n": 199,
+              "rate": 56.9,
+              "n": 200,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "prior_loss",
+              "label": "Después de perder",
+              "w": 77,
+              "l": 68,
+              "p": 7,
+              "rate": 53.1,
+              "n": 152,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "prior_ats_loss",
+              "label": "Después de no cubrir el spread",
+              "w": 91,
+              "l": 79,
+              "p": 7,
+              "rate": 53.5,
+              "n": 177,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "favorite",
+              "label": "Cuando era favorito",
+              "w": 143,
+              "l": 118,
+              "p": 6,
+              "rate": 54.8,
+              "n": 267,
               "scope": "equipo, desde 2002"
             }
           ]
@@ -1324,6 +1374,16 @@
               "p": 5,
               "rate": 47.2,
               "n": 219,
+              "scope": "equipo, desde 2002"
+            },
+            {
+              "id": "underdog",
+              "label": "Cuando era underdog",
+              "w": 118,
+              "l": 120,
+              "p": 6,
+              "rate": 49.6,
+              "n": 244,
               "scope": "equipo, desde 2002"
             }
           ]
@@ -1479,7 +1539,7 @@
       "week": 15,
       "home": "ARI",
       "away": "NYJ",
-      "market_reference_spread_home": -3.0,
+      "market_reference_spread_home": -5.5,
       "market_reference_verified_live": false,
       "teams": [
         {
@@ -1582,7 +1642,7 @@
       "week": 15,
       "home": "KC",
       "away": "NE",
-      "market_reference_spread_home": 10.0,
+      "market_reference_spread_home": 10.5,
       "market_reference_verified_live": false,
       "teams": [
         {
@@ -1712,9 +1772,9 @@
   ],
   "audit": {
     "games": 13,
-    "trend_records": 140,
+    "trend_records": 146,
     "historical_seasons": 25,
-    "historical_played_games_with_spreads": 6429,
+    "historical_played_games_with_spreads": 6432,
     "passed": true
   }
 }
