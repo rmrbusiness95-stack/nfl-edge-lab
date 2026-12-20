@@ -1,5 +1,5 @@
 {
-  "generated_for_date": "2026-12-19",
+  "generated_for_date": "2026-12-20",
   "source": "nflverse nfldata games.csv",
   "trend_sample_start": 2002,
   "methodology": "ATS: margen equipo + puntos del equipo > 0; pushes excluidos del porcentaje; sólo partidos previos; condiciones situacionales históricas",
@@ -322,7 +322,7 @@
       "week": 15,
       "home": "CAR",
       "away": "CIN",
-      "market_reference_spread_home": -3.5,
+      "market_reference_spread_home": -3.0,
       "market_reference_verified_live": false,
       "teams": [
         {
@@ -405,7 +405,7 @@
       "week": 15,
       "home": "NYG",
       "away": "CLE",
-      "market_reference_spread_home": 3.0,
+      "market_reference_spread_home": 2.5,
       "market_reference_verified_live": false,
       "teams": [
         {
@@ -731,7 +731,7 @@
       "week": 15,
       "home": "LV",
       "away": "DEN",
-      "market_reference_spread_home": -7.0,
+      "market_reference_spread_home": -6.5,
       "market_reference_verified_live": false,
       "teams": [
         {
@@ -874,7 +874,7 @@
       "week": 15,
       "home": "MIN",
       "away": "DET",
-      "market_reference_spread_home": 4.5,
+      "market_reference_spread_home": 3.5,
       "market_reference_verified_live": false,
       "teams": [
         {
@@ -1007,7 +1007,7 @@
       "week": 15,
       "home": "TEN",
       "away": "IND",
-      "market_reference_spread_home": -1.5,
+      "market_reference_spread_home": 1.5,
       "market_reference_verified_live": false,
       "teams": [
         {
@@ -1065,13 +1065,13 @@
               "scope": "equipo, desde 2002"
             },
             {
-              "id": "underdog",
-              "label": "Cuando era underdog",
-              "w": 106,
-              "l": 120,
-              "p": 6,
-              "rate": 46.9,
-              "n": 232,
+              "id": "favorite",
+              "label": "Cuando era favorito",
+              "w": 72,
+              "l": 89,
+              "p": 7,
+              "rate": 44.7,
+              "n": 168,
               "scope": "equipo, desde 2002"
             }
           ]
@@ -1111,13 +1111,13 @@
               "scope": "equipo, desde 2002"
             },
             {
-              "id": "favorite",
-              "label": "Cuando era favorito",
-              "w": 124,
-              "l": 109,
-              "p": 7,
-              "rate": 53.2,
-              "n": 240,
+              "id": "underdog",
+              "label": "Cuando era underdog",
+              "w": 85,
+              "l": 72,
+              "p": 4,
+              "rate": 54.1,
+              "n": 161,
               "scope": "equipo, desde 2002"
             }
           ]
@@ -1774,7 +1774,7 @@
     "games": 13,
     "trend_records": 146,
     "historical_seasons": 25,
-    "historical_played_games_with_spreads": 6432,
+    "historical_played_games_with_spreads": 6434,
     "passed": true
   }
 }
