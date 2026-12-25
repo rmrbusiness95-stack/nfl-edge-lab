@@ -1,24 +1,24 @@
 {
   "season": 2026,
-  "checked_at_utc": "2026-12-25T00:01:33.783374+00:00",
-  "input_generated_at_utc": "2026-12-25T00:01:33.487703+00:00",
+  "checked_at_utc": "2026-12-25T19:41:33.717838+00:00",
+  "input_generated_at_utc": "2026-12-25T19:41:33.282816+00:00",
   "qb_teams": 32,
   "qb_candidate_records": 98,
   "latest_injury_week_in_dataset": 16,
-  "latest_week_injury_records": 306,
+  "latest_week_injury_records": 339,
   "latest_week_injury_teams": 32,
-  "latest_week_rows_without_verifiable_report_date": 306,
+  "latest_week_rows_without_verifiable_report_date": 339,
   "injury_dataset_week_is_next_game_week": "unknown",
   "starter_confirmation_available": false,
   "ready_for_betting_model": false,
   "warnings": [
-    "306 reportes de la última semana disponible no tienen fecha verificable."
+    "339 reportes de la última semana disponible no tienen fecha verificable."
   ],
   "teams": {
     "ARI": {
       "qb_candidates": 5,
-      "depth_chart_snapshot_at_utc": "2026-12-24T17:01:17+00:00",
-      "depth_chart_age_hours": 7.0,
+      "depth_chart_snapshot_at_utc": "2026-12-25T17:01:07+00:00",
+      "depth_chart_age_hours": 2.7,
       "qb_starter_confirmed": false,
       "injury_report_week": 16,
       "injury_report_rows_in_latest_dataset_week": 10,
@@ -31,13 +31,13 @@
     },
     "ATL": {
       "qb_candidates": 4,
-      "depth_chart_snapshot_at_utc": "2026-12-24T17:01:17+00:00",
-      "depth_chart_age_hours": 7.0,
+      "depth_chart_snapshot_at_utc": "2026-12-25T17:01:07+00:00",
+      "depth_chart_age_hours": 2.7,
       "qb_starter_confirmed": false,
       "injury_report_week": 16,
-      "injury_report_rows_in_latest_dataset_week": 9,
+      "injury_report_rows_in_latest_dataset_week": 12,
       "game_designations_in_latest_dataset_week": {
-        "no designation": 9
+        "no designation": 12
       },
       "injury_report_date_known": false,
       "current_game_status_confirmed": false,
@@ -45,8 +45,8 @@
     },
     "BAL": {
       "qb_candidates": 5,
-      "depth_chart_snapshot_at_utc": "2026-12-24T17:01:17+00:00",
-      "depth_chart_age_hours": 7.0,
+      "depth_chart_snapshot_at_utc": "2026-12-25T17:01:07+00:00",
+      "depth_chart_age_hours": 2.7,
       "qb_starter_confirmed": false,
       "injury_report_week": 16,
       "injury_report_rows_in_latest_dataset_week": 14,
@@ -59,13 +59,15 @@
     },
     "BUF": {
       "qb_candidates": 2,
-      "depth_chart_snapshot_at_utc": "2026-12-24T17:01:17+00:00",
-      "depth_chart_age_hours": 7.0,
+      "depth_chart_snapshot_at_utc": "2026-12-25T17:01:07+00:00",
+      "depth_chart_age_hours": 2.7,
       "qb_starter_confirmed": false,
       "injury_report_week": 16,
       "injury_report_rows_in_latest_dataset_week": 8,
       "game_designations_in_latest_dataset_week": {
-        "no designation": 8
+        "no designation": 3,
+        "Out": 4,
+        "Questionable": 1
       },
       "injury_report_date_known": false,
       "current_game_status_confirmed": false,
@@ -73,13 +75,13 @@
     },
     "CAR": {
       "qb_candidates": 3,
-      "depth_chart_snapshot_at_utc": "2026-12-24T17:01:17+00:00",
-      "depth_chart_age_hours": 7.0,
+      "depth_chart_snapshot_at_utc": "2026-12-25T17:01:07+00:00",
+      "depth_chart_age_hours": 2.7,
       "qb_starter_confirmed": false,
       "injury_report_week": 16,
-      "injury_report_rows_in_latest_dataset_week": 8,
+      "injury_report_rows_in_latest_dataset_week": 9,
       "game_designations_in_latest_dataset_week": {
-        "no designation": 8
+        "no designation": 9
       },
       "injury_report_date_known": false,
       "current_game_status_confirmed": false,
@@ -87,13 +89,15 @@
     },
     "CHI": {
       "qb_candidates": 3,
-      "depth_chart_snapshot_at_utc": "2026-12-24T17:01:17+00:00",
-      "depth_chart_age_hours": 7.0,
+      "depth_chart_snapshot_at_utc": "2026-12-25T17:01:07+00:00",
+      "depth_chart_age_hours": 2.7,
       "qb_starter_confirmed": false,
       "injury_report_week": 16,
       "injury_report_rows_in_latest_dataset_week": 11,
       "game_designations_in_latest_dataset_week": {
-        "no designation": 11
+        "no designation": 4,
+        "Out": 4,
+        "Questionable": 3
       },
       "injury_report_date_known": false,
       "current_game_status_confirmed": false,
@@ -101,13 +105,15 @@
     },
     "CIN": {
       "qb_candidates": 2,
-      "depth_chart_snapshot_at_utc": "2026-12-24T17:01:17+00:00",
-      "depth_chart_age_hours": 7.0,
+      "depth_chart_snapshot_at_utc": "2026-12-25T17:01:07+00:00",
+      "depth_chart_age_hours": 2.7,
       "qb_starter_confirmed": false,
       "injury_report_week": 16,
-      "injury_report_rows_in_latest_dataset_week": 13,
+      "injury_report_rows_in_latest_dataset_week": 14,
       "game_designations_in_latest_dataset_week": {
-        "no designation": 13
+        "Questionable": 4,
+        "no designation": 7,
+        "Out": 3
       },
       "injury_report_date_known": false,
       "current_game_status_confirmed": false,
@@ -115,8 +121,8 @@
     },
     "CLE": {
       "qb_candidates": 4,
-      "depth_chart_snapshot_at_utc": "2026-12-24T17:01:17+00:00",
-      "depth_chart_age_hours": 7.0,
+      "depth_chart_snapshot_at_utc": "2026-12-25T17:01:07+00:00",
+      "depth_chart_age_hours": 2.7,
       "qb_starter_confirmed": false,
       "injury_report_week": 16,
       "injury_report_rows_in_latest_dataset_week": 14,
@@ -129,8 +135,8 @@
     },
     "DAL": {
       "qb_candidates": 2,
-      "depth_chart_snapshot_at_utc": "2026-12-24T17:01:17+00:00",
-      "depth_chart_age_hours": 7.0,
+      "depth_chart_snapshot_at_utc": "2026-12-25T17:01:07+00:00",
+      "depth_chart_age_hours": 2.7,
       "qb_starter_confirmed": false,
       "injury_report_week": 16,
       "injury_report_rows_in_latest_dataset_week": 7,
@@ -143,13 +149,15 @@
     },
     "DEN": {
       "qb_candidates": 3,
-      "depth_chart_snapshot_at_utc": "2026-12-24T17:01:17+00:00",
-      "depth_chart_age_hours": 7.0,
+      "depth_chart_snapshot_at_utc": "2026-12-25T17:01:07+00:00",
+      "depth_chart_age_hours": 2.7,
       "qb_starter_confirmed": false,
       "injury_report_week": 16,
       "injury_report_rows_in_latest_dataset_week": 10,
       "game_designations_in_latest_dataset_week": {
-        "no designation": 10
+        "Out": 2,
+        "no designation": 6,
+        "Questionable": 2
       },
       "injury_report_date_known": false,
       "current_game_status_confirmed": false,
@@ -157,25 +165,29 @@
     },
     "DET": {
       "qb_candidates": 2,
-      "depth_chart_snapshot_at_utc": "2026-12-24T17:01:17+00:00",
-      "depth_chart_age_hours": 7.0,
+      "depth_chart_snapshot_at_utc": "2026-12-25T17:01:07+00:00",
+      "depth_chart_age_hours": 2.7,
       "qb_starter_confirmed": false,
-      "injury_report_week": null,
-      "injury_report_rows_in_latest_dataset_week": 0,
-      "game_designations_in_latest_dataset_week": {},
+      "injury_report_week": 16,
+      "injury_report_rows_in_latest_dataset_week": 9,
+      "game_designations_in_latest_dataset_week": {
+        "no designation": 9
+      },
       "injury_report_date_known": false,
       "current_game_status_confirmed": false,
       "safe_to_adjust_betting_lines": false
     },
     "GB": {
       "qb_candidates": 2,
-      "depth_chart_snapshot_at_utc": "2026-12-24T17:01:17+00:00",
-      "depth_chart_age_hours": 7.0,
+      "depth_chart_snapshot_at_utc": "2026-12-25T17:01:07+00:00",
+      "depth_chart_age_hours": 2.7,
       "qb_starter_confirmed": false,
       "injury_report_week": 16,
       "injury_report_rows_in_latest_dataset_week": 10,
       "game_designations_in_latest_dataset_week": {
-        "no designation": 10
+        "no designation": 6,
+        "Out": 3,
+        "Questionable": 1
       },
       "injury_report_date_known": false,
       "current_game_status_confirmed": false,
@@ -183,8 +195,8 @@
     },
     "HOU": {
       "qb_candidates": 3,
-      "depth_chart_snapshot_at_utc": "2026-12-24T17:01:17+00:00",
-      "depth_chart_age_hours": 7.0,
+      "depth_chart_snapshot_at_utc": "2026-12-25T17:01:07+00:00",
+      "depth_chart_age_hours": 2.7,
       "qb_starter_confirmed": false,
       "injury_report_week": 16,
       "injury_report_rows_in_latest_dataset_week": 19,
@@ -199,13 +211,15 @@
     },
     "IND": {
       "qb_candidates": 3,
-      "depth_chart_snapshot_at_utc": "2026-12-24T17:01:17+00:00",
-      "depth_chart_age_hours": 7.0,
+      "depth_chart_snapshot_at_utc": "2026-12-25T17:01:07+00:00",
+      "depth_chart_age_hours": 2.7,
       "qb_starter_confirmed": false,
       "injury_report_week": 16,
-      "injury_report_rows_in_latest_dataset_week": 8,
+      "injury_report_rows_in_latest_dataset_week": 9,
       "game_designations_in_latest_dataset_week": {
-        "no designation": 8
+        "no designation": 7,
+        "Questionable": 1,
+        "Out": 1
       },
       "injury_report_date_known": false,
       "current_game_status_confirmed": false,
@@ -213,8 +227,8 @@
     },
     "JAX": {
       "qb_candidates": 2,
-      "depth_chart_snapshot_at_utc": "2026-12-24T17:01:17+00:00",
-      "depth_chart_age_hours": 7.0,
+      "depth_chart_snapshot_at_utc": "2026-12-25T17:01:07+00:00",
+      "depth_chart_age_hours": 2.7,
       "qb_starter_confirmed": false,
       "injury_report_week": 16,
       "injury_report_rows_in_latest_dataset_week": 11,
@@ -227,8 +241,8 @@
     },
     "KC": {
       "qb_candidates": 3,
-      "depth_chart_snapshot_at_utc": "2026-12-24T17:01:17+00:00",
-      "depth_chart_age_hours": 7.0,
+      "depth_chart_snapshot_at_utc": "2026-12-25T17:01:07+00:00",
+      "depth_chart_age_hours": 2.7,
       "qb_starter_confirmed": false,
       "injury_report_week": 16,
       "injury_report_rows_in_latest_dataset_week": 11,
@@ -241,13 +255,15 @@
     },
     "LA": {
       "qb_candidates": 4,
-      "depth_chart_snapshot_at_utc": "2026-12-24T17:01:17+00:00",
-      "depth_chart_age_hours": 7.0,
+      "depth_chart_snapshot_at_utc": "2026-12-25T17:01:07+00:00",
+      "depth_chart_age_hours": 2.7,
       "qb_starter_confirmed": false,
       "injury_report_week": 16,
       "injury_report_rows_in_latest_dataset_week": 7,
       "game_designations_in_latest_dataset_week": {
-        "no designation": 7
+        "no designation": 4,
+        "Out": 2,
+        "Questionable": 1
       },
       "injury_report_date_known": false,
       "current_game_status_confirmed": false,
@@ -255,8 +271,8 @@
     },
     "LAC": {
       "qb_candidates": 4,
-      "depth_chart_snapshot_at_utc": "2026-12-24T17:01:17+00:00",
-      "depth_chart_age_hours": 7.0,
+      "depth_chart_snapshot_at_utc": "2026-12-25T17:01:07+00:00",
+      "depth_chart_age_hours": 2.7,
       "qb_starter_confirmed": false,
       "injury_report_week": 16,
       "injury_report_rows_in_latest_dataset_week": 7,
@@ -269,22 +285,8 @@
     },
     "LV": {
       "qb_candidates": 2,
-      "depth_chart_snapshot_at_utc": "2026-12-24T17:01:17+00:00",
-      "depth_chart_age_hours": 7.0,
-      "qb_starter_confirmed": false,
-      "injury_report_week": 16,
-      "injury_report_rows_in_latest_dataset_week": 10,
-      "game_designations_in_latest_dataset_week": {
-        "no designation": 10
-      },
-      "injury_report_date_known": false,
-      "current_game_status_confirmed": false,
-      "safe_to_adjust_betting_lines": false
-    },
-    "MIA": {
-      "qb_candidates": 3,
-      "depth_chart_snapshot_at_utc": "2026-12-24T17:01:17+00:00",
-      "depth_chart_age_hours": 7.0,
+      "depth_chart_snapshot_at_utc": "2026-12-25T17:01:07+00:00",
+      "depth_chart_age_hours": 2.7,
       "qb_starter_confirmed": false,
       "injury_report_week": 16,
       "injury_report_rows_in_latest_dataset_week": 11,
@@ -295,15 +297,31 @@
       "current_game_status_confirmed": false,
       "safe_to_adjust_betting_lines": false
     },
-    "MIN": {
-      "qb_candidates": 4,
-      "depth_chart_snapshot_at_utc": "2026-12-24T17:01:17+00:00",
-      "depth_chart_age_hours": 7.0,
+    "MIA": {
+      "qb_candidates": 3,
+      "depth_chart_snapshot_at_utc": "2026-12-25T17:01:07+00:00",
+      "depth_chart_age_hours": 2.7,
       "qb_starter_confirmed": false,
       "injury_report_week": 16,
-      "injury_report_rows_in_latest_dataset_week": 8,
+      "injury_report_rows_in_latest_dataset_week": 12,
       "game_designations_in_latest_dataset_week": {
-        "no designation": 8
+        "no designation": 12
+      },
+      "injury_report_date_known": false,
+      "current_game_status_confirmed": false,
+      "safe_to_adjust_betting_lines": false
+    },
+    "MIN": {
+      "qb_candidates": 4,
+      "depth_chart_snapshot_at_utc": "2026-12-25T17:01:07+00:00",
+      "depth_chart_age_hours": 2.7,
+      "qb_starter_confirmed": false,
+      "injury_report_week": 16,
+      "injury_report_rows_in_latest_dataset_week": 11,
+      "game_designations_in_latest_dataset_week": {
+        "no designation": 8,
+        "Out": 2,
+        "Questionable": 1
       },
       "injury_report_date_known": false,
       "current_game_status_confirmed": false,
@@ -311,13 +329,13 @@
     },
     "NE": {
       "qb_candidates": 3,
-      "depth_chart_snapshot_at_utc": "2026-12-24T17:01:17+00:00",
-      "depth_chart_age_hours": 7.0,
+      "depth_chart_snapshot_at_utc": "2026-12-25T17:01:07+00:00",
+      "depth_chart_age_hours": 2.7,
       "qb_starter_confirmed": false,
       "injury_report_week": 16,
-      "injury_report_rows_in_latest_dataset_week": 8,
+      "injury_report_rows_in_latest_dataset_week": 9,
       "game_designations_in_latest_dataset_week": {
-        "no designation": 8
+        "no designation": 9
       },
       "injury_report_date_known": false,
       "current_game_status_confirmed": false,
@@ -325,8 +343,22 @@
     },
     "NO": {
       "qb_candidates": 3,
-      "depth_chart_snapshot_at_utc": "2026-12-24T17:01:17+00:00",
-      "depth_chart_age_hours": 7.0,
+      "depth_chart_snapshot_at_utc": "2026-12-25T17:01:07+00:00",
+      "depth_chart_age_hours": 2.7,
+      "qb_starter_confirmed": false,
+      "injury_report_week": 16,
+      "injury_report_rows_in_latest_dataset_week": 9,
+      "game_designations_in_latest_dataset_week": {
+        "no designation": 9
+      },
+      "injury_report_date_known": false,
+      "current_game_status_confirmed": false,
+      "safe_to_adjust_betting_lines": false
+    },
+    "NYG": {
+      "qb_candidates": 3,
+      "depth_chart_snapshot_at_utc": "2026-12-25T17:01:07+00:00",
+      "depth_chart_age_hours": 2.7,
       "qb_starter_confirmed": false,
       "injury_report_week": 16,
       "injury_report_rows_in_latest_dataset_week": 8,
@@ -337,22 +369,10 @@
       "current_game_status_confirmed": false,
       "safe_to_adjust_betting_lines": false
     },
-    "NYG": {
-      "qb_candidates": 3,
-      "depth_chart_snapshot_at_utc": "2026-12-24T17:01:17+00:00",
-      "depth_chart_age_hours": 7.0,
-      "qb_starter_confirmed": false,
-      "injury_report_week": null,
-      "injury_report_rows_in_latest_dataset_week": 0,
-      "game_designations_in_latest_dataset_week": {},
-      "injury_report_date_known": false,
-      "current_game_status_confirmed": false,
-      "safe_to_adjust_betting_lines": false
-    },
     "NYJ": {
       "qb_candidates": 2,
-      "depth_chart_snapshot_at_utc": "2026-12-24T17:01:17+00:00",
-      "depth_chart_age_hours": 7.0,
+      "depth_chart_snapshot_at_utc": "2026-12-25T17:01:07+00:00",
+      "depth_chart_age_hours": 2.7,
       "qb_starter_confirmed": false,
       "injury_report_week": 16,
       "injury_report_rows_in_latest_dataset_week": 6,
@@ -365,8 +385,8 @@
     },
     "PHI": {
       "qb_candidates": 4,
-      "depth_chart_snapshot_at_utc": "2026-12-24T17:01:17+00:00",
-      "depth_chart_age_hours": 7.0,
+      "depth_chart_snapshot_at_utc": "2026-12-25T17:01:07+00:00",
+      "depth_chart_age_hours": 2.7,
       "qb_starter_confirmed": false,
       "injury_report_week": 16,
       "injury_report_rows_in_latest_dataset_week": 20,
@@ -381,13 +401,13 @@
     },
     "PIT": {
       "qb_candidates": 3,
-      "depth_chart_snapshot_at_utc": "2026-12-24T17:01:17+00:00",
-      "depth_chart_age_hours": 7.0,
+      "depth_chart_snapshot_at_utc": "2026-12-25T17:01:07+00:00",
+      "depth_chart_age_hours": 2.7,
       "qb_starter_confirmed": false,
       "injury_report_week": 16,
-      "injury_report_rows_in_latest_dataset_week": 13,
+      "injury_report_rows_in_latest_dataset_week": 15,
       "game_designations_in_latest_dataset_week": {
-        "no designation": 13
+        "no designation": 15
       },
       "injury_report_date_known": false,
       "current_game_status_confirmed": false,
@@ -395,13 +415,15 @@
     },
     "SEA": {
       "qb_candidates": 4,
-      "depth_chart_snapshot_at_utc": "2026-12-24T17:01:17+00:00",
-      "depth_chart_age_hours": 7.0,
+      "depth_chart_snapshot_at_utc": "2026-12-25T17:01:07+00:00",
+      "depth_chart_age_hours": 2.7,
       "qb_starter_confirmed": false,
       "injury_report_week": 16,
       "injury_report_rows_in_latest_dataset_week": 11,
       "game_designations_in_latest_dataset_week": {
-        "no designation": 11
+        "no designation": 7,
+        "Out": 3,
+        "Questionable": 1
       },
       "injury_report_date_known": false,
       "current_game_status_confirmed": false,
@@ -409,8 +431,8 @@
     },
     "SF": {
       "qb_candidates": 3,
-      "depth_chart_snapshot_at_utc": "2026-12-24T17:01:17+00:00",
-      "depth_chart_age_hours": 7.0,
+      "depth_chart_snapshot_at_utc": "2026-12-25T17:01:07+00:00",
+      "depth_chart_age_hours": 2.7,
       "qb_starter_confirmed": false,
       "injury_report_week": 16,
       "injury_report_rows_in_latest_dataset_week": 12,
@@ -423,8 +445,8 @@
     },
     "TB": {
       "qb_candidates": 3,
-      "depth_chart_snapshot_at_utc": "2026-12-24T17:01:17+00:00",
-      "depth_chart_age_hours": 7.0,
+      "depth_chart_snapshot_at_utc": "2026-12-25T17:01:07+00:00",
+      "depth_chart_age_hours": 2.7,
       "qb_starter_confirmed": false,
       "injury_report_week": 16,
       "injury_report_rows_in_latest_dataset_week": 5,
@@ -437,13 +459,13 @@
     },
     "TEN": {
       "qb_candidates": 2,
-      "depth_chart_snapshot_at_utc": "2026-12-24T17:01:17+00:00",
-      "depth_chart_age_hours": 7.0,
+      "depth_chart_snapshot_at_utc": "2026-12-25T17:01:07+00:00",
+      "depth_chart_age_hours": 2.7,
       "qb_starter_confirmed": false,
       "injury_report_week": 16,
-      "injury_report_rows_in_latest_dataset_week": 5,
+      "injury_report_rows_in_latest_dataset_week": 6,
       "game_designations_in_latest_dataset_week": {
-        "no designation": 5
+        "no designation": 6
       },
       "injury_report_date_known": false,
       "current_game_status_confirmed": false,
@@ -451,13 +473,15 @@
     },
     "WAS": {
       "qb_candidates": 3,
-      "depth_chart_snapshot_at_utc": "2026-12-24T17:01:17+00:00",
-      "depth_chart_age_hours": 7.0,
+      "depth_chart_snapshot_at_utc": "2026-12-25T17:01:07+00:00",
+      "depth_chart_age_hours": 2.7,
       "qb_starter_confirmed": false,
       "injury_report_week": 16,
       "injury_report_rows_in_latest_dataset_week": 12,
       "game_designations_in_latest_dataset_week": {
-        "no designation": 12
+        "no designation": 8,
+        "Questionable": 1,
+        "Out": 3
       },
       "injury_report_date_known": false,
       "current_game_status_confirmed": false,
