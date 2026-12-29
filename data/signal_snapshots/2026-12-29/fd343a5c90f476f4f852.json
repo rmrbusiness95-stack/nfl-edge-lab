@@ -1,0 +1,123 @@
+{
+  "captured_at_utc": "2026-12-29T00:25:44.271654+00:00",
+  "v3_generated_at_utc": "2026-12-29T00:25:44.153672+00:00",
+  "model_generated_at_utc": "2026-12-29T00:25:42.944518+00:00",
+  "odds_generated_at_utc": "2026-12-29T00:25:43.432076+00:00",
+  "v2_generated_at_utc": "2026-12-29T00:25:43.776881+00:00",
+  "v3_source_sha256": "fd343a5c90f476f4f85264108c2ce5e2fbde258c5bb2b2ec74fb5572e0198017",
+  "games_recorded": 1,
+  "signals_recorded": 3,
+  "excluded": {
+    "already_started": 0,
+    "source_after_kickoff": 0,
+    "no_valid_signals": 0
+  },
+  "games": [
+    {
+      "game_id": "2026_16_NYG_DET",
+      "week": 16,
+      "kickoff_utc": "2026-12-29T01:15:00+00:00",
+      "home_team": "Detroit Lions",
+      "away_team": "New York Giants",
+      "independent_home_margin": 7.17,
+      "independent_total": 47.82,
+      "home_win_probability_experimental": 0.69221,
+      "blocking_issues_at_capture": [
+        "availability_quality_not_verified",
+        "injury_data_not_verified",
+        "probabilities_not_prospectively_validated",
+        "qb_not_verified"
+      ],
+      "signals": [
+        {
+          "market": "moneyline",
+          "selection": "Detroit Lions",
+          "line": null,
+          "book": "BetMGM",
+          "american_odds": -350,
+          "estimated_win_probability_experimental": 0.69221,
+          "estimated_push_probability_experimental": null,
+          "estimated_ev_per_dollar_experimental": null,
+          "classification": "moneyline_observation",
+          "movement": {
+            "status": "matched_book_observations",
+            "first": {
+              "at_utc": "2026-12-21T22:49:57.849908+00:00",
+              "point": null,
+              "american_odds": -285
+            },
+            "last": {
+              "at_utc": "2026-12-29T00:25:43.432076+00:00",
+              "point": null,
+              "american_odds": -350
+            },
+            "observations": 4
+          },
+          "status_at_capture": "EXPERIMENTAL_NOT_APPROVED"
+        },
+        {
+          "market": "moneyline",
+          "selection": "New York Giants",
+          "line": null,
+          "book": "BetMGM",
+          "american_odds": 280,
+          "estimated_win_probability_experimental": 0.28183,
+          "estimated_push_probability_experimental": null,
+          "estimated_ev_per_dollar_experimental": null,
+          "classification": "moneyline_observation",
+          "movement": {
+            "status": "matched_book_observations",
+            "first": {
+              "at_utc": "2026-12-21T22:49:57.849908+00:00",
+              "point": null,
+              "american_odds": 230
+            },
+            "last": {
+              "at_utc": "2026-12-29T00:25:43.432076+00:00",
+              "point": null,
+              "american_odds": 280
+            },
+            "observations": 4
+          },
+          "status_at_capture": "EXPERIMENTAL_NOT_APPROVED"
+        },
+        {
+          "market": "total",
+          "selection": "Under",
+          "line": 50.5,
+          "book": "DraftKings",
+          "american_odds": -103,
+          "estimated_win_probability_experimental": 0.5774,
+          "estimated_push_probability_experimental": 0.0,
+          "estimated_ev_per_dollar_experimental": 0.138,
+          "classification": "experimental_positive_ev_candidate",
+          "movement": {
+            "status": "matched_book_observations",
+            "first": {
+              "at_utc": "2026-12-19T01:02:16.322452+00:00",
+              "point": 49.5,
+              "american_odds": -110
+            },
+            "last": {
+              "at_utc": "2026-12-29T00:25:43.432076+00:00",
+              "point": 50.5,
+              "american_odds": -103
+            },
+            "observations": 6
+          },
+          "status_at_capture": "EXPERIMENTAL_NOT_APPROVED"
+        }
+      ]
+    }
+  ],
+  "approved_picks": [],
+  "real_bets_placed": [],
+  "notes": [
+    "Registro de señales observadas antes del kickoff; no son apuestas realizadas.",
+    "Las selecciones con EV positivo usan probabilidades experimentales sin calibracion prospectiva.",
+    "Las observaciones de moneyline NO tienen EV validado ni necesariamente sugieren entrar.",
+    "La misma selección puede aparecer en capturas distintas: no equivale a apuestas independientes.",
+    "Las observaciones se congelan y jamás se sobrescriben; el resultado final se evalúa aparte.",
+    "No se aprueban apuestas automáticamente."
+  ]
+}
